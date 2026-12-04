@@ -331,6 +331,10 @@ const it: Messages = {
     exportProgress: "Esporta i progressi",
     importProgress: "Importa i progressi",
     sourceCode: "Codice sorgente",
+    localFeatures: "Funzioni locali",
+    localFeaturesText:
+      "Per usare l'app completa, con la chat con l'AI e la voce tedesca naturale, devi scaricarla in locale e configurare Ollama. La versione online funziona anche senza.",
+    localFeaturesGuide: "Guida all'installazione",
     progressFile: "vokabruecke-progressi",
     about: "Informazioni",
     version: "Versione",
