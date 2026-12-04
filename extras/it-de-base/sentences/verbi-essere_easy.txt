@@ -1,5 +1,5 @@
 Io sono Marco.;Ich bin Marco.;bin;bin=sono (sein)
-Sono di Lugano.;Ich bin aus Lugano.;bin;bin=sono (sein)|aus=da
+Sono di Bologna.;Ich bin aus Bologna.;bin;bin=sono (sein)|aus=da
 Sono stanco.;Ich bin müde.;bin;bin=sono (sein)|müde=stanco
 Tu sei gentile.;Du bist nett.;bist;bist=sei (sein)|nett=gentile
 Dove sei?;Wo bist du?;bist;Wo=dove|bist=sei (sein)

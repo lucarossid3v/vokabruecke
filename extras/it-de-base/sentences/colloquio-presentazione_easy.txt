@@ -6,7 +6,7 @@ Parlo italiano.;Ich spreche Italienisch.;spreche;spreche=parlo (sprechen)|Italie
 Parlo anche inglese.;Ich spreche auch Englisch.;Englisch;spreche=parlo (sprechen)|auch=anche|Englisch=inglese
 Parlo un po' di tedesco.;Ich spreche ein bisschen Deutsch.;bisschen;ein bisschen=un po'|Deutsch=tedesco
 Imparo il tedesco.;Ich lerne Deutsch.;lerne;lerne=imparo (lernen)|Deutsch=tedesco
-Lavoro con PHP.;Ich arbeite mit PHP.;arbeite;arbeite=lavoro (arbeiten)|mit=con
+Lavoro con Python.;Ich arbeite mit Python.;arbeite;arbeite=lavoro (arbeiten)|mit=con
 Mi piace il mio lavoro.;Ich mag meine Arbeit.;Arbeit;mag=mi piace (mögen)|Arbeit=lavoro
 Sono molto motivato.;Ich bin sehr motiviert.;sehr;sehr=molto|motiviert=motivato
 Cerco un nuovo lavoro.;Ich suche eine neue Stelle.;suche;suche=cerco (suchen)|neue=nuova|Stelle=posto di lavoro

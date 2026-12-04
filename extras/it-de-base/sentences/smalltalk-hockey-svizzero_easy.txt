@@ -7,7 +7,7 @@ Il Berna è forte.;Der SC Bern ist stark.;stark;stark=forte|ist=è (sein)
 Il Davos gioca bene.;Davos spielt gut.;spielt;spielt=gioca (spielen)|gut=bene
 Vado allo stadio.;Ich gehe ins Stadion.;Stadion;gehe=vado (gehen)|Stadion=stadio
 La squadra vince.;Die Mannschaft gewinnt.;gewinnt;Mannschaft=squadra|gewinnt=vince (gewinnen)
-Il Lugano perde.;Lugano verliert.;verliert;verliert=perde (verlieren)
+Lo Zugo perde.;Zug verliert.;verliert;verliert=perde (verlieren)
 Un gol!;Ein Tor!;Tor;Tor=gol
 Il portiere è bravo.;Der Torhüter ist gut.;Torhüter;Torhüter=portiere|gut=bravo
 Chi segna?;Wer schießt das Tor?;Tor;Wer=chi|schießt=segna (schießen)
