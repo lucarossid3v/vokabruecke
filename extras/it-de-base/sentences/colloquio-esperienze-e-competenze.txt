@@ -1,7 +1,7 @@
 Che esperienza ha?;Welche Erfahrung haben Sie?;Erfahrung
-Ho lavorato per tre anni in un'azienda.;Ich habe drei Jahre in einer Firma gearbeitet.;Jahre
+Ho lavorato per cinque anni in un'azienda.;Ich habe fünf Jahre in einer Firma gearbeitet.;Jahre
 Ho sviluppato applicazioni web.;Ich habe Webanwendungen entwickelt.;entwickelt
-Conosco bene PHP.;Ich kenne PHP gut.;kenne
+Conosco bene Python.;Ich kenne Python gut.;kenne
 So lavorare con i database.;Ich kann mit Datenbanken arbeiten.;Datenbanken
 Ho lavorato a un grande progetto.;Ich habe an einem großen Projekt gearbeitet.;Projekt
 Ho scritto dei test automatici.;Ich habe automatische Tests geschrieben.;geschrieben

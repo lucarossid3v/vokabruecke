@@ -1,7 +1,7 @@
 Com'è il team?;Wie ist das Team?;Team;Wie=come|Team=squadra
 Quanti colleghi ci sono?;Wie viele Kollegen gibt es?;Kollegen;Wie viele=quanti|Kollegen=colleghi|gibt es=ci sono (geben)
 Che tecnologia usate?;Welche Technologie nutzen Sie?;Technologie;Welche=quale|Technologie=tecnologia|nutzen=usare
-Lavorate con PHP?;Arbeiten Sie mit PHP?;PHP;Arbeiten=lavorare|mit=con
+Lavorate con Python?;Arbeiten Sie mit Python?;Python;Arbeiten=lavorare|mit=con
 Posso lavorare da casa?;Kann ich zu Hause arbeiten?;Hause;Kann=posso (können)|zu Hause=a casa|arbeiten=lavorare
 Quante ore si lavora?;Wie viele Stunden arbeitet man?;Stunden;Wie viele=quante|Stunden=ore|arbeitet man=si lavora (arbeiten)
 Quante ferie ci sono?;Wie viel Urlaub gibt es?;Urlaub;Wie viel=quanto|Urlaub=ferie|gibt es=c'è (geben)
