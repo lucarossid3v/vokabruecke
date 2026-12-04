@@ -1,0 +1,20 @@
+Hai ferie?;Hast du Urlaub?;Urlaub;Hast=hai (haben)|Urlaub=ferie
+Vado in montagna.;Ich fahre in die Berge.;Berge;fahre=vado (fahren)|Berge=montagne
+Mi piace camminare.;Ich wandere gern.;wandere;wandere=cammino (wandern)|gern=volentieri
+Sai sciare?;Kannst du Ski fahren?;Ski;Kannst=sai (können)|Ski fahren=sciare
+Vado a sciare.;Ich fahre Ski.;Ski;fahre=vado (fahren)|Ski=sci
+Mi piace il mare.;Ich mag das Meer.;Meer;mag=mi piace (mögen)|Meer=mare
+È estate.;Es ist Sommer.;Sommer;Es ist=è (sein)|Sommer=estate
+Il lago è bello.;Der See ist schön.;See;See=lago|schön=bello
+Hai un hobby?;Hast du ein Hobby?;Hobby;Hast=hai (haben)|Hobby=hobby
+Corro spesso.;Ich laufe oft.;laufe;laufe=corro (laufen)|oft=spesso
+Cucino con amici.;Ich koche mit Freunden.;koche;koche=cucino (kochen)|Freunden=amici
+Leggi un libro?;Liest du ein Buch?;Buch;Liest=leggi (lesen)|Buch=libro
+Guardo una serie.;Ich schaue eine Serie.;Serie;schaue=guardo (schauen)|Serie=serie
+Che fai stasera?;Was machst du heute Abend?;Abend;machst=fai (machen)|heute Abend=stasera
+Vado al cinema.;Ich gehe ins Kino.;Kino;gehe=vado (gehen)|Kino=cinema
+Il film è bello.;Der Film ist gut.;Film;Film=film|gut=buono
+Vieni anche tu?;Kommst du auch mit?;Kommst;Kommst … mit=vieni con (mitkommen)|auch=anche
+Non ho tempo.;Ich habe keine Zeit.;Zeit;habe=ho (haben)|Zeit=tempo
+Che peccato!;Wie schade!;schade;Wie=che|schade=peccato
+Mi diverto molto.;Ich habe viel Spaß.;Spaß;viel=molto|Spaß=divertimento

@@ -1,0 +1,15 @@
+I am Tom.;Ich bin Tom.;bin;Ich=I|bin=am (sein)
+My name is Lisa.;Ich heiße Lisa.;heiße;Ich=I|heiße=am called (heißen)
+Who are you?;Wer bist du?;Wer;Wer=who|bist=are (sein)|du=you
+I come from London.;Ich komme aus London.;komme;komme=come (kommen)|aus=from
+I live in Berlin.;Ich wohne in Berlin.;wohne;wohne=live (wohnen)|in=in
+This is my mother.;Das ist meine Mutter.;Mutter;Das=this|meine=my|Mutter=mother
+He is my brother.;Er ist mein Bruder.;Bruder;Er=he|mein=my|Bruder=brother
+I have one sister.;Ich habe eine Schwester.;Schwester;habe=have (haben)|Schwester=sister
+I am a teacher.;Ich bin Lehrerin von Beruf.;Beruf;Lehrerin=teacher|Beruf=job
+Do you speak English?;Sprichst du Englisch?;Englisch;Sprichst=speak (sprechen)|Englisch=English
+I am learning German now.;Ich lerne jetzt Deutsch.;lerne;lerne=am learning (lernen)|jetzt=now|Deutsch=German
+How old are you?;Wie alt bist du?;alt;Wie=how|alt=old|bist=are (sein)
+She is called Maria.;Sie heißt Maria.;heißt;Sie=she|heißt=is called (heißen)
+Good day, Mrs Weber.;Guten Tag, Frau Weber.;Tag;Guten Tag=good day|Frau=Mrs
+I am very well.;Mir geht es gut.;gut;Mir=to me|geht=goes (gehen)|gut=well

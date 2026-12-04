@@ -1,0 +1,20 @@
+Io sono di Roma.;Ich komme aus Rom.;Ich;N;soggetto
+Tu parli molto bene.;Du sprichst sehr gut.;Du;N;soggetto
+Lui lavora oggi.;Er arbeitet heute.;Er;N;soggetto
+Lei è un'insegnante.;Sie ist Lehrerin.;Sie;N;soggetto
+Fa freddo.;Es ist kalt.;Es;N;soggetto impersonale
+Domani andiamo a Berlino.;Morgen fahren wir nach Berlin.;wir;N;soggetto
+Voi siete molto gentili.;Ihr seid sehr nett.;Ihr;N;soggetto
+Mi senti?;Hörst du mich?;mich;A;complemento oggetto di hören
+Ti chiamo stasera.;Ich rufe dich heute Abend an.;dich;A;complemento oggetto di anrufen
+Il mio capo? Lo conosco bene.;Der Chef? Ich kenne ihn gut.;ihn;A;complemento oggetto di kennen
+Questi fiori sono per lei.;Diese Blumen sind für sie.;sie;A;für + Akkusativ
+Il libro? Lo leggo domani.;Das Buch? Ich lese es morgen.;es;A;complemento oggetto di lesen
+Oggi lui viene a trovarci.;Er besucht uns heute.;uns;A;complemento oggetto di besuchen
+Vi aspetto qui.;Ich warte hier auf euch.;euch;A;warten auf + Akkusativ
+Mi puoi aiutare?;Kannst du mir helfen?;mir;D;helfen + Dativ
+Come stai?;Wie geht es dir?;dir;D;Wie geht es + Dativ
+Gli do la chiave.;Ich gebe ihm den Schlüssel.;ihm;D;complemento di termine di geben
+Vado a casa con lei.;Ich gehe mit ihr nach Hause.;ihr;D;mit + Dativ
+La casa piace a noi.;Das Haus gefällt uns.;uns;D;gefallen + Dativ
+Rispondo loro subito.;Ich antworte ihnen sofort.;ihnen;D;antworten + Dativ

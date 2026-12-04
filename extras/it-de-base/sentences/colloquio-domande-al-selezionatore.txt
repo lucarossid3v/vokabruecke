@@ -1,0 +1,20 @@
+Come è composto il team?;Wie ist das Team aufgebaut?;aufgebaut
+Com'è una giornata tipica?;Wie sieht ein typischer Arbeitstag aus?;Arbeitstag
+Quali tecnologie usate?;Welche Technologien verwenden Sie?;Technologien
+Si può lavorare anche da casa?;Kann man auch von zu Hause arbeiten?;Hause
+Quanti giorni di ferie ci sono?;Wie viele Urlaubstage gibt es?;Urlaubstage
+Qual è l'orario di lavoro?;Wie sind die Arbeitszeiten?;Arbeitszeiten
+Quando posso iniziare?;Wann kann ich anfangen?;anfangen
+Posso iniziare subito.;Ich kann sofort anfangen.;sofort
+Quando avrò una risposta?;Wann bekomme ich eine Antwort?;Antwort
+Qual è il prossimo passo?;Was ist der nächste Schritt?;Schritt
+Quali opportunità di crescita ci sono?;Welche Entwicklungsmöglichkeiten gibt es?;Entwicklungsmöglichkeiten
+Offrite una formazione continua?;Bieten Sie Weiterbildung an?;Weiterbildung
+Quanto è lo stipendio?;Wie hoch ist das Gehalt?;Gehalt
+Quale stipendio si aspetta?;Welches Gehalt erwarten Sie?;erwarten
+Mi aspetto uno stipendio adeguato.;Ich erwarte ein angemessenes Gehalt.;angemessenes
+Dove si trova l'ufficio?;Wo befindet sich das Büro?;befindet
+Posso visitare l'ufficio?;Kann ich das Büro besichtigen?;besichtigen
+Grazie per il colloquio.;Vielen Dank für das Gespräch.;Gespräch
+È stato un piacere.;Es war mir ein Vergnügen.;Vergnügen
+Resto in attesa di una sua risposta.;Ich warte auf Ihre Antwort.;warte

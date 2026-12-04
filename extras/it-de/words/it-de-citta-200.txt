@@ -1,0 +1,200 @@
+autobus;der Bus
+treno;der Zug
+metropolitana;die U-Bahn
+tram;die Straßenbahn
+taxi;das Taxi
+biglietto;die Fahrkarte
+stazione;der Bahnhof
+fermata;die Haltestelle
+bicicletta;das Fahrrad
+parcheggio;der Parkplatz
+semaforo;die Ampel
+strada;die Straße
+marciapiede;der Bürgersteig
+incrocio;die Kreuzung
+rotonda;der Kreisverkehr
+autostrada;die Autobahn
+pedone;der Fußgänger
+autista;der Fahrer
+biglietteria;der Fahrkartenschalter
+orario;der Fahrplan
+binario;das Gleis
+traffico;der Verkehr
+ingorgo;der Stau
+monopattino;der Roller
+casco;der Helm
+a destra;rechts
+a sinistra;links
+dritto;geradeaus
+vicino;in der Nähe
+lontano;weit
+angolo;die Ecke
+isolato;der Block
+qui;hier
+là;dort
+nord;der Norden
+sud;der Süden
+est;der Osten
+ovest;der Westen
+mappa;die Karte
+indirizzo;die Adresse
+farmacia;die Apotheke
+supermercato;der Supermarkt
+banca;die Bank
+ufficio postale;das Postamt
+ospedale;das Krankenhaus
+museo;das Museum
+piazza;der Platz
+mercato;der Markt
+hotel;das Hotel
+scuola;die Schule
+chiesa;die Kirche
+biblioteca;die Bibliothek
+parco;der Park
+ristorante;das Restaurant
+bar;die Bar
+negozio;das Geschäft
+panetteria;die Bäckerei
+macelleria;die Metzgerei
+edicola;der Zeitungskiosk
+parrucchiere;der Friseur
+palestra;das Fitnessstudio
+cinema;das Kino
+teatro;das Theater
+municipio;das Rathaus
+stazione di polizia;die Polizeistation
+caserma dei pompieri;die Feuerwache
+università;die Universität
+stadio;das Stadion
+aeroporto;der Flughafen
+porto;der Hafen
+centro commerciale;das Einkaufszentrum
+ufficio;das Büro
+cimitero;der Friedhof
+zoo;der Zoo
+piscina;das Schwimmbad
+prezzo;der Preis
+sconto;der Rabatt
+cassa;die Kasse
+scontrino;der Kassenbon
+carta di credito;die Kreditkarte
+contanti;das Bargeld
+resto;das Wechselgeld
+saldi;der Ausverkauf
+aperto;geöffnet
+chiuso;geschlossen
+commesso;der Verkäufer
+commessa;die Verkäuferin
+cliente;der Kunde
+borsa della spesa;die Einkaufstasche
+carrello;der Einkaufswagen
+offerta;das Angebot
+taglia;die Größe
+provare;anprobieren
+cabina di prova;die Umkleidekabine
+garanzia;die Garantie
+menu;die Speisekarte
+conto;die Rechnung
+mancia;das Trinkgeld
+tavolo;der Tisch
+prenotazione;die Reservierung
+cameriere;der Kellner
+cameriera;die Kellnerin
+colazione;das Frühstück
+pranzo;das Mittagessen
+cena;das Abendessen
+antipasto;die Vorspeise
+dolce;der Nachtisch
+bevanda;das Getränk
+acqua frizzante;das Sprudelwasser
+asporto;zum Mitnehmen
+comprare;kaufen
+vendere;verkaufen
+pagare;bezahlen
+camminare;gehen
+aspettare;warten
+cercare;suchen
+trovare;finden
+chiedere;fragen
+prendere;nehmen
+salire;einsteigen
+scendere;aussteigen
+attraversare;überqueren
+parcheggiare;parken
+prenotare;reservieren
+aprire;öffnen
+chiudere;schließen
+entrare;eintreten
+uscire;ausgehen
+tornare;zurückkehren
+affrettarsi;sich beeilen
+perdersi;sich verirren
+orientarsi;sich orientieren
+firmare;unterschreiben
+consegnare;liefern
+restituire;zurückgeben
+aiuto;die Hilfe
+polizia;die Polizei
+ambulanza;der Krankenwagen
+pompieri;die Feuerwehr
+emergenza;der Notfall
+incidente;der Unfall
+pericolo;die Gefahr
+uscita di sicurezza;der Notausgang
+estintore;der Feuerlöscher
+pronto soccorso;die Erste Hilfe
+furto;der Diebstahl
+smarrito;verloren
+testimone;der Zeuge
+denuncia;die Anzeige
+allarme;der Alarm
+panchina;die Bank
+fontana;der Brunnen
+ponte;die Brücke
+edificio;das Gebäude
+grattacielo;der Wolkenkratzer
+statua;die Statue
+lampione;die Straßenlaterne
+cassonetto;der Mülleimer
+muro;die Mauer
+cantiere;die Baustelle
+facciata;die Fassade
+scala;die Treppe
+ascensore;der Aufzug
+cortile;der Hof
+tetto;das Dach
+oggi;heute
+domani;morgen
+ieri;gestern
+adesso;jetzt
+presto;früh
+tardi;spät
+appuntamento;der Termin
+orario di apertura;die Öffnungszeiten
+weekend;das Wochenende
+festivo;der Feiertag
+mattina;der Morgen
+pomeriggio;der Nachmittag
+sera;der Abend
+notte;die Nacht
+minuto;die Minute
+pioggia;der Regen
+sole;die Sonne
+freddo;kalt
+caldo;heiß
+ombrello;der Regenschirm
+nuvoloso;bewölkt
+vento;der Wind
+neve;der Schnee
+temperatura;die Temperatur
+previsioni;die Wettervorhersage
+vigile urbano;der Stadtpolizist
+autista di autobus;der Busfahrer
+postino;der Briefträger
+dottore;der Arzt
+infermiere;der Krankenpfleger
+turista;der Tourist
+residente;der Einwohner
+vicino di casa;der Nachbar
+portiere;der Hausmeister
+receptionist;der Rezeptionist

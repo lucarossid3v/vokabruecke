@@ -1,0 +1,59 @@
+house;das Haus
+house (plural);die Häuser
+apartment;die Wohnung
+apartment (plural);die Wohnungen
+room;das Zimmer
+room (plural);die Zimmer
+kitchen;die Küche
+kitchen (plural);die Küchen
+bathroom;das Badezimmer
+bathroom (plural);die Badezimmer
+bedroom;das Schlafzimmer
+bedroom (plural);die Schlafzimmer
+living room;das Wohnzimmer
+living room (plural);die Wohnzimmer
+balcony;der Balkon
+balcony (plural);die Balkone
+garden;der Garten
+garden (plural);die Gärten
+door;die Tür
+door (plural);die Türen
+window;das Fenster
+window (plural);die Fenster
+stairs;die Treppe
+table;der Tisch
+table (plural);die Tische
+chair;der Stuhl
+chair (plural);die Stühle
+bed;das Bett
+bed (plural);die Betten
+sofa;das Sofa
+sofa (plural);die Sofas
+wardrobe;der Kleiderschrank
+wardrobe (plural);die Kleiderschränke
+shelf;das Regal
+shelf (plural);die Regale
+lamp;die Lampe
+lamp (plural);die Lampen
+mirror;der Spiegel
+mirror (plural);die Spiegel
+carpet;der Teppich
+carpet (plural);die Teppiche
+refrigerator;der Kühlschrank
+refrigerator (plural);die Kühlschränke
+stove;der Herd
+stove (plural);die Herde
+washing machine;die Waschmaschine
+washing machine (plural);die Waschmaschinen
+shower;die Dusche
+shower (plural);die Duschen
+toilet;die Toilette
+toilet (plural);die Toiletten
+television set;der Fernseher
+television set (plural);die Fernseher
+key;der Schlüssel
+key (plural);die Schlüssel
+cup;die Tasse
+cup (plural);die Tassen
+plate;der Teller
+plate (plural);die Teller

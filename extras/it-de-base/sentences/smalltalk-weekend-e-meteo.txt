@@ -1,0 +1,20 @@
+Come è andato il weekend?;Wie war dein Wochenende?;Wochenende
+Bello, ho dormito tanto.;Schön, ich habe viel geschlafen.;geschlafen
+Sei stato fuori città?;Warst du außerhalb der Stadt unterwegs?;unterwegs
+No, sono rimasto a casa.;Nein, ich bin zu Hause geblieben.;geblieben
+Che tempo fa oggi?;Wie ist das Wetter heute?;Wetter
+Fa freddo e c'è la nebbia.;Es ist kalt und es gibt Nebel.;Nebel
+Domani dovrebbe piovere.;Morgen soll es regnen.;regnen
+Hai portato l'ombrello?;Hast du einen Regenschirm mitgebracht?;Regenschirm
+Finalmente splende il sole!;Endlich scheint die Sonne!;Sonne
+In montagna ha nevicato.;In den Bergen hat es geschneit.;geschneit
+Oggi il treno era in ritardo.;Heute hatte der Zug Verspätung.;Verspätung
+Il lunedì mattina è sempre dura.;Der Montagmorgen ist immer hart.;Montagmorgen
+Sono ancora stanco morto.;Ich bin noch todmüde.;todmüde
+Prendi anche tu un caffè?;Nimmst du auch einen Kaffee?;Nimmst
+Che cosa fai questo fine settimana?;Was machst du dieses Wochenende?;machst
+Non ho ancora programmi.;Ich habe noch keine Pläne.;Pläne
+Vado a trovare i miei genitori.;Ich besuche meine Eltern.;Eltern
+Ci sentiamo lunedì!;Wir hören uns am Montag!;Montag
+Buon fine settimana!;Schönes Wochenende!;Schönes
+Grazie, altrettanto!;Danke, dir auch!;auch

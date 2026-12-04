@@ -1,0 +1,118 @@
+Tedesco;Italiano
+Können wir kurz telefonieren?;Possiamo sentirci brevemente per telefono?
+Ich schicke dir gleich den Link zum Meeting.;Ti mando subito il link per la riunione.
+Wie ist der aktuelle Status des Tickets?;Qual è lo stato attuale del ticket?
+Ich habe den Bug noch nicht reproduzieren können.;Non sono ancora riuscito a riprodurre il bug.
+Können wir das im Daily besprechen?;Possiamo discuterne nel daily?
+Der Sprint endet am Freitag.;Lo sprint termina venerdì.
+Wir müssen die Deadline verschieben.;Dobbiamo posticipare la scadenza.
+Ich bin gerade in einem Meeting, ich melde mich später.;Sono in riunione in questo momento, ti ricontatto più tardi.
+Kannst du mir bitte Zugriff auf das Repository geben?;Puoi darmi accesso al repository, per favore?
+Der Server ist down, wir untersuchen das Problem.;Il server è giù, stiamo indagando sul problema.
+Bitte review den Pull Request, wenn du Zeit hast.;Per favore rivedi la pull request quando hai tempo.
+Ich habe die Änderungen gemergt.;Ho unito le modifiche.
+Der Build ist fehlgeschlagen.;La build è fallita.
+Können wir ein kurzes Sync-Meeting einplanen?;Possiamo organizzare una breve riunione di allineamento?
+Ich brauche mehr Kontext zu diesem Ticket.;Ho bisogno di più contesto su questo ticket.
+Wer ist für dieses Modul verantwortlich?;Chi è responsabile di questo modulo?
+Ich habe den Fehler lokalisiert.;Ho individuato l'errore.
+Die Änderungen sind rückwärtskompatibel.;Le modifiche sono retrocompatibili.
+Wir sollten diesen Ansatz noch einmal überdenken.;Dovremmo riconsiderare questo approccio.
+Ich habe den Code lokal getestet.;Ho testato il codice in locale.
+Bitte gib mir Feedback zu meinem Vorschlag.;Per favore dammi un feedback sulla mia proposta.
+Wir haben ein kritisches Problem in der Produktion.;Abbiamo un problema critico in produzione.
+Ich eskaliere das Ticket an das Support-Team.;Faccio l'escalation del ticket al team di supporto.
+Können wir die Anforderungen genauer klären?;Possiamo chiarire meglio i requisiti?
+Der Kunde erwartet eine Antwort bis morgen.;Il cliente si aspetta una risposta entro domani.
+Ich schreibe eine Dokumentation zu dieser Funktion.;Sto scrivendo una documentazione per questa funzionalità.
+Wir sollten die Testabdeckung erhöhen.;Dovremmo aumentare la copertura dei test.
+Ich habe eine Frage zur Architektur des Systems.;Ho una domanda sull'architettura del sistema.
+Können wir das Problem im Detail besprechen?;Possiamo discutere il problema nel dettaglio?
+Der Deploy läuft gerade.;Il deploy è in corso.
+Bitte informiere das Team über die Änderung.;Per favore informa il team del cambiamento.
+Ich habe den Branch gerebast.;Ho fatto il rebase del branch.
+Wir brauchen eine zweite Meinung zu dieser Lösung.;Abbiamo bisogno di un secondo parere su questa soluzione.
+Die Konfiguration wurde erfolgreich aktualisiert.;La configurazione è stata aggiornata con successo.
+Ich habe die Logs überprüft, aber nichts Auffälliges gefunden.;Ho controllato i log, ma non ho trovato nulla di anomalo.
+Können wir das Meeting um eine Stunde verschieben?;Possiamo posticipare la riunione di un'ora?
+Ich arbeite remote von zu Hause aus.;Lavoro da remoto, da casa.
+Bitte schick mir die Einladung für das Meeting.;Per favore mandami l'invito per la riunione.
+Wir haben das Ziel dieses Sprints erreicht.;Abbiamo raggiunto l'obiettivo di questo sprint.
+Ich muss diese Aufgabe noch priorisieren.;Devo ancora dare priorità a questo compito.
+Der Kunde hat einen neuen Bug gemeldet.;Il cliente ha segnalato un nuovo bug.
+Ich habe die Pull-Request-Kommentare umgesetzt.;Ho implementato i commenti sulla pull request.
+Können wir kurz ein Pair Programming machen?;Possiamo fare un breve pair programming?
+Ich habe Schwierigkeiten, diesen Fehler zu debuggen.;Ho difficoltà a fare il debug di questo errore.
+Bitte aktualisiere das Ticket mit dem neuesten Status.;Per favore aggiorna il ticket con l'ultimo stato.
+Wir müssen die Sicherheitslücke schnell schließen.;Dobbiamo chiudere rapidamente la falla di sicurezza.
+Ich habe das Backup vor dem Update erstellt.;Ho creato il backup prima dell'aggiornamento.
+Können wir die Anforderungen in kleinere Aufgaben aufteilen?;Possiamo suddividere i requisiti in compiti più piccoli?
+Ich bin mit der Implementierung fast fertig.;Sono quasi arrivato alla fine dell'implementazione.
+Der Kollege ist heute im Urlaub.;Il collega è in ferie oggi.
+Ich vertrete ihn während seiner Abwesenheit.;Lo sostituisco durante la sua assenza.
+Wir sollten die Dokumentation auf dem neuesten Stand halten.;Dovremmo mantenere aggiornata la documentazione.
+Ich habe die Umgebungsvariablen falsch konfiguriert.;Ho configurato male le variabili d'ambiente.
+Kannst du das noch einmal genauer erklären?;Puoi spiegarlo di nuovo più nel dettaglio?
+Wir haben die Retrospektive für morgen geplant.;Abbiamo programmato la retrospettiva per domani.
+Ich habe den Pull Request genehmigt.;Ho approvato la pull request.
+Der Test schlägt in der Pipeline fehl.;Il test fallisce nella pipeline.
+Können wir die Priorität dieses Tickets ändern?;Possiamo cambiare la priorità di questo ticket?
+Ich habe eine Lösung für das Problem gefunden.;Ho trovato una soluzione per il problema.
+Bitte teile den Bildschirm, damit ich mitschauen kann.;Per favore condividi lo schermo così posso seguire.
+Wir müssen den Kunden über die Verzögerung informieren.;Dobbiamo informare il cliente del ritardo.
+Ich habe die neue Version bereits installiert.;Ho già installato la nuova versione.
+Können wir kurz brainstormen?;Possiamo fare un breve brainstorming?
+Ich habe die Anforderungen noch nicht vollständig verstanden.;Non ho ancora capito completamente i requisiti.
+Der Fehler tritt nur unter bestimmten Bedingungen auf.;L'errore si verifica solo in determinate condizioni.
+Wir sollten das Problem sofort priorisieren.;Dovremmo dare priorità immediata a questo problema.
+Ich habe das Ticket mir selbst zugewiesen.;Ho assegnato il ticket a me stesso.
+Können wir das kurz in einem Call klären?;Possiamo chiarirlo velocemente in una chiamata?
+Ich schicke dir den Fehlerbericht per E-Mail.;Ti mando il rapporto d'errore via email.
+Wir haben heute ein Deployment-Fenster.;Oggi abbiamo una finestra di deployment.
+Ich bin mit dem Refactoring fast fertig.;Sono quasi arrivato alla fine del refactoring.
+Können wir die Sprintplanung um zehn Uhr machen?;Possiamo fare la sprint planning alle dieci?
+Ich habe die Testfälle aktualisiert.;Ho aggiornato i casi di test.
+Der Kunde bittet um ein Update zum Projektstatus.;Il cliente chiede un aggiornamento sullo stato del progetto.
+Wir müssen die Skalierbarkeit des Systems verbessern.;Dobbiamo migliorare la scalabilità del sistema.
+Ich habe die API-Dokumentation ergänzt.;Ho integrato la documentazione dell'API.
+Können wir das Vorgehen kurz abstimmen?;Possiamo concordare rapidamente il modo di procedere?
+Ich habe ein Problem mit der Netzwerkverbindung.;Ho un problema con la connessione di rete.
+Wir haben den Vorfall erfolgreich behoben.;Abbiamo risolto con successo l'incidente.
+Ich schreibe gerade den Postmortem-Bericht.;Sto scrivendo il rapporto post-mortem.
+Können wir die Codequalität durch mehr Reviews verbessern?;Possiamo migliorare la qualità del codice con più revisioni?
+Ich habe die Konfigurationsdatei versehentlich überschrieben.;Ho sovrascritto per errore il file di configurazione.
+Bitte lade mich zu dem Kalendertermin ein.;Per favore invitami all'appuntamento in calendario.
+Wir sollten diese Aufgabe in das nächste Sprint verschieben.;Dovremmo spostare questo compito nel prossimo sprint.
+Ich habe die Präsentation für das Kundenmeeting vorbereitet.;Ho preparato la presentazione per la riunione con il cliente.
+Können wir das Problem gemeinsam durchgehen?;Possiamo esaminare il problema insieme?
+Ich melde mich, sobald ich mehr Informationen habe.;Ti farò sapere appena avrò maggiori informazioni.
+Der Onboarding-Prozess dauert etwa eine Woche.;Il processo di onboarding dura circa una settimana.
+Ich habe Zugriff auf die Produktionsumgebung beantragt.;Ho richiesto l'accesso all'ambiente di produzione.
+Wir sollten die Abhängigkeiten regelmäßig aktualisieren.;Dovremmo aggiornare regolarmente le dipendenze.
+Ich habe den Fehler im Log-Verlauf gefunden.;Ho trovato l'errore nella cronologia dei log.
+Können wir die Aufgabenverteilung im Team klären?;Possiamo chiarire la distribuzione dei compiti nel team?
+Ich habe die Codeänderungen dokumentiert.;Ho documentato le modifiche al codice.
+Der Chef möchte einen kurzen Statusbericht.;Il capo vuole un breve rapporto sullo stato.
+Ich habe die Aufgabe erfolgreich abgeschlossen.;Ho completato con successo il compito.
+Können wir das im nächsten Standup klären?;Possiamo chiarirlo nel prossimo standup?
+Ich schätze deine Hilfe bei diesem Problem sehr.;Apprezzo molto il tuo aiuto con questo problema.
+Wir freuen uns auf die Zusammenarbeit mit deinem Team.;Siamo contenti di collaborare con il tuo team.
+Ich melde mich morgen früh mit einem Update.;Ti aggiorno domani mattina.
+Können wir die technische Schuld in den Backlog aufnehmen?;Possiamo inserire il debito tecnico nel backlog?
+— Neue Wörter —;— Parole nuove —
+der Zugriff;l'accesso
+untersuchen;indagare
+die Änderung;la modifica
+überprüfen;controllare
+die Sicherheitslücke;la vulnerabilità
+die Abwesenheit;l'assenza
+vertreten;sostituire
+genehmigen;approvare
+beheben, behoben;risolvere, risolto
+die Verzögerung;il ritardo
+die Abhängigkeit;la dipendenza
+die Anforderung;il requisito
+die Skalierbarkeit;la scalabilità
+versehentlich;per errore
+erreichen;raggiungere
+verschieben;rimandare

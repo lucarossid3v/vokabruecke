@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npx prettier --check .
+      - run: npm run test
+      - run: npm run build
+      - name: Validate every content pack
+        run: |
+          for pack in packs/*/ extras/*/ docs/example-pack/; do
+            npm run validate-pack -- "$pack" --lang en --strict
+          done
+      - run: npm run check:public

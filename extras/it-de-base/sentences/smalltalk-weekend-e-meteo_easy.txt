@@ -1,0 +1,20 @@
+Come era il weekend?;Wie war das Wochenende?;Wochenende;Wie war=come era (sein)|Wochenende=weekend
+Bello, grazie.;Schön, danke.;Schön;Schön=bello|danke=grazie
+Ho dormito molto.;Ich habe viel geschlafen.;geschlafen;viel=molto|geschlafen=dormito (schlafen)
+Sono a casa.;Ich bin zu Hause.;Hause;bin=sono (sein)|zu Hause=a casa
+Che tempo fa?;Wie ist das Wetter?;Wetter;Wie=come|Wetter=tempo
+Fa freddo.;Es ist kalt.;kalt;kalt=freddo
+C'è la nebbia.;Es gibt Nebel.;Nebel;gibt=c'è (geben)|Nebel=nebbia
+Piove oggi.;Es regnet heute.;regnet;regnet=piove (regnen)|heute=oggi
+C'è il sole.;Die Sonne scheint.;Sonne;Sonne=sole|scheint=splende (scheinen)
+Nevica in montagna.;Es schneit in den Bergen.;schneit;schneit=nevica (schneien)|Bergen=montagne
+Il treno è in ritardo.;Der Zug hat Verspätung.;Verspätung;Zug=treno|Verspätung=ritardo
+Oggi è lunedì.;Heute ist Montag.;Montag;Heute=oggi|Montag=lunedì
+Sono stanco.;Ich bin müde.;müde;bin=sono (sein)|müde=stanco
+Vuoi un caffè?;Möchtest du einen Kaffee?;Kaffee;Möchtest=vuoi (mögen)|Kaffee=caffè
+Che fai domani?;Was machst du morgen?;machst;Was=che cosa|machst=fai (machen)
+Non ho programmi.;Ich habe keine Pläne.;Pläne;habe=ho (haben)|Pläne=programmi
+Visito i miei genitori.;Ich besuche meine Eltern.;Eltern;besuche=visito (besuchen)|Eltern=genitori
+Ci vediamo lunedì.;Wir sehen uns Montag.;Montag;sehen uns=ci vediamo (sehen)|Montag=lunedì
+Buon fine settimana!;Schönes Wochenende!;Wochenende;Schönes=bello|Wochenende=fine settimana
+Grazie, anche a te!;Danke, dir auch!;auch;Danke=grazie|auch=anche

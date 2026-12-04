@@ -1,0 +1,20 @@
+Hai già programmi per le ferie?;Hast du schon Pläne für den Urlaub?;Urlaub
+Vado una settimana in montagna.;Ich fahre eine Woche in die Berge.;Berge
+Mi piace camminare nella natura.;Ich wandere gern in der Natur.;wandere
+Sai sciare?;Kannst du Ski fahren?;Ski
+Sì, vado a sciare ogni inverno.;Ja, ich fahre jeden Winter Ski.;Winter
+Io preferisco il mare.;Ich mag lieber das Meer.;Meer
+Siamo stati in Ticino l'estate scorsa.;Wir waren letzten Sommer im Tessin.;Sommer
+Il lago era bellissimo.;Der See war wunderschön.;See
+Che hobby hai?;Welche Hobbys hast du?;Hobbys
+Corro due volte a settimana.;Ich laufe zweimal pro Woche.;laufe
+Mi piace cucinare con gli amici.;Ich koche gern mit Freunden.;koche
+Leggi molto?;Liest du viel?;Liest
+Guardo volentieri le serie TV.;Ich schaue gern Serien.;Serien
+Che cosa fai stasera?;Was machst du heute Abend?;Abend
+Vado al cinema con mia moglie.;Ich gehe mit meiner Frau ins Kino.;Kino
+Ti consiglio questo film.;Ich empfehle dir diesen Film.;Film
+Vieni anche tu domani?;Kommst du morgen auch mit?;mit
+Purtroppo non ho tempo.;Leider habe ich keine Zeit.;Zeit
+Peccato, sarà per la prossima volta!;Schade, dann beim nächsten Mal!;Mal
+Mi sono proprio divertito.;Ich hatte wirklich viel Spaß.;Spaß

@@ -1,0 +1,15 @@
+Un caffè, per favore.;Einen Kaffee, bitte.;Kaffee;Kaffee=caffè|bitte=per favore
+Bevo un tè.;Ich trinke einen Tee.;trinke;trinke=bevo (trinken)|Tee=tè
+Mangio una torta.;Ich esse einen Kuchen.;Kuchen;esse=mangio (essen)|Kuchen=torta
+L'acqua è fredda.;Das Wasser ist kalt.;kalt;Wasser=acqua|kalt=fredda
+La zuppa è calda.;Die Suppe ist heiß.;Suppe;Suppe=zuppa|heiß=calda
+Vorrei del pane.;Ich möchte etwas Brot.;Brot;möchte=vorrei (mögen)|etwas=un po' di|Brot=pane
+Hai fame?;Hast du Hunger?;Hunger;Hast=hai (haben)|Hunger=fame
+Ho molta sete.;Ich habe großen Durst.;Durst;habe=ho (haben)|großen=grande|Durst=sete
+Il gelato è buono.;Das Eis ist lecker.;lecker;Eis=gelato|lecker=buono
+Paghiamo adesso.;Wir bezahlen jetzt.;bezahlen;bezahlen=paghiamo (bezahlen)|jetzt=adesso
+Il tavolo è libero.;Der Tisch ist frei.;Tisch;Tisch=tavolo|frei=libero
+Prendo una birra.;Ich nehme ein Bier.;nehme;nehme=prendo (nehmen)|Bier=birra
+Il succo è dolce.;Der Saft ist süß.;Saft;Saft=succo|süß=dolce
+Il latte, per favore.;Die Milch, bitte.;Milch;Milch=latte|bitte=per favore
+Molte grazie, arrivederci!;Vielen Dank, auf Wiedersehen!;Dank;Vielen Dank=molte grazie|auf Wiedersehen=arrivederci

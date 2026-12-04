@@ -1,0 +1,20 @@
+Confondo sempre gli articoli.;Ich verwechsle immer die Artikel.;Artikel
+Non so mai se è der, die o das.;Ich weiß nie, ob es der, die oder das heißt.;weiß
+Il verbo sta sempre in fondo alla frase.;Das Verb steht immer am Ende des Satzes.;Verb
+Le parole tedesche sono troppo lunghe.;Die deutschen Wörter sind viel zu lang.;lang
+Non riesco a pronunciare la lettera ö.;Ich kann den Buchstaben ö nicht aussprechen.;aussprechen
+Mi correggi, per favore?;Kannst du mich bitte korrigieren?;korrigieren
+Correggimi pure se sbaglio.;Korrigiere mich ruhig, wenn ich einen Fehler mache.;Fehler
+Ho fatto di nuovo un errore.;Ich habe schon wieder einen Fehler gemacht.;gemacht
+Mi imbarazza un po' parlare tedesco.;Es ist mir etwas peinlich, Deutsch zu sprechen.;peinlich
+Mi è venuta in mente solo la parola italiana.;Mir ist nur das italienische Wort eingefallen.;eingefallen
+Mescolo spesso italiano e tedesco.;Ich mische oft Italienisch und Deutsch.;mische
+Dopo un'ora di tedesco sono stanco.;Nach einer Stunde Deutsch bin ich müde.;müde
+Il dativo mi fa impazzire.;Der Dativ macht mich verrückt.;verrückt
+Il Perfekt è più difficile del presente.;Das Perfekt ist schwieriger als das Präsens.;schwieriger
+Non so quando si dice in o auf.;Ich weiß nicht, wann man in oder auf sagt.;wann
+Ho dimenticato la parola giusta.;Ich habe das richtige Wort vergessen.;vergessen
+Ogni giorno imparo qualcosa di nuovo.;Jeden Tag lerne ich etwas Neues.;Neues
+Faccio ancora molti errori, ma sto migliorando.;Ich mache noch viele Fehler, aber ich werde besser.;werde
+Gli errori fanno parte dell'imparare.;Fehler gehören zum Lernen dazu.;gehören
+Piano piano vado avanti.;Schritt für Schritt komme ich weiter.;Schritt

@@ -1,0 +1,20 @@
+Buongiorno!;Guten Morgen!;Morgen;Guten Morgen=buongiorno
+Come stai?;Wie geht es dir?;geht;Wie geht es dir=come stai (gehen)
+Vuoi un caffè?;Willst du einen Kaffee?;Kaffee;Willst=vuoi (wollen)|Kaffee=caffè
+Sì, grazie.;Ja, danke.;danke;Ja=sì|danke=grazie
+Un tè, per favore.;Einen Tee, bitte.;Tee;Tee=tè|bitte=per favore
+Con latte.;Mit Milch.;Milch;Mit=con|Milch=latte
+Facciamo una pausa?;Machen wir Pause?;Pause;Machen=facciamo (machen)|Pause=pausa
+Buon appetito!;Guten Appetit!;Appetit;Guten Appetit=buon appetito
+Hai fame?;Hast du Hunger?;Hunger;Hast=hai (haben)|Hunger=fame
+Oggi fa caldo.;Heute ist es warm.;warm;Heute=oggi|warm=caldo
+La finestra è aperta.;Das Fenster ist offen.;Fenster;Fenster=finestra|offen=aperta
+Buona giornata!;Schönen Tag!;Tag;Schönen=bello|Tag=giorno
+A domani!;Bis morgen!;morgen;Bis=fino a|morgen=domani
+Buon weekend!;Schönes Wochenende!;Wochenende;Schönes=bello|Wochenende=fine settimana
+Scusa, sono in ritardo.;Entschuldigung, ich bin zu spät.;spät;Entschuldigung=scusa|zu spät=in ritardo
+Non c'è problema.;Kein Problem.;Problem;Kein Problem=nessun problema
+Dov'è la cucina?;Wo ist die Küche?;Küche;Wo=dove|Küche=cucina
+Dov'è il bagno?;Wo ist die Toilette?;Toilette;Wo=dove|Toilette=bagno
+Ciao!;Hallo!;Hallo;Hallo=ciao
+Ci vediamo presto!;Bis bald!;bald;Bis=fino a|bald=presto

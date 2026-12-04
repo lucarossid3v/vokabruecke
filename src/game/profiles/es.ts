@@ -1,0 +1,50 @@
+import { commonChat } from "./chat-common";
+import type { LanguageProfile } from "./types";
+
+export const es: LanguageProfile = {
+  code: "es",
+  newWordsTitle: "Palabras nuevas",
+  speechLang: "es-ES",
+  foldings: {},
+  stripMarks: true,
+  articles: ["el", "la", "los", "las", "un", "una", "unos", "unas"],
+  specialChars: ["á", "é", "í", "ó", "ú", "ñ", "ü"],
+  numbers: [
+    "cero",
+    "uno",
+    "dos",
+    "tres",
+    "cuatro",
+    "cinco",
+    "seis",
+    "siete",
+    "ocho",
+    "nueve",
+    "diez",
+    "once",
+    "doce",
+    "trece",
+    "catorce",
+    "quince",
+    "dieciséis",
+    "diecisiete",
+    "dieciocho",
+    "diecinueve",
+    "veinte",
+  ],
+  pluralMarker: "plural",
+  nounExample: "el perro",
+  chat: commonChat({
+    language: "Spanish",
+    name: "Lucía",
+    city: "Madrid",
+    examples: {
+      A0: ["Me gusta la pizza.", "¡A mí también! ¿Te gusta la pasta?"],
+      A1: ["Me gusta jugar al fútbol.", "¡Genial! Yo prefiero el tenis. ¿Juegas en un equipo?"],
+      A2: [
+        "El fin de semana fui de excursión porque hacía buen tiempo.",
+        "¡Qué bien! Yo también salí ayer porque necesitaba aire fresco. ¿Adónde fuiste?",
+      ],
+    },
+  }),
+};

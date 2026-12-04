@@ -1,0 +1,20 @@
+Sono stanco.;Ich bin müde.;bin;bin=sono (sein)|müde=stanco
+Ho fame.;Ich habe Hunger.;habe;habe=ho (haben)|Hunger=fame
+Quanti anni hai?;Wie alt bist du?;bist;Wie alt=quanti anni|bist=sei (sein)
+Ho venti anni.;Ich bin zwanzig Jahre alt.;bin;bin=sono (sein)|zwanzig=venti
+Hai ragione.;Du hast recht.;hast;hast=hai (haben)|recht=ragione
+Sei felice?;Bist du glücklich?;Bist;Bist=sei (sein)|glücklich=felice
+Lui ha un cane.;Er hat einen Hund.;hat;hat=ha (haben)|Hund=cane
+Lui è medico.;Er ist Arzt.;ist;ist=è (sein)|Arzt=medico
+Lei ha tempo.;Sie hat Zeit.;hat;hat=ha (haben)|Zeit=tempo
+Lei è a Berna.;Sie ist in Bern.;ist;ist=è (sein)|Bern=Berna
+Noi siamo amici.;Wir sind Freunde.;sind;sind=siamo (sein)|Freunde=amici
+Noi abbiamo un problema.;Wir haben ein Problem.;haben;haben=abbiamo (haben)|Problem=problema
+Siete a casa?;Seid ihr zu Hause?;Seid;Seid=siete (sein)|zu Hause=a casa
+Avete fame?;Habt ihr Hunger?;Habt;Habt=avete (haben)|Hunger=fame
+Loro sono stanchi.;Sie sind müde.;sind;Sie sind=loro sono (sein)|müde=stanchi
+Loro hanno tempo.;Sie haben Zeit.;haben;Sie haben=loro hanno (haben)|Zeit=tempo
+È libero domani?;Sind Sie morgen frei?;Sind;Sind Sie=è (sein)|morgen=domani
+Ha un minuto?;Haben Sie eine Minute?;Haben;Haben Sie=ha (haben)|Minute=minuto
+Sono in ritardo.;Ich bin zu spät.;bin;bin=sono (sein)|zu spät=in ritardo
+Ho un appuntamento.;Ich habe einen Termin.;habe;habe=ho (haben)|Termin=appuntamento

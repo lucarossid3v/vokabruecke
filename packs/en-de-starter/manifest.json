@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "en-de-starter",
+  "title": "English → German: starter",
+  "sourceLang": "en",
+  "targetLang": "de",
+  "level": "A1",
+  "author": "Luca Rossi",
+  "license": "CC BY-SA 4.0",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "words",
+      "groups": [
+        {
+          "title": "Words",
+          "collections": [
+            {
+              "file": "words/home.txt",
+              "title": "Home and objects"
+            },
+            {
+              "file": "words/food.txt",
+              "title": "Food and drinks"
+            },
+            {
+              "file": "words/city.txt",
+              "title": "City and transport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "groups": [
+        {
+          "title": "First steps",
+          "collections": [
+            {
+              "file": "sentences/introductions.txt",
+              "title": "Introducing yourself"
+            },
+            {
+              "file": "sentences/introductions_easy.txt",
+              "title": "Introducing yourself",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/cafe.txt",
+              "title": "At the café and restaurant"
+            },
+            {
+              "file": "sentences/cafe_easy.txt",
+              "title": "At the café and restaurant",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/directions.txt",
+              "title": "In town"
+            },
+            {
+              "file": "sentences/directions_easy.txt",
+              "title": "In town",
+              "difficulty": "easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "groups": [
+        {
+          "title": "Articles",
+          "collections": [
+            {
+              "file": "cases/articles.txt",
+              "title": "Nominative, accusative, dative"
+            }
+          ]
+        },
+        {
+          "title": "Pronouns",
+          "collections": [
+            {
+              "file": "cases/pronouns.txt",
+              "title": "Personal pronouns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passive",
+      "groups": [
+        {
+          "title": "Listening",
+          "collections": [
+            {
+              "file": "passive_listen/first-day.csv",
+              "title": "First day in a new city"
+            },
+            {
+              "file": "passive_listen/restaurant.csv",
+              "title": "At the restaurant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reference",
+      "groups": [
+        {
+          "title": "Grammar",
+          "collections": [
+            {
+              "file": "reference/articles-and-genders.md",
+              "title": "Articles and genders"
+            },
+            {
+              "file": "reference/cases.md",
+              "title": "The cases"
+            },
+            {
+              "file": "reference/sein-and-haben.md",
+              "title": "sein and haben"
+            },
+            {
+              "file": "reference/regular-verbs.md",
+              "title": "Regular verbs"
+            },
+            {
+              "file": "reference/word-order.md",
+              "title": "Word order"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

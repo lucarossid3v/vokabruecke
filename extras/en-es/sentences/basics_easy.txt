@@ -1,0 +1,10 @@
+I am from London.;Soy de Londres.;Soy;Londres=London
+My name is Sam.;Me llamo Sam.;llamo;llamo=I am called (llamarse)
+I have a dog.;Tengo un perro.;perro;Tengo=I have (tener)|perro=dog
+The house is big.;La casa es grande.;grande;casa=house|grande=big
+We live here.;Vivimos aquí.;aquí;Vivimos=we live (vivir)|aquí=here
+Do you speak English?;¿Hablas inglés?;Hablas;Hablas=you speak (hablar)|inglés=English
+I am tired today.;Hoy estoy cansado.;cansado;Hoy=today|cansado=tired
+She reads a book.;Ella lee un libro.;lee;lee=reads (leer)|libro=book
+It is very cold.;Hace mucho frío.;frío;mucho=a lot|frío=cold
+See you tomorrow.;Hasta mañana.;mañana;mañana=tomorrow

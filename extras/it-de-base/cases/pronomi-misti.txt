@@ -1,0 +1,22 @@
+Il capo mi vede.;Der Chef sieht mich.;mich;A;oggetto di sehen
+Il capo mi aiuta.;Der Chef hilft mir.;mir;D;helfen + Dativ
+Ti chiamo.;Ich rufe dich an.;dich;A;oggetto di anrufen
+Ti rispondo.;Ich antworte dir.;dir;D;antworten + Dativ
+Lo conosco.;Ich kenne ihn.;ihn;A;oggetto di kennen
+Gli parlo.;Ich spreche mit ihm.;ihm;D;mit + Dativ
+La vedo.;Ich sehe sie.;sie;A;oggetto di sehen
+Le scrivo.;Ich schreibe ihr.;ihr;D;schreiben: a chi → Dativ
+Ci aspetta.;Er wartet auf uns.;uns;A;auf + Akkusativ
+Ci dà il file.;Er gibt uns die Datei.;uns;D;geben: a chi → Dativ
+Vi vedo.;Ich sehe euch.;euch;A;oggetto di sehen
+Vi aiuto.;Ich helfe euch.;euch;D;helfen + Dativ
+Il regalo è per lui.;Das Geschenk ist für ihn.;ihn;A;für + Akkusativ
+Il regalo piace a lui.;Das Geschenk gefällt ihm.;ihm;D;gefallen + Dativ
+Senza di me non funziona.;Ohne mich funktioniert es nicht.;mich;A;ohne + Akkusativ
+Con me funziona.;Mit mir funktioniert es.;mir;D;mit + Dativ
+Questo è per Lei.;Das ist für Sie.;Sie;A;für + Akkusativ
+Questo piace a Lei.;Das gefällt Ihnen.;Ihnen;D;gefallen + Dativ
+Lui mi ringrazia.;Er dankt mir.;mir;D;danken + Dativ
+Lui mi invita.;Er lädt mich ein.;mich;A;oggetto di einladen
+Lei ti aiuta.;Sie hilft dir.;dir;D;helfen + Dativ
+Lei ti cerca.;Sie sucht dich.;dich;A;oggetto di suchen

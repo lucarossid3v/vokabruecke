@@ -1,0 +1,20 @@
+Io sono di Lugano.;Ich bin aus Lugano.;bin
+Dopo il lavoro sono stanco morto.;Nach der Arbeit bin ich todmüde.;bin
+Tu sei molto gentile.;Du bist sehr freundlich.;bist
+Dove sei adesso?;Wo bist du gerade?;bist
+Sei già in ufficio?;Bist du schon im Büro?;Bist
+Lui è il mio capo.;Er ist mein Chef.;ist
+Lei è in riunione.;Sie ist in einer Besprechung.;ist
+Il caffè è ancora caldo.;Der Kaffee ist noch heiß.;ist
+Noi siamo in ritardo.;Wir sind zu spät.;sind
+Siamo colleghi da tre anni.;Wir sind seit drei Jahren Kollegen.;sind
+Ragazzi, siete pronti?;Seid ihr bereit?;Seid
+Voi siete sempre puntuali.;Ihr seid immer pünktlich.;seid
+I ragazzi sono al bar.;Die Jungs sind an der Bar.;sind
+Da quanto tempo è qui, signor Keller?;Seit wann sind Sie hier, Herr Keller?;sind
+È di Zurigo, signora Keller?;Sind Sie aus Zürich, Frau Keller?;Sind
+Ieri ero a casa.;Gestern war ich zu Hause.;war
+Il film era noioso.;Der Film war langweilig.;war
+Eravamo allo stadio.;Wir waren im Stadion.;waren
+Voi eravate in vacanza?;Wart ihr im Urlaub?;Wart
+Sono stato a Berna.;Ich bin in Bern gewesen.;bin

@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "id": "en-de-example",
+  "title": "English → German: example",
+  "sourceLang": "en",
+  "targetLang": "de",
+  "level": "A1",
+  "author": "Vokabrücke",
+  "license": "CC BY-SA 4.0",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "words",
+      "groups": [
+        { "title": "Words", "collections": [{ "file": "words/at-home.txt", "title": "At home" }] }
+      ]
+    },
+    {
+      "type": "sentences",
+      "groups": [
+        {
+          "title": "Sentences",
+          "collections": [
+            { "file": "sentences/office.txt", "title": "Office" },
+            { "file": "sentences/office_easy.txt", "title": "Office", "difficulty": "easy" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "groups": [
+        {
+          "title": "Articles",
+          "collections": [{ "file": "cases/articles.txt", "title": "Articles" }]
+        }
+      ]
+    },
+    {
+      "type": "passive",
+      "groups": [
+        { "collections": [{ "file": "passive_listen/first-day.csv", "title": "First day" }] }
+      ]
+    },
+    {
+      "type": "reference",
+      "groups": [{ "title": "Verbs", "collections": [{ "file": "reference/sein.md" }] }]
+    }
+  ]
+}

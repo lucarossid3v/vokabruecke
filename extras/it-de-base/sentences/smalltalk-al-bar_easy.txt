@@ -1,0 +1,20 @@
+Che bevi?;Was trinkst du?;trinkst;Was=che cosa|trinkst=bevi (trinken)
+Una birra, per favore.;Ein Bier, bitte.;Bier;Bier=birra|bitte=per favore
+Per me un caffè.;Für mich einen Kaffee.;Kaffee;Für mich=per me|Kaffee=caffè
+Un'acqua, per favore.;Ein Wasser, bitte.;Wasser;Wasser=acqua|bitte=per favore
+Salute!;Prost!;Prost;Prost=salute
+Offro io!;Das geht auf mich!;mich;geht auf mich=offro io (gehen)
+Pago con la carta.;Ich zahle mit Karte.;zahle;zahle=pago (zahlen)|Karte=carta
+Il conto, per favore.;Die Rechnung, bitte.;Rechnung;Rechnung=conto|bitte=per favore
+Va bene così.;Stimmt so.;Stimmt;Stimmt so=va bene così (stimmen)
+È libero qui?;Ist hier frei?;frei;Ist=è (sein)|frei=libero
+Sì, siediti.;Ja, setz dich.;setz;setz dich=siediti (sich setzen)
+Vieni spesso qui?;Kommst du oft hierher?;oft;Kommst=vieni (kommen)|oft=spesso
+Vengo il venerdì.;Ich komme freitags.;freitags;komme=vengo (kommen)|freitags=il venerdì
+Hai fame?;Hast du Hunger?;Hunger;Hast=hai (haben)|Hunger=fame
+Le patatine sono buone.;Die Pommes sind lecker.;lecker;Pommes=patatine|lecker=buone
+Ancora una birra?;Noch ein Bier?;Noch;Noch=ancora|Bier=birra
+No, grazie. Basta.;Nein, danke. Genug.;Genug;Nein=no|danke=grazie|Genug=basta
+La serata è bella.;Der Abend ist schön.;Abend;Abend=serata|schön=bella
+Che bella chiacchierata!;Was für ein nettes Gespräch!;Gespräch;nettes=bello|Gespräch=conversazione
+Vado a casa. Ciao!;Ich gehe nach Hause. Tschüss!;gehe;gehe=vado (gehen)|nach Hause=a casa

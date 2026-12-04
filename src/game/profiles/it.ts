@@ -1,0 +1,50 @@
+import { commonChat } from "./chat-common";
+import type { LanguageProfile } from "./types";
+
+export const it: LanguageProfile = {
+  code: "it",
+  newWordsTitle: "Parole nuove",
+  speechLang: "it-IT",
+  foldings: {},
+  stripMarks: true,
+  articles: ["il", "lo", "la", "l'", "i", "gli", "le", "un", "uno", "una", "un'"],
+  specialChars: ["à", "è", "é", "ì", "ò", "ù"],
+  numbers: [
+    "zero",
+    "uno",
+    "due",
+    "tre",
+    "quattro",
+    "cinque",
+    "sei",
+    "sette",
+    "otto",
+    "nove",
+    "dieci",
+    "undici",
+    "dodici",
+    "tredici",
+    "quattordici",
+    "quindici",
+    "sedici",
+    "diciassette",
+    "diciotto",
+    "diciannove",
+    "venti",
+  ],
+  pluralMarker: "plurale",
+  nounExample: "il cane",
+  chat: commonChat({
+    language: "Italian",
+    name: "Giulia",
+    city: "Roma",
+    examples: {
+      A0: ["Mi piace la pizza.", "Anche a me! Ti piace la pasta?"],
+      A1: ["Mi piace giocare a calcio.", "Bello! Io preferisco il tennis. Giochi in una squadra?"],
+      A2: [
+        "Nel weekend ho fatto un'escursione perché il tempo era bello.",
+        "Che bello! Anch'io ieri sono uscita, perché avevo bisogno di aria fresca. Dove sei andato?",
+      ],
+    },
+  }),
+};

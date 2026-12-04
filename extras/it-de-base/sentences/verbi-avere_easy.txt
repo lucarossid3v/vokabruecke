@@ -1,0 +1,20 @@
+Hai tempo?;Hast du Zeit?;Hast;Hast=hai (haben)|Zeit=tempo
+Ho tempo.;Ich habe Zeit.;habe;habe=ho (haben)|Zeit=tempo
+Ho fame.;Ich habe Hunger.;habe;habe=ho (haben)|Hunger=fame
+Ho sete.;Ich habe Durst.;habe;habe=ho (haben)|Durst=sete
+Ho una domanda.;Ich habe eine Frage.;habe;habe=ho (haben)|Frage=domanda
+Hai un'idea?;Hast du eine Idee?;Hast;Hast=hai (haben)|Idee=idea
+Hai ragione.;Du hast recht.;hast;hast=hai (haben)|recht=ragione
+Lui ha un biglietto.;Er hat ein Ticket.;hat;hat=ha (haben)|Ticket=biglietto
+Lei ha una sorella.;Sie hat eine Schwester.;hat;hat=ha (haben)|Schwester=sorella
+La squadra ha un piano.;Das Team hat einen Plan.;hat;Team=squadra|hat=ha (haben)|Plan=piano
+Abbiamo una pausa.;Wir haben eine Pause.;haben;haben=abbiamo (haben)|Pause=pausa
+Abbiamo fame.;Wir haben Hunger.;haben;haben=abbiamo (haben)|Hunger=fame
+Avete tempo?;Habt ihr Zeit?;Habt;Habt=avete (haben)|Zeit=tempo
+Voi avete un problema.;Ihr habt ein Problem.;habt;habt=avete (haben)|Problem=problema
+Loro hanno un cane.;Sie haben einen Hund.;haben;Sie haben=loro hanno (haben)|Hund=cane
+I colleghi hanno tempo.;Die Kollegen haben Zeit.;haben;haben=hanno (haben)|Zeit=tempo
+Ha una domanda?;Haben Sie eine Frage?;Haben;Haben Sie=ha (haben)|Frage=domanda
+Ha il mio numero?;Haben Sie meine Nummer?;Haben;Haben Sie=ha (haben)|Nummer=numero
+Ha un appuntamento?;Haben Sie einen Termin?;Haben;Haben Sie=ha (haben)|Termin=appuntamento
+Hai un caffè?;Hast du einen Kaffee?;Hast;Hast=hai (haben)|Kaffee=caffè

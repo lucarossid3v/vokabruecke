@@ -1,0 +1,20 @@
+Controlli il mio codice?;Prüfst du meinen Code?;Code;Prüfst=controlli (prüfen)|meinen=mio|Code=codice
+Il codice è chiaro.;Der Code ist klar.;klar;Code=codice|klar=chiaro
+Il codice è buono.;Der Code ist gut.;gut;Code=codice|gut=buono
+La funzione è lunga.;Die Funktion ist lang.;lang;Funktion=funzione|lang=lunga
+La funzione è corta.;Die Funktion ist kurz.;kurz;Funktion=funzione|kurz=corta
+Manca un test.;Ein Test fehlt.;fehlt;Test=test|fehlt=manca (fehlen)
+Scrivo un commento.;Ich schreibe einen Kommentar.;Kommentar;schreibe=scrivo (schreiben)|Kommentar=commento
+Cambio il nome.;Ich ändere den Namen.;Namen;ändere=cambio (ändern)|Namen=nome
+Va bene per me.;Das ist gut für mich.;mich;gut=bene|für mich=per me
+Ottimo lavoro!;Gute Arbeit!;Arbeit;Gute=buono|Arbeit=lavoro
+Apro un ticket.;Ich öffne ein Ticket.;öffne;öffne=apro (öffnen)|Ticket=ticket
+Chiudo il ticket.;Ich schließe das Ticket.;schließe;schließe=chiudo (schließen)|Ticket=ticket
+Il ticket è per te.;Das Ticket ist für dich.;dich;Ticket=ticket|für dich=per te
+Qual è lo stato?;Was ist der Status?;Status;Was=cosa|Status=stato
+Il ticket è aperto.;Das Ticket ist offen.;offen;Ticket=ticket|offen=aperto
+Il ticket è chiuso.;Das Ticket ist geschlossen.;geschlossen;Ticket=ticket|geschlossen=chiuso (schließen)
+La modifica è piccola.;Die Änderung ist klein.;klein;Änderung=modifica|klein=piccola
+Non capisco questa riga.;Ich verstehe diese Zeile nicht.;Zeile;verstehe … nicht=non capisco (verstehen)|Zeile=riga
+Testo il codice.;Ich teste den Code.;teste;teste=testo (testen)|Code=codice
+Manca la documentazione.;Die Dokumentation fehlt.;Dokumentation;Dokumentation=documentazione|fehlt=manca (fehlen)

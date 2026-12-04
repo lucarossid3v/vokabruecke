@@ -1,0 +1,22 @@
+Vado al lavoro in bus.;Ich fahre mit dem Bus zur Arbeit.;dem;D;mit + Dativ
+Parlo con la collega.;Ich spreche mit der Kollegin.;der;D;mit + Dativ
+Aiuto il collega.;Ich helfe dem Kollegen.;dem;D;helfen + Dativ
+Ringrazio la collega.;Ich danke der Kollegin.;der;D;danken + Dativ
+Il libro piace al capo.;Das Buch gefällt dem Chef.;dem;D;gefallen + Dativ
+Sono dal medico.;Ich bin bei dem Arzt.;dem;D;bei + Dativ
+Vengo da un amico.;Ich komme von einem Freund.;einem;D;von + Dativ
+Vado dal medico.;Ich gehe zu dem Arzt.;dem;D;zu + Dativ
+Vado dalla collega.;Ich gehe zu der Kollegin.;der;D;zu + Dativ
+Vengo dall'ufficio.;Ich komme aus dem Büro.;dem;D;aus + Dativ
+Dopo la riunione ho fame.;Nach der Besprechung habe ich Hunger.;der;D;nach + Dativ
+Scrivo con la penna.;Ich schreibe mit einem Stift.;einem;D;mit + Dativ
+Lavoro con un computer vecchio.;Ich arbeite mit einem alten Computer.;einem;D;mit + Dativ
+Do il libro al collega.;Ich gebe dem Kollegen das Buch.;dem;D;geben: a chi → Dativ
+Mostro il file alla collega.;Ich zeige der Kollegin die Datei.;der;D;zeigen: a chi → Dativ
+Scrivo un'e-mail al capo.;Ich schreibe dem Chef eine E-Mail.;dem;D;schreiben: a chi → Dativ
+Rispondo al cliente.;Ich antworte dem Kunden.;dem;D;antworten + Dativ
+Il cliente parla con il capo.;Der Kunde spricht mit dem Chef.;dem;D;mit + Dativ
+Oggi sono da un dentista.;Heute bin ich bei einem Zahnarzt.;einem;D;bei + Dativ
+Il regalo è della collega.;Das Geschenk ist von der Kollegin.;der;D;von + Dativ
+Aspetto con il collega.;Ich warte mit dem Kollegen.;dem;D;mit + Dativ
+Vengo da una città piccola.;Ich komme aus einer kleinen Stadt.;einer;D;aus + Dativ

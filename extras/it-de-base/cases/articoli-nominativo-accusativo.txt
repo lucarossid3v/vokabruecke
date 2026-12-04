@@ -1,0 +1,28 @@
+Il cane dorme.;Der Hund schläft.;Der;N;soggetto
+Vedo il cane.;Ich sehe den Hund.;den;A;oggetto di sehen
+La collega ha una domanda.;Die Kollegin hat eine Frage.;eine;A;oggetto di haben
+Il capo legge il rapporto.;Der Chef liest den Bericht.;den;A;oggetto di lesen
+Il capo è gentile.;Der Chef ist nett.;Der;N;soggetto
+Compro un caffè.;Ich kaufe einen Kaffee.;einen;A;oggetto di kaufen
+Il caffè è caldo.;Der Kaffee ist heiß.;Der;N;soggetto
+Ho un computer nuovo.;Ich habe einen neuen Computer.;einen;A;oggetto di haben
+Il computer è lento.;Der Computer ist langsam.;Der;N;soggetto
+Cerco il file.;Ich suche die Datei.;die;A;oggetto di suchen
+La riunione comincia adesso.;Die Besprechung beginnt jetzt.;Die;N;soggetto
+Scrivo un'e-mail.;Ich schreibe eine E-Mail.;eine;A;oggetto di schreiben
+Il collega scrive il codice.;Der Kollege schreibt den Code.;den;A;oggetto di schreiben
+Il codice funziona.;Der Code funktioniert.;Der;N;soggetto
+Il ticket è aperto.;Das Ticket ist offen.;Das;N;soggetto
+Chiudo il ticket.;Ich schließe das Ticket.;das;A;oggetto di schließen
+Prendo un tè.;Ich nehme einen Tee.;einen;A;oggetto di nehmen
+Un collega chiama.;Ein Kollege ruft an.;Ein;N;soggetto
+Chiamo un collega.;Ich rufe einen Kollegen an.;einen;A;oggetto di anrufen
+Ha una buona idea.;Er hat eine gute Idee.;eine;A;oggetto di haben
+La stampante è rotta.;Der Drucker ist kaputt.;Der;N;soggetto
+Riavvio il server.;Ich starte den Server neu.;den;A;oggetto di neu starten
+Il server è offline.;Der Server ist offline.;Der;N;soggetto
+Leggo la mail.;Ich lese die Mail.;die;A;oggetto di lesen
+Il progetto è interessante.;Das Projekt ist interessant.;Das;N;soggetto
+Finiamo il progetto.;Wir beenden das Projekt.;das;A;oggetto di beenden
+Vorrei una tazza di caffè.;Ich möchte eine Tasse Kaffee.;eine;A;oggetto di möchten
+Un amico mi aspetta.;Ein Freund wartet auf mich.;Ein;N;soggetto

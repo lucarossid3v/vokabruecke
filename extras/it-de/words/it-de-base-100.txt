@@ -1,0 +1,100 @@
+uno;eins
+due;zwei
+tre;drei
+quattro;vier
+cinque;fünf
+sei;sechs
+sette;sieben
+otto;acht
+nove;neun
+dieci;zehn
+rosso;rot
+blu;blau
+verde;grün
+giallo;gelb
+nero;schwarz
+bianco;weiß
+arancione;orange
+viola;lila
+marrone;braun
+grigio;grau
+cane;der Hund
+gatto;die Katze
+cavallo;das Pferd
+mucca;die Kuh
+maiale;das Schwein
+pecora;das Schaf
+gallina;das Huhn
+uccello;der Vogel
+pesce;der Fisch
+topo;die Maus
+leone;der Löwe
+tigre;der Tiger
+orso;der Bär
+elefante;der Elefant
+coniglio;das Kaninchen
+madre;die Mutter
+padre;der Vater
+fratello;der Bruder
+sorella;die Schwester
+figlio;der Sohn
+figlia;die Tochter
+nonno;der Großvater
+nonna;die Großmutter
+zio;der Onkel
+zia;die Tante
+pane;das Brot
+acqua;das Wasser
+latte;die Milch
+formaggio;der Käse
+uovo;das Ei
+mela;der Apfel
+banana;die Banane
+carne;das Fleisch
+riso;der Reis
+pasta;die Nudeln
+zucchero;der Zucker
+sale;das Salz
+olio;das Öl
+vino;der Wein
+caffè;der Kaffee
+casa;das Haus
+porta;die Tür
+finestra;das Fenster
+tavolo;der Tisch
+sedia;der Stuhl
+letto;das Bett
+libro;das Buch
+penna;der Stift
+orologio;die Uhr
+chiave;der Schlüssel
+specchio;der Spiegel
+lampada;die Lampe
+armadio;der Schrank
+cucina;die Küche
+bagno;das Badezimmer
+sole;die Sonne
+luna;der Mond
+stella;der Stern
+cielo;der Himmel
+mare;das Meer
+montagna;der Berg
+fiume;der Fluss
+albero;der Baum
+fiore;die Blume
+pioggia;der Regen
+testa;der Kopf
+mano;die Hand
+piede;der Fuß
+occhio;das Auge
+orecchio;das Ohr
+naso;die Nase
+bocca;der Mund
+braccio;der Arm
+gamba;das Bein
+cuore;das Herz
+giorno;der Tag
+notte;die Nacht
+settimana;die Woche
+mese;der Monat
+anno;das Jahr

@@ -1,0 +1,20 @@
+Pronto, parla Marco Bianchi.;Hallo, hier ist Marco Bianchi.;hier;Hallo=pronto|hier ist=qui è
+Buongiorno.;Guten Tag.;Tag;Guten Tag=buongiorno
+Come posso aiutarla?;Wie kann ich Ihnen helfen?;helfen;kann=posso (können)|Ihnen=a lei|helfen=aiutare
+Vorrei parlare con la signora Keller.;Ich möchte Frau Keller sprechen.;sprechen;möchte=vorrei (mögen)|Frau=signora|sprechen=parlare
+Un momento, per favore.;Einen Moment, bitte.;Moment;Moment=momento|bitte=per favore
+La signora Keller non c'è.;Frau Keller ist nicht hier.;nicht;Frau=signora|nicht=non|hier=qui
+Richiami più tardi?;Rufen Sie später an?;später;Rufen … an=chiamare (anrufen)|später=più tardi
+Ha un messaggio?;Haben Sie eine Nachricht?;Nachricht;Haben=avere|Nachricht=messaggio
+Il suo nome, per favore?;Ihr Name, bitte?;Name;Ihr=suo|Name=nome
+Il suo numero, per favore?;Ihre Nummer, bitte?;Nummer;Ihre=suo|Nummer=numero
+Le scrivo una e-mail.;Ich schreibe Ihnen eine E-Mail.;schreibe;schreibe=scrivo (schreiben)|Ihnen=a lei|E-Mail=e-mail
+Gentile signor Weber,;Guten Tag, Herr Weber,;Herr;Herr=signor|Guten Tag=buongiorno
+Cordiali saluti;Freundliche Grüße;Grüße;Freundliche=cordiali|Grüße=saluti
+Il documento è in allegato.;Das Dokument ist im Anhang.;Anhang;Dokument=documento|im Anhang=in allegato
+Grazie per la risposta.;Danke für Ihre Antwort.;Antwort;Danke=grazie|Antwort=risposta
+Ho la sua e-mail.;Ich habe Ihre E-Mail.;E-Mail;habe=ho (haben)|Ihre=sua|E-Mail=e-mail
+La riunione è alle dieci.;Das Meeting ist um zehn Uhr.;Uhr;Meeting=riunione|um zehn Uhr=alle dieci
+Mi manda la fattura?;Schicken Sie die Rechnung?;Rechnung;Schicken=mandare (schicken)|Rechnung=fattura
+Mi dispiace.;Es tut mir leid.;leid;tut mir leid=mi dispiace (leidtun)
+Arrivederci.;Auf Wiedersehen.;Wiedersehen;Auf Wiedersehen=arrivederci

@@ -1,0 +1,32 @@
+You are preparing very easy fill-in-the-blank sentences, with a mini glossary, for a language-learning app.
+
+Source language (the learner knows it): {{sourceLanguage}}
+Target language (the learner studies it): {{targetLanguage}}
+Level (CEFR): A1 or lower
+Topic: {{topic}}
+Number of sentences: {{count}}
+
+Format: one sentence per line, four fields separated by semicolons:
+<sentence in {{sourceLanguage}}>;<same sentence in {{targetLanguage}}>;<word to fill in>;<glossary>
+
+The glossary has 2 to 4 items separated by "|". LEFT of "=" is a {{targetLanguage}} word taken from the second field; RIGHT of "=" is its meaning in {{sourceLanguage}}:
+<{{targetLanguage}} word>=<{{sourceLanguage}} meaning>|<{{targetLanguage}} word>=<{{sourceLanguage}} meaning>
+Never put words in {{sourceLanguage}} on the left of "=".
+
+Rules:
+- Exactly three semicolons per line. Never use ";", "|" or "=" inside a sentence.
+- No header line, no numbering, no empty fields.
+- The first field is a translation in {{sourceLanguage}}, the second is in {{targetLanguage}}: never the same text twice.
+- {{targetLanguage}} sentences of 3 to 6 words, present tense, basic vocabulary.
+- The third field is ONE word copied character by character from the {{targetLanguage}} sentence. It must stand on its own in the sentence and appear only once. Never use "…" in the third field.
+- A term is one word, or a few words that are next to each other in the sentence. Every glossary term is copied character by character from the {{targetLanguage}} sentence (the inflected form as it appears there, for example "starts" if the sentence says "starts", never the infinitive "start"). The translation after "=" is in {{sourceLanguage}}; for a verb, add the infinitive in parentheses after it.
+- Only exception: if a verb is split into two pieces in the sentence, write both pieces separated by "…", for example: starte … neu=restart (neu starten)
+- No {{targetLanguage}} sentence appears twice.
+
+Example of the format (English → German):
+I restart the computer.;Ich starte den Computer neu.;Computer;starte … neu=restart (neu starten)|Computer=computer
+The meeting starts now.;Das Meeting beginnt jetzt.;beginnt;beginnt=starts (beginnen)|jetzt=now
+The example above is for another learner and only shows the format. Your lines must use {{sourceLanguage}} first and {{targetLanguage}} second, with the glossary translations in {{sourceLanguage}}.
+
+Before answering, check on every line that the third field and every word on the left of "=" really occur in the second field.
+Answer with the whole file inside a single code block and write nothing outside it.

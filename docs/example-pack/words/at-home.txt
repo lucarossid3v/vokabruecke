@@ -1,0 +1,7 @@
+house;das Haus
+house (plural);die Häuser
+table;der Tisch
+table (plural);die Tische
+door;die Tür
+to cook;kochen
+small;klein

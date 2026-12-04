@@ -1,0 +1,20 @@
+Scusa, hai un minuto?;Entschuldigung, hast du Zeit?;Zeit;Entschuldigung=scusa|hast=hai (haben)|Zeit=tempo
+Mi aiuti, per favore?;Hilfst du mir bitte?;Hilfst;Hilfst=aiuti (helfen)|bitte=per favore
+Non capisco.;Ich verstehe nicht.;verstehe;verstehe nicht=non capisco (verstehen)
+Ripeti, per favore.;Bitte noch einmal.;einmal;bitte=per favore|noch einmal=ancora una volta
+Più lentamente, per favore.;Langsamer, bitte.;Langsamer;Langsamer=più lentamente|bitte=per favore
+Dov'è la stampante?;Wo ist der Drucker?;Drucker;Wo=dove|Drucker=stampante
+La stampante non funziona.;Der Drucker funktioniert nicht.;funktioniert;Drucker=stampante|funktioniert nicht=non funziona (funktionieren)
+Ho bisogno di una password.;Ich brauche ein Passwort.;brauche;brauche=ho bisogno di (brauchen)|Passwort=password
+Chi è il capo?;Wer ist der Chef?;Chef;Wer=chi|Chef=capo
+Dov'è il computer?;Wo ist der Computer?;Computer;Wo=dove|Computer=computer
+Il computer non va.;Der Computer geht nicht.;geht;Computer=computer|geht nicht=non va (gehen)
+Grazie mille!;Vielen Dank!;Dank;Vielen Dank=grazie mille
+Ho una domanda.;Ich habe eine Frage.;Frage;habe=ho (haben)|Frage=domanda
+Mandi il documento?;Schickst du das Dokument?;Dokument;Schickst=mandi (schicken)|Dokument=documento
+Dov'è la cartella?;Wo ist der Ordner?;Ordner;Wo=dove|Ordner=cartella
+Un momento, arrivo.;Moment, ich komme.;komme;Moment=momento|komme=arrivo (kommen)
+Non lo so.;Ich weiß es nicht.;weiß;weiß … nicht=non so (wissen)
+Mi dispiace.;Es tut mir leid.;leid;tut mir leid=mi dispiace (leidtun)
+Dov'è la chiave?;Wo ist der Schlüssel?;Schlüssel;Wo=dove|Schlüssel=chiave
+Ho un problema.;Ich habe ein Problem.;Problem;habe=ho (haben)|Problem=problema

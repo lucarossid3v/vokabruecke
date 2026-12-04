@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "id": "it-de-extras",
+  "title": "Italiano → Tedesco: materiale extra",
+  "sourceLang": "it",
+  "targetLang": "de",
+  "level": "A1-A2",
+  "author": "Luca Rossi",
+  "license": "CC BY-SA 4.0",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "words",
+      "groups": [
+        {
+          "title": "Raccolte",
+          "collections": [
+            {
+              "file": "words/it-de-base-100.txt",
+              "title": "It De Base 100"
+            },
+            {
+              "file": "words/it-de-citta-200.txt",
+              "title": "It De Citta 200"
+            },
+            {
+              "file": "words/it-de-it-100.txt",
+              "title": "It De It 100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passive",
+      "groups": [
+        {
+          "collections": [
+            {
+              "file": "passive_listen/frasario_lavoro_it_de.csv",
+              "title": "Frasario lavoro"
+            },
+            {
+              "file": "passive_listen/frasi_300_it_de.csv",
+              "title": "Frasi 300"
+            },
+            {
+              "file": "passive_listen/frasi_varianti_it_de.csv",
+              "title": "Frasi varianti"
+            },
+            {
+              "file": "passive_listen/parole_lavoro_it_de.csv",
+              "title": "Parole lavoro"
+            },
+            {
+              "file": "passive_listen/small_talk_it_de.csv",
+              "title": "Small talk"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

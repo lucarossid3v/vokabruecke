@@ -1,0 +1,20 @@
+Com'è il team?;Wie ist das Team?;Team;Wie=come|Team=squadra
+Quanti colleghi ci sono?;Wie viele Kollegen gibt es?;Kollegen;Wie viele=quanti|Kollegen=colleghi|gibt es=ci sono (geben)
+Che tecnologia usate?;Welche Technologie nutzen Sie?;Technologie;Welche=quale|Technologie=tecnologia|nutzen=usare
+Lavorate con PHP?;Arbeiten Sie mit PHP?;PHP;Arbeiten=lavorare|mit=con
+Posso lavorare da casa?;Kann ich zu Hause arbeiten?;Hause;Kann=posso (können)|zu Hause=a casa|arbeiten=lavorare
+Quante ore si lavora?;Wie viele Stunden arbeitet man?;Stunden;Wie viele=quante|Stunden=ore|arbeitet man=si lavora (arbeiten)
+Quante ferie ci sono?;Wie viel Urlaub gibt es?;Urlaub;Wie viel=quanto|Urlaub=ferie|gibt es=c'è (geben)
+Quanto è lo stipendio?;Wie hoch ist das Gehalt?;Gehalt;hoch=alto|Gehalt=stipendio
+Dov'è l'ufficio?;Wo ist das Büro?;Büro;Wo=dove|Büro=ufficio
+Posso vedere l'ufficio?;Kann ich das Büro sehen?;sehen;Kann=posso (können)|Büro=ufficio|sehen=vedere
+Quando posso iniziare?;Wann kann ich anfangen?;anfangen;Wann=quando|kann=posso (können)|anfangen=iniziare
+Posso iniziare subito.;Ich kann sofort anfangen.;sofort;kann=posso (können)|sofort=subito|anfangen=iniziare
+Quando arriva la risposta?;Wann kommt die Antwort?;Antwort;Wann=quando|kommt=arriva (kommen)|Antwort=risposta
+Qual è il prossimo passo?;Was ist der nächste Schritt?;Schritt;nächste=prossimo|Schritt=passo
+C'è un corso?;Gibt es einen Kurs?;Kurs;Gibt es=c'è (geben)|Kurs=corso
+Il lavoro è interessante?;Ist die Arbeit interessant?;Arbeit;Arbeit=lavoro|interessant=interessante
+Quanti progetti ci sono?;Wie viele Projekte gibt es?;Projekte;Wie viele=quanti|Projekte=progetti
+Grazie per il colloquio.;Danke für das Gespräch.;Gespräch;Danke=grazie|Gespräch=colloquio
+Grazie mille.;Vielen Dank.;Dank;Vielen Dank=molte grazie
+Aspetto la sua risposta.;Ich warte auf Ihre Antwort.;warte;warte auf=aspetto (warten auf)|Antwort=risposta

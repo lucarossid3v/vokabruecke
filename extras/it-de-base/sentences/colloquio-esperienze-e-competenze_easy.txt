@@ -1,0 +1,20 @@
+Ha esperienza?;Haben Sie Erfahrung?;Erfahrung;Haben=avere|Erfahrung=esperienza
+Ho tre anni di esperienza.;Ich habe drei Jahre Erfahrung.;Jahre;habe=ho (haben)|drei=tre|Jahre=anni|Erfahrung=esperienza
+Lavoro con PHP.;Ich arbeite mit PHP.;PHP;arbeite=lavoro (arbeiten)|mit=con
+Conosco bene PHP.;Ich kenne PHP gut.;kenne;kenne=conosco (kennen)|gut=bene
+Conosco Laravel.;Ich kenne Laravel.;Laravel;kenne=conosco (kennen)
+So usare Git.;Ich kann Git benutzen.;Git;kann=so (können)|benutzen=usare
+Conosco SQL.;Ich kenne SQL.;SQL;kenne=conosco (kennen)
+Scrivo codice.;Ich schreibe Code.;schreibe;schreibe=scrivo (schreiben)|Code=codice
+Scrivo dei test.;Ich schreibe Tests.;Tests;schreibe=scrivo (schreiben)|Tests=test
+Lavoro con i database.;Ich arbeite mit Datenbanken.;Datenbanken;arbeite=lavoro (arbeiten)|Datenbanken=database
+Faccio siti web.;Ich mache Webseiten.;Webseiten;mache=faccio (machen)|Webseiten=siti web
+Lavoro con i clienti.;Ich arbeite mit Kunden.;Kunden;arbeite=lavoro (arbeiten)|Kunden=clienti
+Lavoro bene in team.;Ich arbeite gut im Team.;gut;gut=bene|im Team=in squadra
+Imparo in fretta.;Ich lerne schnell.;schnell;lerne=imparo (lernen)|schnell=in fretta
+Sono preciso.;Ich bin genau.;genau;bin=sono (sein)|genau=preciso
+Sono calmo.;Ich bin ruhig.;ruhig;ruhig=calmo
+Mi piacciono i problemi difficili.;Ich mag schwierige Probleme.;Probleme;mag=mi piace (mögen)|schwierige=difficili|Probleme=problemi
+Questo è un mio progetto.;Das ist mein Projekt.;Projekt;mein=mio|Projekt=progetto
+Posso mostrare il progetto.;Ich kann das Projekt zeigen.;zeigen;kann=posso (können)|Projekt=progetto|zeigen=mostrare
+Devo ancora imparare.;Ich muss noch lernen.;lernen;muss=devo (müssen)|noch=ancora|lernen=imparare

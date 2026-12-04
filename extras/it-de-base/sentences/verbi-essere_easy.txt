@@ -1,0 +1,20 @@
+Io sono Marco.;Ich bin Marco.;bin;bin=sono (sein)
+Sono di Lugano.;Ich bin aus Lugano.;bin;bin=sono (sein)|aus=da
+Sono stanco.;Ich bin müde.;bin;bin=sono (sein)|müde=stanco
+Tu sei gentile.;Du bist nett.;bist;bist=sei (sein)|nett=gentile
+Dove sei?;Wo bist du?;bist;Wo=dove|bist=sei (sein)
+Sei a casa?;Bist du zu Hause?;Bist;Bist=sei (sein)|zu Hause=a casa
+Lui è il capo.;Er ist der Chef.;ist;ist=è (sein)|Chef=capo
+Lei è qui.;Sie ist hier.;ist;ist=è (sein)|hier=qui
+Il caffè è caldo.;Der Kaffee ist heiß.;ist;ist=è (sein)|heiß=caldo
+Il tè è freddo.;Der Tee ist kalt.;ist;ist=è (sein)|kalt=freddo
+Noi siamo colleghi.;Wir sind Kollegen.;sind;sind=siamo (sein)|Kollegen=colleghi
+Siamo al bar.;Wir sind an der Bar.;sind;sind=siamo (sein)|Bar=bar
+Siete pronti?;Seid ihr bereit?;Seid;Seid=siete (sein)|bereit=pronti
+Voi siete puntuali.;Ihr seid pünktlich.;seid;seid=siete (sein)|pünktlich=puntuali
+Loro sono in ufficio.;Sie sind im Büro.;sind;Sie sind=loro sono (sein)|Büro=ufficio
+I colleghi sono gentili.;Die Kollegen sind nett.;sind;sind=sono (sein)|nett=gentili
+È di Zurigo?;Sind Sie aus Zürich?;Sind;Sind Sie=è (sein)|aus=da
+È il signor Keller?;Sind Sie Herr Keller?;Sind;Sind Sie=è (sein)|Herr=signor
+Il treno è puntuale?;Ist der Zug pünktlich?;Ist;Ist=è (sein)|Zug=treno
+La partita è bellissima.;Das Spiel ist super.;ist;ist=è (sein)|Spiel=partita

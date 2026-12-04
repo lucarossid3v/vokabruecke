@@ -1,0 +1,15 @@
+Dov'è il bagno?;Wo ist die Toilette?;Toilette;Wo=dove|Toilette=bagno
+Il bus arriva ora.;Der Bus kommt jetzt.;kommt;kommt=arriva (kommen)|jetzt=ora
+Il treno è in ritardo.;Der Zug hat Verspätung.;Verspätung;Zug=treno|Verspätung=ritardo
+Vada a sinistra.;Gehen Sie nach links.;links;Gehen=vada (gehen)|links=sinistra
+Poi a destra.;Dann nach rechts.;rechts;Dann=poi|rechts=destra
+La banca è là.;Die Bank ist dort.;Bank;Bank=banca|dort=là
+La stazione è vicina.;Der Bahnhof ist nah.;nah;Bahnhof=stazione|nah=vicina
+Il museo è lontano.;Das Museum ist weit.;weit;Museum=museo|weit=lontano
+Prendo il tram.;Ich nehme die Straßenbahn.;nehme;nehme=prendo (nehmen)|Straßenbahn=tram
+Cerco l'albergo.;Ich suche das Hotel.;suche;suche=cerco (suchen)|Hotel=albergo
+Vado a piedi.;Ich gehe zu Fuß.;Fuß;gehe=vado (gehen)|zu Fuß=a piedi
+Dove va questo bus?;Wohin fährt dieser Bus?;fährt;Wohin=verso dove|fährt=va (fahren)|Bus=autobus
+Mi serve un biglietto.;Ich brauche ein Ticket.;Ticket;brauche=mi serve (brauchen)|Ticket=biglietto
+La strada è lunga.;Die Straße ist lang.;Straße;Straße=strada|lang=lunga
+Il parco è qui.;Der Park ist hier.;Park;Park=parco|hier=qui

@@ -1,0 +1,18 @@
+You are writing a short reference sheet for a language-learning app.
+
+The reader knows {{sourceLanguage}} and studies {{targetLanguage}} at level {{level}} (CEFR).
+Write the explanations in {{sourceLanguage}}, with the examples in {{targetLanguage}}.
+Topic: {{topic}}
+
+Only this reduced Markdown is understood:
+- "# Title" on the first line (it is the name of the sheet), "## Heading" for the parts
+- plain paragraphs
+- bullet lists starting with "- "
+- tables with "|", with a header row and a "|---|" separator row
+- **bold**
+
+Do not use any other syntax: no numbered lists, no links, no images, no italics, no nested lists, no "###" headings, no code.
+Keep it to what fits on two or three phone screens. Tables with at most 3 columns.
+
+Check every example and every table cell for correctness before answering.
+Answer with the whole file inside a single code block and write nothing outside it.

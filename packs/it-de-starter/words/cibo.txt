@@ -1,0 +1,39 @@
+il pane;das Brot
+il burro;die Butter
+il formaggio;der Käse
+il latte;die Milch
+l'uovo;das Ei
+l'uovo (plurale);die Eier
+la carne;das Fleisch
+il pesce;der Fisch
+il pollo;das Hähnchen
+il riso;der Reis
+la pasta;die Pasta
+l'insalata;der Salat
+l'insalata (plurale);die Salate
+la verdura;das Gemüse
+la frutta;das Obst
+la mela;der Apfel
+la mela (plurale);die Äpfel
+la banana;die Banane
+la banana (plurale);die Bananen
+l'arancia;die Orange
+l'arancia (plurale);die Orangen
+il pomodoro;die Tomate
+il pomodoro (plurale);die Tomaten
+la patata;die Kartoffel
+la patata (plurale);die Kartoffeln
+la torta;der Kuchen
+la torta (plurale);die Kuchen
+il gelato;das Eis
+lo zucchero;der Zucker
+il sale;das Salz
+l'acqua;das Wasser
+il succo;der Saft
+il succo (plurale);die Säfte
+il caffè;der Kaffee
+il tè;der Tee
+la birra;das Bier
+il vino;der Wein
+mangiare;essen
+bere;trinken

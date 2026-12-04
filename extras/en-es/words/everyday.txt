@@ -1,0 +1,20 @@
+the house;la casa
+the table;la mesa
+the chair;la silla
+the door;la puerta
+the window;la ventana
+the book;el libro
+the dog;el perro
+the cat;el gato
+the car;el coche
+the street;la calle
+the city;la ciudad
+the water;el agua
+the bread;el pan
+the coffee;el café
+the milk;la leche
+the day;el día
+the night;la noche
+the friend (m);el amigo
+the child (m);el niño
+the family;la familia

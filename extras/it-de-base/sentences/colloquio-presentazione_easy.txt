@@ -1,0 +1,20 @@
+Buongiorno.;Guten Tag.;Tag;Guten Tag=buongiorno
+Mi chiamo Marco Bianchi.;Mein Name ist Marco Bianchi.;Name;Name=nome
+Sono sviluppatore.;Ich bin Entwickler.;Entwickler;bin=sono (sein)|Entwickler=sviluppatore
+Vengo dall'Italia.;Ich komme aus Italien.;Italien;komme=vengo (kommen)|aus=da|Italien=Italia
+Parlo italiano.;Ich spreche Italienisch.;spreche;spreche=parlo (sprechen)|Italienisch=italiano
+Parlo anche inglese.;Ich spreche auch Englisch.;Englisch;spreche=parlo (sprechen)|auch=anche|Englisch=inglese
+Parlo un po' di tedesco.;Ich spreche ein bisschen Deutsch.;bisschen;ein bisschen=un po'|Deutsch=tedesco
+Imparo il tedesco.;Ich lerne Deutsch.;lerne;lerne=imparo (lernen)|Deutsch=tedesco
+Lavoro con PHP.;Ich arbeite mit PHP.;arbeite;arbeite=lavoro (arbeiten)|mit=con
+Mi piace il mio lavoro.;Ich mag meine Arbeit.;Arbeit;mag=mi piace (mögen)|Arbeit=lavoro
+Sono molto motivato.;Ich bin sehr motiviert.;sehr;sehr=molto|motiviert=motivato
+Cerco un nuovo lavoro.;Ich suche eine neue Stelle.;suche;suche=cerco (suchen)|neue=nuova|Stelle=posto di lavoro
+Questo lavoro è interessante.;Diese Stelle ist interessant.;interessant;Stelle=posto di lavoro|interessant=interessante
+Grazie per l'invito.;Danke für die Einladung.;Einladung;Danke=grazie|für=per|Einladung=invito
+Piacere!;Es freut mich.;freut;freut mich=piacere (sich freuen)
+Posso presentarmi?;Darf ich mich vorstellen?;vorstellen;Darf=posso (dürfen)|vorstellen=presentare
+Questo è il mio curriculum.;Das ist mein Lebenslauf.;Lebenslauf;mein=mio|Lebenslauf=curriculum
+Sono puntuale.;Ich bin pünktlich.;pünktlich;pünktlich=puntuale
+Sono disponibile subito.;Ich habe sofort Zeit.;Zeit;habe=ho (haben)|sofort=subito|Zeit=tempo
+Lavoro volentieri in squadra.;Ich arbeite gern im Team.;Team;arbeite=lavoro (arbeiten)|gern=volentieri|Team=squadra

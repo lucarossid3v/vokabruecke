@@ -1,0 +1,15 @@
+Vorrei un caffè, per favore.;Ich möchte einen Kaffee, bitte.;Kaffee
+Avete un tavolo per due?;Haben Sie einen Tisch für zwei Personen?;Tisch
+Il menù, per favore.;Die Speisekarte, bitte.;Speisekarte
+Che cosa desidera bere?;Was möchten Sie trinken?;trinken
+Prendo la zuppa del giorno.;Ich nehme die Tagessuppe.;nehme
+Il conto, per favore.;Die Rechnung, bitte.;Rechnung
+Possiamo pagare con la carta?;Können wir mit Karte bezahlen?;bezahlen
+La pizza è molto buona.;Die Pizza schmeckt sehr gut.;schmeckt
+Un bicchiere d'acqua, per favore.;Ein Glas Wasser, bitte.;Glas
+Questo posto è libero?;Ist dieser Platz noch frei?;frei
+Per me un tè senza zucchero.;Für mich einen Tee ohne Zucker.;Zucker
+Il caffè è freddo.;Der Kaffee ist kalt.;kalt
+Cosa ci consiglia?;Was empfehlen Sie uns?;empfehlen
+Mangiamo qui o portiamo via?;Essen wir hier oder nehmen wir es mit?;hier
+Paghiamo separatamente.;Wir zahlen getrennt.;getrennt

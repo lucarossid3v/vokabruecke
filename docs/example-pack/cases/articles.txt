@@ -1,0 +1,3 @@
+I am going to work by bus.;Ich fahre mit dem Bus zur Arbeit.;dem;D;mit + Dativ
+The boss sees the colleague.;Der Chef sieht den Kollegen.;den;A;object of sehen
+The dog is sleeping.;Der Hund schläft.;Der;N;subject

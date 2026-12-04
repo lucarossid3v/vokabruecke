@@ -1,0 +1,10 @@
+I would like a coffee, please.;Quisiera un café, por favor.;Quisiera
+How much is it?;¿Cuánto es?;Cuánto
+The bill, please.;La cuenta, por favor.;cuenta
+We are a bit hungry.;Tenemos un poco de hambre.;hambre
+Do you have a free table?;¿Tiene una mesa libre?;mesa
+For me, a glass of water.;Para mí, un vaso de agua.;vaso
+This soup is very good.;Esta sopa está muy buena.;sopa
+Can I pay by card?;¿Puedo pagar con tarjeta?;tarjeta
+What do you recommend?;¿Qué me recomienda?;recomienda
+Nothing else, thank you.;Nada más, gracias.;Nada

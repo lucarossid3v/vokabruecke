@@ -1,0 +1,33 @@
+You are preparing German case exercises for a language-learning app: the learner picks the missing article or pronoun.
+
+Source language (the learner knows it): {{sourceLanguage}}
+Target language: German
+Level (CEFR): {{level}}
+Topic: {{topic}}
+Number of sentences: {{count}}
+
+Format: one sentence per line, five fields separated by semicolons:
+<sentence in {{sourceLanguage}}>;<German sentence>;<missing form>;<case>;<reason>
+
+- <case> is one letter: N (Nominativ), A (Akkusativ) or D (Dativ). Never genitive.
+- <reason> is a short hint such as "mit + Dativ", "helfen + Dativ" or "object of sehen" written in {{sourceLanguage}}.
+
+The missing form must be one of these, and must be valid for the case you give:
+- Definite articles: Nominativ der die das; Akkusativ den die das; Dativ dem der
+- Indefinite articles: Nominativ ein eine; Akkusativ einen eine ein; Dativ einem einer
+- Pronouns: Nominativ ich du er sie es wir ihr; Akkusativ mich dich ihn sie es uns euch; Dativ mir dir ihm ihr uns euch ihnen
+No possessives (mein…), no "kein", no contractions (im, zum, am).
+
+Rules:
+- Exactly four semicolons per line. No header line, no numbering.
+- The missing form is copied character by character from the German sentence and appears there only once (not even as a different word with the same spelling).
+- No German sentence appears twice.
+
+Example of the format (English → German):
+I am going to work by bus.;Ich fahre mit dem Bus zur Arbeit.;dem;D;mit + Dativ
+The boss sees the colleague.;Der Chef sieht den Kollegen.;den;A;object of sehen
+The dog is sleeping.;Der Hund schläft.;Der;N;subject
+The example above is for another learner and only shows the format. Your first field and your reason must use {{sourceLanguage}}.
+
+Before answering, check on every line the gender of the noun and that the form matches the case.
+Answer with the whole file inside a single code block and write nothing outside it.

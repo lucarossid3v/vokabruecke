@@ -1,0 +1,1001 @@
+Tedesco;Italiano
+die Arbeit;il lavoro
+der Arbeitsplatz;il posto di lavoro
+das Büro;l'ufficio
+der Kollege;il collega
+die Kollegin;la collega
+der Chef;il capo
+die Chefin;la capa
+der Mitarbeiter;il dipendente
+die Firma;l'azienda
+das Unternehmen;l'azienda
+die Abteilung;il reparto
+das Team;il team
+der Teamleiter;il team leader
+die Besprechung;la riunione
+das Meeting;la riunione
+der Termin;l'appuntamento
+der Kalender;il calendario
+die Pause;la pausa
+der Feierabend;la fine della giornata lavorativa
+der Urlaub;le ferie
+die Krankheit;la malattia
+die Homeoffice;il lavoro da casa
+das Homeoffice;l'ufficio a casa
+der Vertrag;il contratto
+das Gehalt;lo stipendio
+die Bewerbung;la candidatura
+das Vorstellungsgespräch;il colloquio di lavoro
+die Kündigung;le dimissioni
+die Einarbeitung;l'inserimento
+das Onboarding;l'onboarding
+die Weiterbildung;la formazione continua
+die Schulung;il corso di formazione
+die Verantwortung;la responsabilità
+die Aufgabe;il compito
+das Projekt;il progetto
+der Projektleiter;il project manager
+die Frist;la scadenza
+die Deadline;la scadenza
+der Zeitplan;il piano temporale
+der Fortschritt;il progresso
+das Ziel;l'obiettivo
+die Priorität;la priorità
+die Entscheidung;la decisione
+das Budget;il budget
+die Kosten;i costi
+der Kunde;il cliente
+die Kundin;la cliente
+der Lieferant;il fornitore
+der Vertrieb;le vendite
+das Marketing;il marketing
+die Rechnung;la fattura
+das Angebot;l'offerta
+der Vorschlag;la proposta
+die Zusammenarbeit;la collaborazione
+das Feedback;il feedback
+die Rückmeldung;il riscontro
+der Bericht;il rapporto
+die Präsentation;la presentazione
+die Vereinbarung;l'accordo
+das Protokoll;il verbale
+die Tagesordnung;l'ordine del giorno
+der Code;il codice
+der Quellcode;il codice sorgente
+die Programmierung;la programmazione
+der Programmierer;il programmatore
+die Entwicklerin;la sviluppatrice
+der Entwickler;lo sviluppatore
+die Software;il software
+die Hardware;l'hardware
+die Anwendung;l'applicazione
+das Programm;il programma
+die Funktion;la funzione
+die Methode;il metodo
+die Klasse;la classe
+das Objekt;l'oggetto
+die Variable;la variabile
+die Konstante;la costante
+der Datentyp;il tipo di dato
+die Schleife;il ciclo
+die Bedingung;la condizione
+die Verzweigung;il ramo condizionale
+der Algorithmus;l'algoritmo
+die Datenstruktur;la struttura dati
+das Array;l'array
+die Liste;la lista
+die Zeichenkette;la stringa
+der String;la stringa
+die Ganzzahl;il numero intero
+die Gleitkommazahl;il numero decimale
+der Boolesche Wert;il valore booleano
+der Zeiger;il puntatore
+die Referenz;il riferimento
+die Schnittstelle;l'interfaccia
+das Interface;l'interfaccia
+die Vererbung;l'ereditarietà
+die Kapselung;l'incapsulamento
+der Polymorphismus;il polimorfismo
+die Abstraktion;l'astrazione
+das Modul;il modulo
+das Paket;il pacchetto
+die Bibliothek;la libreria
+das Framework;il framework
+die Kompilierung;la compilazione
+der Compiler;il compilatore
+der Interpreter;l'interprete
+die Laufzeit;il runtime
+der Quelltext;il codice sorgente
+der Kommentar;il commento
+die Syntax;la sintassi
+die Semantik;la semantica
+die Rekursion;la ricorsione
+die Parameter;i parametri
+der Rückgabewert;il valore di ritorno
+die Ausnahme;l'eccezione
+die Fehlerbehandlung;la gestione degli errori
+der Stapelüberlauf;l'overflow dello stack
+der Speicherverlust;il memory leak
+die Garbage Collection;la raccolta dei rifiuti
+der Namensraum;il namespace
+die Konfiguration;la configurazione
+die Einstellung;l'impostazione
+die Programmiersprache;il linguaggio di programmazione
+objektorientiert;orientato agli oggetti
+funktional;funzionale
+prozedural;procedurale
+deklarativ;dichiarativo
+imperativ;imperativo
+statisch typisiert;tipizzato staticamente
+dynamisch typisiert;tipizzato dinamicamente
+die Skriptsprache;il linguaggio di scripting
+das Backend;il backend
+das Frontend;il frontend
+die Vollstapel-Entwicklung;lo sviluppo full stack
+der Quellcode-Editor;l'editor di codice
+die Entwicklungsumgebung;l'ambiente di sviluppo
+die integrierte Entwicklungsumgebung;l'ambiente di sviluppo integrato
+das Terminal;il terminale
+die Kommandozeile;la riga di comando
+der Befehl;il comando
+das Skript;lo script
+die Automatisierung;l'automazione
+die Codequalität;la qualità del codice
+der Codestil;lo stile del codice
+die Konvention;la convenzione
+das Refactoring;il refactoring
+die Wartbarkeit;la manutenibilità
+die Lesbarkeit;la leggibilità
+die Wiederverwendbarkeit;la riusabilità
+die Codeduplizierung;la duplicazione del codice
+die technische Schuld;il debito tecnico
+die Designmuster;i design pattern
+das Entwurfsmuster;il pattern di progettazione
+die Architektur;l'architettura
+die Microservices;i microservizi
+der Monolith;il monolite
+die Serverlose Architektur;l'architettura serverless
+die Ereignissteuerung;l'architettura basata su eventi
+die Nebenläufigkeit;la concorrenza
+die Parallelität;il parallelismo
+der Thread;il thread
+der Prozess;il processo
+die Synchronisierung;la sincronizzazione
+die verkettete Liste;la lista concatenata
+der Stapel;lo stack
+die Warteschlange;la coda
+der Baum;l'albero
+der binäre Baum;l'albero binario
+der Graph;il grafo
+die Hash-Tabelle;la tabella hash
+das assoziative Array;l'array associativo
+die Menge;l'insieme
+der Index;l'indice
+die Sortierung;l'ordinamento
+die Suche;la ricerca
+die binäre Suche;la ricerca binaria
+die Komplexität;la complessità
+die Zeitkomplexität;la complessità temporale
+die Speicherkomplexität;la complessità spaziale
+die Optimierung;l'ottimizzazione
+die Rekursivität;la ricorsività
+die Traversierung;l'attraversamento
+die Tiefensuche;la ricerca in profondità
+die Breitensuche;la ricerca in ampiezza
+der Knoten;il nodo
+die Kante;l'arco
+die Wurzel;la radice
+das Blatt;la foglia
+die Zwischenspeicherung;il caching
+der Zwischenspeicher;la cache
+der Puffer;il buffer
+die Kollision;la collisione
+die Duplikate;i duplicati
+die Datenbank;il database
+die Tabelle;la tabella
+die Zeile;la riga
+die Spalte;la colonna
+der Primärschlüssel;la chiave primaria
+der Fremdschlüssel;la chiave esterna
+die Abfrage;la query
+die Anfrage;la richiesta
+die Transaktion;la transazione
+der Index (Datenbank);l'indice (database)
+die relationale Datenbank;il database relazionale
+die NoSQL-Datenbank;il database NoSQL
+das Schema;lo schema
+die Migration;la migrazione
+das Backup;il backup
+die Wiederherstellung;il ripristino
+die Replikation;la replica
+das Sharding;lo sharding
+die Normalisierung;la normalizzazione
+die Denormalisierung;la denormalizzazione
+die gespeicherte Prozedur;la stored procedure
+der Trigger;il trigger
+die Sicht;la vista
+die Verbindung;la connessione
+der Verbindungspool;il pool di connessioni
+die Sperre;il lock
+der Deadlock;il deadlock
+die Konsistenz;la coerenza
+die Integrität;l'integrità
+die Skalierung;lo scaling
+die Datenmenge;il volume di dati
+der Datensatz;il record
+das Feld;il campo
+der Datentyp (Feld);il tipo di campo
+die Verknüpfung;il join
+die Aggregation;l'aggregazione
+der Cluster;il cluster
+das Data Warehouse;il data warehouse
+der Data Lake;il data lake
+die ETL-Pipeline;la pipeline ETL
+die Webseite;la pagina web
+die Website;il sito web
+der Browser;il browser
+das Layout;il layout
+das Stylesheet;il foglio di stile
+die Formatierung;la formattazione
+das responsives Design;il design responsivo
+die Benutzeroberfläche;l'interfaccia utente
+die Komponente;il componente
+der Zustand;lo stato
+die Zustandsverwaltung;la gestione dello stato
+das Ereignis;l'evento
+der Ereignishandler;il gestore di eventi
+das Formular;il modulo (form)
+die Eingabe;l'input
+die Ausgabe;l'output
+die Schaltfläche;il pulsante
+die Navigation;la navigazione
+die Weiterleitung;il reindirizzamento
+das Routing;il routing
+die Animation;l'animazione
+der Ladeindikator;l'indicatore di caricamento
+die Barrierefreiheit;l'accessibilità
+die Ladezeit;il tempo di caricamento
+das Rendering;il rendering
+die Bündelung;il bundling
+das Bündel;il bundle
+der Build-Prozess;il processo di build
+die Vorschau;l'anteprima
+das Single-Page-Application;l'applicazione a pagina singola
+die Anwendungsprogrammierschnittstelle;l'interfaccia di programmazione applicativa
+die REST-Schnittstelle;l'interfaccia REST
+der Endpunkt;l'endpoint
+die Anfrage (HTTP);la richiesta HTTP
+die Antwort;la risposta
+der Statuscode;il codice di stato
+die Authentifizierung;l'autenticazione
+die Autorisierung;l'autorizzazione
+das Token;il token
+die Sitzung;la sessione
+das Cookie;il cookie
+die Nutzlast;il payload
+die Header;gli header
+das JSON-Format;il formato JSON
+das XML-Format;il formato XML
+die Serialisierung;la serializzazione
+die Deserialisierung;la deserializzazione
+die Middleware;il middleware
+der Webserver;il server web
+der Anwendungsserver;il server applicativo
+die Warteschlange (Nachrichten);la coda di messaggi
+der Nachrichtenbroker;il message broker
+die Ereignisverarbeitung;l'elaborazione degli eventi
+der Webhook;il webhook
+die Ratenbegrenzung;il rate limiting
+der Lastenausgleich;il bilanciamento del carico
+die Skalierbarkeit;la scalabilità
+der Failover;il failover
+die Ausfallsicherheit;la resilienza
+die Verfügbarkeit;la disponibilità
+das Netzwerk;la rete
+das Internet;internet
+die IP-Adresse;l'indirizzo IP
+der Domänenname;il nome di dominio
+die Domain;il dominio
+das DNS;il DNS
+der Port;la porta
+das Protokoll (Netzwerk);il protocollo (di rete)
+die Firewall;il firewall
+das VPN;la VPN
+der Router;il router
+der Switch;lo switch
+das Gateway;il gateway
+die Bandbreite;la larghezza di banda
+die Latenz;la latenza
+der Durchsatz;il throughput
+das Paket (Netzwerk);il pacchetto (di rete)
+die Verschlüsselung;la crittografia
+das Zertifikat;il certificato
+das SSL-Zertifikat;il certificato SSL
+die sichere Verbindung;la connessione sicura
+der Proxy;il proxy
+der Reverse Proxy;il reverse proxy
+der Lastverteiler;il load balancer
+das Content Delivery Network;la rete di distribuzione contenuti
+die Verbindungsgeschwindigkeit;la velocità di connessione
+der Netzwerkausfall;il guasto di rete
+die Netzwerküberwachung;il monitoraggio di rete
+das Subnetz;la sottorete
+die MAC-Adresse;l'indirizzo MAC
+die WLAN-Verbindung;la connessione Wi-Fi
+die Ethernet-Verbindung;la connessione Ethernet
+der Netzwerkadapter;l'adattatore di rete
+die Netzwerktopologie;la topologia di rete
+die Fernwartung;la manutenzione remota
+der Fernzugriff;l'accesso remoto
+die Verbindungsunterbrechung;l'interruzione della connessione
+der Zeitüberschreitungsfehler;l'errore di timeout
+die Übertragungsrate;la velocità di trasmissione
+die Paketverluste;la perdita di pacchetti
+das Betriebssystem;il sistema operativo
+der Prozessor;il processore
+der Arbeitsspeicher;la memoria RAM
+die Festplatte;il disco rigido
+die Solid-State-Disk;il disco a stato solido
+die Grafikkarte;la scheda grafica
+die Hauptplatine;la scheda madre
+der Bildschirm;lo schermo
+die Tastatur;la tastiera
+die Maus;il mouse
+der Drucker;la stampante
+der Laptop;il portatile
+der Desktop-Computer;il computer fisso
+der Server (Gerät);il server (dispositivo)
+das Rechenzentrum;il data center
+die Kühlung;il raffreddamento
+der Lüfter;la ventola
+das Netzteil;l'alimentatore
+der USB-Anschluss;la porta USB
+das externe Laufwerk;il disco esterno
+der Treiber;il driver
+die Firmware;il firmware
+das BIOS;il BIOS
+der Neustart;il riavvio
+das Herunterfahren;lo spegnimento
+die Installation;l'installazione
+die Deinstallation;la disinstallazione
+das Update;l'aggiornamento
+das Upgrade;l'upgrade
+die Kompatibilität;la compatibilità
+die Systemanforderungen;i requisiti di sistema
+die Leistung;le prestazioni
+die Auslastung;il carico di lavoro
+der Speicherplatz;lo spazio di archiviazione
+die Virtualisierung;la virtualizzazione
+die virtuelle Maschine;la macchina virtuale
+der Hypervisor;l'hypervisor
+das Betriebssystemabbild;l'immagine del sistema operativo
+die Peripheriegeräte;le periferiche
+der Bildschirmschoner;il salvaschermo
+die Cloud;il cloud
+der Cloud-Anbieter;il fornitore cloud
+die Infrastruktur;l'infrastruttura
+die Infrastruktur als Code;l'infrastruttura come codice
+die Bereitstellung;il provisioning
+das Deployment;il deployment
+die kontinuierliche Integration;l'integrazione continua
+die kontinuierliche Bereitstellung;la distribuzione continua
+die Pipeline;la pipeline
+der Build;la build
+das Artefakt;l'artefatto
+das Release;il rilascio
+die Version;la versione
+die Versionierung;il versionamento
+der Rollback;il rollback
+die Rückrollung;il rollback
+das Staging;lo staging
+die Produktionsumgebung;l'ambiente di produzione
+die Testumgebung;l'ambiente di test
+die Entwicklungsumgebung (DevOps);l'ambiente di sviluppo
+die Skalierung (Cloud);lo scaling (cloud)
+die automatische Skalierung;l'autoscaling
+das Monitoring;il monitoraggio
+die Protokollierung;il logging
+das Logfile;il file di log
+die Warnmeldung;l'alert
+die Benachrichtigung;la notifica
+der Ausfall;l'interruzione di servizio
+die Ausfallzeit;il downtime
+die Betriebszeit;l'uptime
+das Service Level Agreement;l'accordo sul livello di servizio
+die Kapazitätsplanung;la pianificazione della capacità
+die Kosten-Optimierung;l'ottimizzazione dei costi
+das Konfigurationsmanagement;la gestione della configurazione
+das Geheimnis (Secrets);il segreto (secret)
+der Schlüsseltresor;il vault delle chiavi
+die Umgebungsvariable;la variabile d'ambiente
+das Skalierungsereignis;l'evento di scaling
+die Selbstheilung;l'auto-guarigione
+die Chaos-Technik;il chaos engineering
+der Container;il container
+das Containerabbild;l'immagine container
+die Containerisierung;la containerizzazione
+der Cluster (Container);il cluster (container)
+der Knoten (Cluster);il nodo (del cluster)
+der Pod;il pod
+die Orchestrierung;l'orchestrazione
+die Registrierung (Images);il registro (immagini)
+das Volume;il volume
+das Netzwerk (Container);la rete (container)
+der Namespace (Container);il namespace (container)
+die Ressourcenbegrenzung;il limite di risorse
+die Skalierungsrichtlinie;la policy di scaling
+die Bereitstellungsdatei;il file di deployment
+das Manifest;il manifest
+der Dienst (Service);il servizio (service)
+der Ingress;l'ingress
+die Zustandslosigkeit;la statelessness
+die Zustandsbehaftung;la statefulness
+die Helm-Chart;l'helm chart
+das Sidecar;il sidecar
+der Health-Check;il controllo di integrità
+die Bereitschaftsprüfung;la readiness probe
+die Lebendigkeitsprüfung;la liveness probe
+die Aktualisierungsstrategie;la strategia di aggiornamento
+die rollierende Aktualisierung;l'aggiornamento a rollio
+die Blue-Green-Bereitstellung;il deployment blue-green
+die Canary-Bereitstellung;il deployment canary
+die Multi-Tenancy;il multi-tenant
+die Ressourcennutzung;l'utilizzo delle risorse
+die Versionskontrolle;il controllo di versione
+das Repository;il repository
+der Zweig;il branch
+der Branch;il branch
+der Hauptzweig;il branch principale
+der Commit;il commit
+die Übertragung (Commit);il commit
+der Merge;il merge
+die Zusammenführung;la fusione (merge)
+der Konflikt;il conflitto
+der Merge-Konflikt;il conflitto di merge
+das Rebasing;il rebase
+der Pull Request;la pull request
+die Zusammenführungsanfrage;la richiesta di merge
+das Klonen;il clone
+der Klon;il clone
+das Auschecken;il checkout
+das Zurücksetzen;il reset
+das Zurückholen;il fetch
+das Herunterladen (Pull);il pull
+das Hochladen (Push);il push
+die Historie;la cronologia
+das Tag;il tag
+die Markierung;il tag
+die Ignorier-Datei;il file di ignore
+die Staging-Area;l'area di staging
+der Arbeitsbereich;la working directory
+die Commit-Nachricht;il messaggio di commit
+der Blame;il blame
+die Codebasis;la codebase
+die Sicherheit;la sicurezza
+die Cybersicherheit;la cybersicurezza
+die Schwachstelle;la vulnerabilità
+die Sicherheitslücke;la falla di sicurezza
+der Angriff;l'attacco
+der Hacker;l'hacker
+die Schadsoftware;il malware
+das Virus;il virus
+der Trojaner;il trojan
+die Ransomware;il ransomware
+das Phishing;il phishing
+die Firewall (Sicherheit);il firewall
+der Antivirus;l'antivirus
+das Passwort;la password
+die Passwortrichtlinie;la policy delle password
+die Zwei-Faktor-Authentifizierung;l'autenticazione a due fattori
+die Mehrfaktor-Authentifizierung;l'autenticazione multifattore
+die Verschlüsselung (Daten);la crittografia dei dati
+die Entschlüsselung;la decrittazione
+der Hash;l'hash
+die Hash-Funktion;la funzione hash
+das digitale Zertifikat;il certificato digitale
+die digitale Signatur;la firma digitale
+der Datenschutz;la protezione dei dati
+die Datenschutz-Grundverordnung;il regolamento generale sulla protezione dei dati
+die Zugriffskontrolle;il controllo degli accessi
+die Berechtigung;il permesso
+das Privileg;il privilegio
+der Audit;l'audit
+die Sicherheitsüberprüfung;la verifica di sicurezza
+der Penetrationstest;il penetration test
+die Schwachstellenanalyse;l'analisi delle vulnerabilità
+der Sicherheitsvorfall;l'incidente di sicurezza
+die Datenpanne;la violazione dei dati
+die Compliance;la conformità
+die Richtlinie (Sicherheit);la policy (di sicurezza)
+die Quarantäne;la quarantena
+der Schutzwall;il perimetro di sicurezza
+die Identitätsverwaltung;la gestione delle identità
+das Single Sign-On;l'accesso unico
+die Berechtigungsstufe;il livello di autorizzazione
+die Injektion (SQL);l'iniezione (SQL)
+der Cross-Site-Scripting-Angriff;l'attacco di cross-site scripting
+die Denial-of-Service-Attacke;l'attacco denial of service
+die Sandbox;la sandbox
+die Isolierung;l'isolamento
+das Sicherheitsupdate;l'aggiornamento di sicurezza
+der Patch;la patch
+das Patchen;l'applicazione della patch
+der Test;il test
+das Testen;il testing
+der Unit-Test;il test unitario
+der Integrationstest;il test di integrazione
+der Systemtest;il test di sistema
+der Akzeptanztest;il test di accettazione
+der Regressionstest;il test di regressione
+der End-to-End-Test;il test end-to-end
+der manuelle Test;il test manuale
+der automatisierte Test;il test automatizzato
+die Testautomatisierung;l'automazione dei test
+der Testfall;il caso di test
+die Testsuite;la suite di test
+die Testabdeckung;la copertura dei test
+der Testplan;il piano di test
+das Testszenario;lo scenario di test
+die Qualitätssicherung;il controllo qualità
+der Fehler (Bug);il bug
+der Softwarefehler;il difetto software
+die Fehlerbehebung;la correzione dell'errore
+das Debugging;il debug
+der Debugger;il debugger
+der Haltepunkt;il breakpoint
+die Fehlermeldung;il messaggio di errore
+der Absturz;il crash
+der Testbericht;il rapporto di test
+die Fehlerdatenbank;il database dei bug
+das Ticket (Fehler);il ticket (bug)
+die Reproduzierbarkeit;la riproducibilità
+die Stichprobe;il campione
+die Lasttest;il test di carico
+der Stresstest;lo stress test
+der Performance-Test;il test delle prestazioni
+die Benutzerakzeptanz;l'accettazione dell'utente
+der Beta-Test;il test beta
+der Prüfstand;l'ambiente di test
+die Mock-Daten;i dati fittizi
+das Attrappen-Objekt;il mock object
+die Stichprobenprüfung;la verifica a campione
+die statische Codeanalyse;l'analisi statica del codice
+agil;agile
+die agile Methodik;la metodologia agile
+das Scrum;lo scrum
+der Sprint;lo sprint
+die Sprintplanung;la sprint planning
+das Sprint-Ziel;l'obiettivo dello sprint
+das Daily Standup;il daily standup
+die Retrospektive;la retrospettiva
+das Review-Meeting;la riunione di revisione
+das Backlog;il backlog
+das Produkt-Backlog;il product backlog
+die Anwenderstory;la user story
+die Epic;l'epic
+die Story Points;gli story point
+die Schätzung;la stima
+das Planning Poker;il planning poker
+der Product Owner;il product owner
+der Scrum Master;lo scrum master
+das Kanban-Board;la lavagna kanban
+die Spalte (Kanban);la colonna (kanban)
+die Karte (Aufgabe);la scheda (attività)
+der Meilenstein;il traguardo
+die Roadmap;la roadmap
+die Iteration;l'iterazione
+die Velocity;la velocity
+der Blocker;il blocco
+das Hindernis;l'ostacolo
+die Kapazität (Team);la capacità (del team)
+die Zuweisung;l'assegnazione
+der Zuständige;il responsabile
+das Risikomanagement;la gestione del rischio
+der Stakeholder;lo stakeholder
+die Anforderung;il requisito
+die Spezifikation;la specifica
+der Umfang;l'ambito
+die Umfangsänderung;la variazione dell'ambito
+die Machbarkeitsstudie;lo studio di fattibilità
+die Ressourcenplanung;la pianificazione delle risorse
+das Gantt-Diagramm;il diagramma di Gantt
+die Abhängigkeit (Projekt);la dipendenza (di progetto)
+die Videokonferenz;la videoconferenza
+der Anruf;la chiamata
+der Videoanruf;la videochiamata
+die Bildschirmfreigabe;la condivisione dello schermo
+das Chat-Fenster;la finestra di chat
+die Nachricht;il messaggio
+die Sofortnachricht;il messaggio istantaneo
+der Gruppenchat;la chat di gruppo
+der Kanal;il canale
+die Erwähnung;la menzione
+die Einladung;l'invito
+die Tagesordnung (Meeting);l'ordine del giorno
+das Aktionselement;l'action item
+die Nachbesprechung;il debriefing
+das Einzelgespräch;il colloquio individuale
+das Feedbackgespräch;il colloquio di feedback
+die Leistungsbeurteilung;la valutazione delle prestazioni
+die Eskalation;l'escalation
+die Klarstellung;il chiarimento
+die Rückfrage;la domanda di chiarimento
+die Zusammenfassung;il riepilogo
+der Statusbericht;il rapporto di stato
+das Update (Status);l'aggiornamento (di stato)
+die Ankündigung;l'annuncio
+die Benachrichtigung (allgemein);la notifica
+die Zusage;la conferma
+die Absage;il rifiuto
+die Verschiebung;il rinvio
+die Verspätung;il ritardo
+die Abstimmung;l'allineamento
+das Einverständnis;il consenso
+die Meinungsverschiedenheit;il disaccordo
+der Kompromiss;il compromesso
+die Diskussion;la discussione
+die Verhandlung;la negoziazione
+die Klärung;il chiarimento
+das Missverständnis;il malinteso
+die Höflichkeit;la cortesia
+der Umgangston;il tono di comunicazione
+die Dokumentation;la documentazione
+das Handbuch;il manuale
+die Anleitung;la guida
+das Benutzerhandbuch;il manuale utente
+die Readme-Datei;il file readme
+das Änderungsprotokoll;il changelog
+die Versionshinweise;le note di rilascio
+das Glossar;il glossario
+das Inhaltsverzeichnis;l'indice dei contenuti
+die Referenz (Dokumentation);il riferimento (documentazione)
+das Tutorial;il tutorial
+das Beispiel (Doku);l'esempio (documentazione)
+die Vorlage;il modello
+die Vorlagen-Datei;il file modello
+die Checkliste;la checklist
+das Diagramm;il diagramma
+das Flussdiagramm;il diagramma di flusso
+das Architekturdiagramm;il diagramma architetturale
+die technische Spezifikation;la specifica tecnica
+der Anwendungsfall;il caso d'uso
+das Benutzererlebnis;l'esperienza utente
+die Benutzerfreundlichkeit;l'usabilità
+das Nutzerinteraktionsdesign;il design dell'interazione
+der Wireframe;il wireframe
+der Prototyp;il prototipo
+das Mockup;il mockup
+die Farbpalette;la tavolozza dei colori
+die Typografie;la tipografia
+das Symbol (Icon);l'icona
+das Raster (Layout);la griglia (layout)
+die Konsistenz (Design);la coerenza (design)
+die Benutzerforschung;la ricerca utente
+der Nutzertest;il test utente
+die Zielgruppe;il pubblico di riferimento
+die Persona;la persona (utente)
+die Customer Journey;il percorso del cliente
+das Designsystem;il design system
+die Barrierefreiheit (UX);l'accessibilità (UX)
+der Kontrast;il contrasto
+die Interaktion;l'interazione
+die künstliche Intelligenz;l'intelligenza artificiale
+das maschinelle Lernen;il machine learning
+das neuronale Netz;la rete neurale
+das tiefe Lernen;il deep learning
+das Modell;il modello
+das Training (Modell);l'addestramento (del modello)
+der Trainingsdatensatz;il set di dati di addestramento
+der Testdatensatz;il set di dati di test
+die Merkmale;le feature
+das Merkmal;la feature
+die Klassifikation;la classificazione
+die Regression;la regressione
+der Algorithmus (ML);l'algoritmo (ML)
+die Genauigkeit;l'accuratezza
+die Vorhersage;la previsione
+das überwachte Lernen;l'apprendimento supervisionato
+das unüberwachte Lernen;l'apprendimento non supervisionato
+das bestärkende Lernen;l'apprendimento per rinforzo
+die Datenaufbereitung;la preparazione dei dati
+die Datenbereinigung;la pulizia dei dati
+die Datenanalyse;l'analisi dei dati
+die Datenvisualisierung;la visualizzazione dei dati
+das große Sprachmodell;il modello linguistico di grandi dimensioni
+der Chatbot;il chatbot
+der Prompt;il prompt
+die Inferenz;l'inferenza
+die Überanpassung;l'overfitting
+die Unteranpassung;l'underfitting
+der Bias (Daten);il bias (dei dati)
+die Automatisierung (KI);l'automazione (IA)
+die mobile Anwendung;l'applicazione mobile
+die App;l'app
+das Smartphone;lo smartphone
+das Tablet;il tablet
+das Betriebssystem (mobil);il sistema operativo mobile
+der App Store;l'app store
+die Push-Benachrichtigung;la notifica push
+die Bildschirmauflösung;la risoluzione dello schermo
+die Touch-Bedienung;il controllo touch
+die Offline-Funktion;la funzione offline
+die Synchronisierung (mobil);la sincronizzazione
+der Akkuverbrauch;il consumo della batteria
+die native Entwicklung;lo sviluppo nativo
+die plattformübergreifende Entwicklung;lo sviluppo multipiattaforma
+die Bildschirmgröße;la dimensione dello schermo
+die Berechtigung (App);il permesso (app)
+die Installation (App);l'installazione (app)
+das App-Update;l'aggiornamento dell'app
+die In-App-Nachricht;il messaggio in-app
+die Gestensteuerung;il controllo gestuale
+die Datei;il file
+der Dateiname;il nome del file
+die Dateiendung;l'estensione del file
+der Ordner;la cartella
+das Verzeichnis;la directory
+der Pfad;il percorso
+die Textdatei;il file di testo
+die Konfigurationsdatei;il file di configurazione
+die Log-Datei;il file di log
+die Bilddatei;il file immagine
+die komprimierte Datei;il file compresso
+das Archiv;l'archivio
+die Binärdatei;il file binario
+die ausführbare Datei;il file eseguibile
+die Vorlagendatei;il file modello
+die Tabellenkalkulation;il foglio di calcolo
+das Dokument;il documento
+die Präsentationsdatei;il file di presentazione
+die Datenbankdatei;il file di database
+die Sicherungsdatei;il file di backup
+der Fehler;l'errore
+die Ausnahmebehandlung;la gestione delle eccezioni
+der Laufzeitfehler;l'errore di runtime
+der Kompilierfehler;l'errore di compilazione
+der Syntaxfehler;l'errore di sintassi
+der logische Fehler;l'errore logico
+der kritische Fehler;l'errore critico
+die Warnung;l'avviso
+der Hinweis (Log);l'informazione (log)
+das Protokoll (Log);il registro (log)
+der Stapelverfolgung;lo stack trace
+die Ablaufverfolgung;il tracciamento
+der Statuscode (HTTP);il codice di stato (HTTP)
+erfolgreich;riuscito
+fehlgeschlagen;fallito
+ausstehend;in sospeso
+in Bearbeitung;in lavorazione
+abgeschlossen;completato
+blockiert;bloccato
+verworfen;scartato
+archiviert;archiviato
+aktiv;attivo
+inaktiv;inattivo
+veraltet;obsoleto
+überholt;deprecato
+stabil;stabile
+instabil;instabile
+online;online
+offline;offline
+verbunden;connesso
+der Softwareentwickler;lo sviluppatore software
+der Systemadministrator;l'amministratore di sistema
+der Netzwerkadministrator;l'amministratore di rete
+der Datenbankadministrator;l'amministratore di database
+der Sicherheitsbeauftragte;il responsabile della sicurezza
+der Datenanalyst;l'analista di dati
+der Datenwissenschaftler;il data scientist
+der Produktmanager;il product manager
+der Projektmanager;il project manager
+der technische Leiter;il tech lead
+der Architekt (Software);l'architetto software
+der Qualitätssicherungsingenieur;l'ingegnere di qualità
+der Support-Mitarbeiter;l'addetto al supporto
+der IT-Techniker;il tecnico informatico
+der Berater;il consulente
+der Freiberufler;il libero professionista
+der Praktikant;lo stagista
+der Junior-Entwickler;lo sviluppatore junior
+der Senior-Entwickler;lo sviluppatore senior
+der DevOps-Ingenieur;l'ingegnere DevOps
+der Site Reliability Engineer;l'ingegnere di affidabilità
+der UX-Designer;il designer UX
+der UI-Designer;il designer UI
+der Vollstapel-Entwickler;lo sviluppatore full stack
+der mobile Entwickler;lo sviluppatore mobile
+der KI-Ingenieur;l'ingegnere IA
+das Betriebssystem-Update;l'aggiornamento del sistema operativo
+der Texteditor;l'editor di testo
+die Tabellenkalkulationssoftware;il software per fogli di calcolo
+die Textverarbeitung;l'elaboratore di testi
+das E-Mail-Programm;il programma di posta elettronica
+das Projektmanagement-Tool;lo strumento di project management
+das Ticketsystem;il sistema di ticketing
+das Wissensmanagement-Tool;lo strumento di gestione della conoscenza
+die Cloud-Speicherung;l'archiviazione cloud
+die Dateifreigabe;la condivisione di file
+das Kollaborationstool;lo strumento di collaborazione
+die Bildschirmaufnahme;la registrazione dello schermo
+der Passwort-Manager;il gestore di password
+das Antivirenprogramm;il programma antivirus
+die Backup-Software;il software di backup
+das Überwachungstool;lo strumento di monitoraggio
+die Automatisierungssoftware;il software di automazione
+das Ticketing-Tool;lo strumento di ticketing
+die Wiki-Plattform;la piattaforma wiki
+der Kalenderdienst;il servizio di calendario
+programmieren;programmare
+entwickeln;sviluppare
+testen;testare
+debuggen;fare il debug
+bereitstellen;distribuire
+deployen;fare il deploy
+konfigurieren;configurare
+installieren;installare
+deinstallieren;disinstallare
+aktualisieren;aggiornare
+hochladen;caricare
+herunterladen;scaricare
+speichern;salvare
+löschen;eliminare
+kopieren;copiare
+einfügen;incollare
+ausschneiden;tagliare
+verschieben;spostare
+umbenennen;rinominare
+komprimieren;comprimere
+entpacken;decomprimere
+verbinden;connettere
+trennen;disconnettere
+synchronisieren;sincronizzare
+überprüfen;verificare
+validieren;convalidare
+optimieren;ottimizzare
+integrieren;integrare
+implementieren;implementare
+dokumentieren;documentare
+automatisieren;automatizzare
+überwachen;monitorare
+protokollieren;registrare (log)
+skalieren;scalare
+sichern;eseguire il backup
+wiederherstellen;ripristinare
+verschlüsseln;crittografare
+entschlüsseln;decrittografare
+authentifizieren;autenticare
+autorisieren;autorizzare
+kompilieren;compilare
+ausführen;eseguire
+starten;avviare
+beenden;terminare
+pausieren;mettere in pausa
+fortsetzen;riprendere
+planen;pianificare
+priorisieren;dare priorità
+delegieren;delegare
+eskalieren;fare escalation
+genehmigen;approvare
+ablehnen;rifiutare
+überprüfen (Code);revisionare (codice)
+mergen;fare il merge
+committen;fare il commit
+pushen;fare il push
+pullen;fare il pull
+klonen;clonare
+forken;fare il fork
+refaktorisieren;rifattorizzare
+bereinigen;ripulire
+beheben;risolvere
+reproduzieren;riprodurre
+analysieren;analizzare
+recherchieren;fare ricerca
+kommunizieren;comunicare
+koordinieren;coordinare
+zusammenarbeiten;collaborare
+präsentieren;presentare
+erklären;spiegare
+klären;chiarire
+bestätigen;confermare
+informieren;informare
+benachrichtigen;notificare
+einladen;invitare
+teilnehmen;partecipare
+moderieren;moderare
+protokollieren (Meeting);verbalizzare
+schnell (System);veloce (sistema)
+langsam (System);lento (sistema)
+zuverlässig;affidabile
+unzuverlässig;inaffidabile
+sicher (System);sicuro (sistema)
+unsicher;insicuro
+effizient;efficiente
+ineffizient;inefficiente
+skalierbar;scalabile
+wartbar;manutenibile
+robust;robusto
+fehleranfällig;soggetto a errori
+redundant;ridondante
+kritisch;critico
+dringend;urgente
+optional;opzionale
+obligatorisch;obbligatorio
+verfügbar;disponibile
+nicht verfügbar;non disponibile
+kompatibel;compatibile
+inkompatibel;incompatibile
+aktuell;aggiornato
+überfällig;in ritardo
+dringlich;pressante
+umfangreich;esteso
+minimal;minimo
+global;globale
+lokal (Software);locale (software)
+verteilt;distribuito
+zentralisiert;centralizzato
+der Zeitpunkt;il momento
+die Uhrzeit;l'orario
+der Wochentag;il giorno della settimana
+die Kalenderwoche;la settimana di calendario
+der Quartal;il trimestre
+das Geschäftsjahr;l'anno fiscale
+die Arbeitszeit;l'orario di lavoro
+die Überstunde;lo straordinario
+die Zeitzone;il fuso orario
+die Verfügbarkeit (Zeit);la disponibilità (di tempo)
+die Erinnerung;il promemoria
+die Wiederholung (Termin);la ricorrenza (appuntamento)
+die Verlängerung;la proroga
+die Vorlaufzeit;il tempo di preavviso
+die Bearbeitungszeit;il tempo di elaborazione
+die Reaktionszeit;il tempo di risposta
+die Wartezeit;il tempo di attesa
+das Zeitfenster;la finestra temporale
+die Regelmäßigkeit;la regolarità
+die Pünktlichkeit;la puntualità
+die E-Mail;l'email
+der Absender;il mittente
+der Empfänger;il destinatario
+der Betreff;l'oggetto
+der Anhang;l'allegato
+die Kopie (CC);la copia conoscenza
+die Blindkopie;la copia nascosta
+die Signatur (E-Mail);la firma (email)
+der Entwurf;la bozza
+der Posteingang;la posta in arrivo
+der Papierkorb;il cestino
+der Spam;lo spam
+die Weiterleitung (E-Mail);l'inoltro
+die Antwort (E-Mail);la risposta
+die Lesebestätigung;la conferma di lettura
+die Abwesenheitsnotiz;la risposta automatica di assenza
+die Fernarbeit;il lavoro a distanza
+das hybride Arbeiten;il lavoro ibrido
+der Coworking-Space;lo spazio di coworking
+die virtuelle Zusammenarbeit;la collaborazione virtuale
+die Selbstorganisation;l'auto-organizzazione
+die Work-Life-Balance;l'equilibrio vita-lavoro
+die flexible Arbeitszeit;l'orario di lavoro flessibile
+die Erreichbarkeit;la reperibilità
+die Bereitschaft (Dienst);la reperibilità (turno)
+die Rufbereitschaft;il turno di reperibilità
+die Antwortzeit;il tempo di risposta
+der Durchsatz (Performance);il throughput
+die Auslastung (System);l'utilizzo (del sistema)
+die Engpassanalyse;l'analisi dei colli di bottiglia
+der Engpass;il collo di bottiglia
+die Leistungsmessung;la misurazione delle prestazioni
+das Dashboard;il dashboard
+die Metrik;la metrica
+der Schwellenwert;la soglia
+die Beobachtbarkeit;l'osservabilità
+die Ablaufverfolgung (Tracing);il tracciamento
+die Diagnose;la diagnosi
+die Ursachenanalyse;l'analisi delle cause profonde
+der Vorfallbericht;il rapporto di incidente
+die Wiederherstellungszeit;il tempo di ripristino
+die mittlere Reparaturzeit;il tempo medio di riparazione
+die Innovationskraft;la capacità di innovazione
+die Digitalisierung;la digitalizzazione
+die Transformation;la trasformazione
+die Nachhaltigkeit (IT);la sostenibilità (IT)

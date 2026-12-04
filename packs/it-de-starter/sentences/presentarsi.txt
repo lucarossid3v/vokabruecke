@@ -1,0 +1,15 @@
+Ciao, mi chiamo Marco.;Hallo, ich heiße Marco.;heiße
+Come si chiama Lei?;Wie heißen Sie?;heißen
+Vengo dall'Italia.;Ich komme aus Italien.;komme
+Dove abiti adesso?;Wo wohnst du jetzt?;wohnst
+Abito ad Amburgo da un anno.;Ich wohne seit einem Jahr in Hamburg.;Jahr
+Piacere di conoscerti.;Freut mich, dich kennenzulernen.;Freut
+Questa è la mia collega Anna.;Das ist meine Kollegin Anna.;Kollegin
+Quanti anni hai?;Wie alt bist du?;alt
+Ho trent'anni.;Ich bin dreißig Jahre alt.;dreißig
+Che lavoro fa?;Was sind Sie von Beruf?;Beruf
+Parlo un po' di tedesco.;Ich spreche ein bisschen Deutsch.;spreche
+Le presento mio marito.;Ich stelle Ihnen meinen Mann vor.;Mann
+Sono nuovo qui.;Ich bin neu hier.;neu
+Il mio cognome è Rossi.;Mein Nachname ist Rossi.;Nachname
+Come va oggi?;Wie geht es dir heute?;geht

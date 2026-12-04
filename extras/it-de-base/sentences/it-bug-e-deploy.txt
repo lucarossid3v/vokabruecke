@@ -1,0 +1,20 @@
+C'è un errore nel codice.;Es gibt einen Fehler im Code.;Fehler
+Ho trovato un bug.;Ich habe einen Bug gefunden.;gefunden
+Il server non risponde.;Der Server antwortet nicht.;antwortet
+Il sito è lento.;Die Website ist langsam.;langsam
+Riavvio il server.;Ich starte den Server neu.;starte
+Ho risolto il problema.;Ich habe das Problem gelöst.;gelöst
+Domani facciamo il deployment.;Wir machen morgen das Deployment.;Deployment
+Il deployment è riuscito.;Das Deployment war erfolgreich.;erfolgreich
+Qualcosa è andato storto.;Etwas ist schiefgelaufen.;schiefgelaufen
+Torniamo alla vecchia versione.;Wir gehen zur alten Version zurück.;alten
+Il database è offline.;Die Datenbank ist offline.;offline
+Ho salvato il file.;Ich habe die Datei gespeichert.;gespeichert
+Ho cancellato il file per errore.;Ich habe die Datei aus Versehen gelöscht.;gelöscht
+Puoi controllare i log?;Kannst du die Logs prüfen?;prüfen
+Tutti i test sono verdi.;Alle Tests sind grün.;grün
+Aggiorno il software.;Ich aktualisiere die Software.;aktualisiere
+Il backup è pronto.;Das Backup ist fertig.;Backup
+La password è sbagliata.;Das Passwort ist falsch.;falsch
+Non ho accesso al server.;Ich habe keinen Zugriff auf den Server.;Zugriff
+Il problema è nella configurazione.;Das Problem liegt in der Konfiguration.;Konfiguration

@@ -1,0 +1,42 @@
+{
+  "name": "vokabruecke",
+  "private": true,
+  "version": "0.16.0",
+  "license": "MIT",
+  "author": "Luca Rossi <l.rossi.d3v@gmail.com> (https://github.com/lucarossid3v)",
+  "homepage": "https://lucarossid3v.github.io/vokabruecke/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucarossid3v/vokabruecke.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lucarossid3v/vokabruecke/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "check:ollama": "node scripts/check-ollama.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "pack": "node scripts/zip-pack.mjs",
+    "validate-pack": "node scripts/validate-pack.mjs",
+    "check:public": "node scripts/check-public.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.11.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.9.8",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.70.1",
+    "vite": "^8.3.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

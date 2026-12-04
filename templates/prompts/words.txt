@@ -1,0 +1,26 @@
+You are preparing a vocabulary list for a language-learning app.
+
+Source language (the learner knows it): {{sourceLanguage}}
+Target language (the learner studies it): {{targetLanguage}}
+Level (CEFR): {{level}}
+Topic: {{topic}}
+Number of entries: {{count}}
+
+Format: one entry per line, two fields separated by a semicolon:
+{{sourceLanguage}};{{targetLanguage}}
+
+Rules:
+- Exactly one semicolon per line. Never use a semicolon inside a field.
+- No header line, no numbering, no bullet points, no empty entries.
+- Each {{targetLanguage}} entry appears only once. Each {{sourceLanguage}} entry should be unambiguous.
+- Use single words or very short expressions, in their dictionary form (singular nouns, infinitive verbs).
+- Do not list a noun that is normally used only in the plural: the app would take its article for the gender of a singular noun.
+- Write one translation per field, without parentheses or slashes (the plural marker, if described below, is the only exception).
+{{articleRule}}
+{{pluralRule}}
+
+Example of the format, with placeholders:
+<word in {{sourceLanguage}}>;<translation in {{targetLanguage}}>
+
+Check every line for spelling, accents and natural usage before answering.
+Answer with the whole file inside a single code block and write nothing outside it.

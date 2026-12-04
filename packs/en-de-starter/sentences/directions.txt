@@ -1,0 +1,15 @@
+Excuse me, where is the station?;Entschuldigung, wo ist der Bahnhof?;Bahnhof
+How do I get to the museum?;Wie komme ich zum Museum?;komme
+Go straight ahead and then left.;Gehen Sie geradeaus und dann links.;geradeaus
+The bank is next to the post office.;Die Bank ist neben der Post.;neben
+Turn right at the traffic lights.;Biegen Sie an der Ampel rechts ab.;Ampel
+Is it far from here?;Ist es weit von hier?;weit
+You can walk there.;Sie können zu Fuß gehen.;Fuß
+Which bus goes to the center?;Welcher Bus fährt ins Zentrum?;fährt
+Where is the nearest bus stop?;Wo ist die nächste Haltestelle?;Haltestelle
+A ticket to Hamburg, please.;Eine Fahrkarte nach Hamburg, bitte.;Fahrkarte
+When does the next train leave?;Wann fährt der nächste Zug ab?;Zug
+You have to change here.;Sie müssen hier umsteigen.;umsteigen
+The train arrives at ten o'clock.;Der Zug kommt um zehn Uhr an.;kommt
+The tram is late today.;Die Straßenbahn hat heute Verspätung.;Verspätung
+I am looking for the market square.;Ich suche den Marktplatz.;suche

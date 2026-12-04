@@ -1,0 +1,22 @@
+Il capo aiuta il collega.;Der Chef hilft dem Kollegen.;dem;D;helfen + Dativ
+Il capo vede il collega.;Der Chef sieht den Kollegen.;den;A;oggetto di sehen
+Aiuto la collega.;Ich helfe der Kollegin.;der;D;helfen + Dativ
+Vedo la collega.;Ich sehe die Kollegin.;die;A;oggetto di sehen
+Il cliente chiama il capo.;Der Kunde ruft den Chef an.;den;A;oggetto di anrufen
+Il cliente risponde al capo.;Der Kunde antwortet dem Chef.;dem;D;antworten + Dativ
+Compro un regalo per il capo.;Ich kaufe ein Geschenk für den Chef.;den;A;für + Akkusativ
+Compro un regalo con il capo.;Ich kaufe ein Geschenk mit dem Chef.;dem;D;mit + Dativ
+Lavoro senza il computer.;Ich arbeite ohne den Computer.;den;A;ohne + Akkusativ
+Lavoro con il computer.;Ich arbeite mit dem Computer.;dem;D;mit + Dativ
+Questo regalo è per la collega.;Das Geschenk ist für die Kollegin.;die;A;für + Akkusativ
+Il regalo è della collega.;Das Geschenk ist von der Kollegin.;der;D;von + Dativ
+Il collega ha una domanda per il capo.;Der Kollege hat eine Frage für den Chef.;den;A;für + Akkusativ
+Il collega fa una domanda al capo.;Der Kollege stellt dem Chef eine Frage.;dem;D;stellen: a chi → Dativ
+Il capo scrive un'e-mail al cliente.;Der Chef schreibt dem Kunden eine E-Mail.;dem;D;schreiben: a chi → Dativ
+Il cliente ringrazia la collega.;Der Kunde dankt der Kollegin.;der;D;danken + Dativ
+Il cliente invita la collega.;Der Kunde lädt die Kollegin ein.;die;A;oggetto di einladen
+Ricevo un messaggio dal capo.;Ich bekomme eine Nachricht von dem Chef.;dem;D;von + Dativ
+Il capo cerca un collega.;Der Chef sucht einen Kollegen.;einen;A;oggetto di suchen
+Un collega aiuta il cliente.;Ein Kollege hilft dem Kunden.;dem;D;helfen + Dativ
+Vado in ufficio senza un ombrello.;Ich gehe ohne einen Schirm ins Büro.;einen;A;ohne + Akkusativ
+Sono qui con una collega.;Ich bin mit einer Kollegin hier.;einer;D;mit + Dativ

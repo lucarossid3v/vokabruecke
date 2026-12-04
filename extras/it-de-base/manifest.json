@@ -1,0 +1,311 @@
+{
+  "format": 1,
+  "id": "it-de-base",
+  "title": "Italiano → Tedesco: base",
+  "sourceLang": "it",
+  "targetLang": "de",
+  "level": "A1-A2",
+  "author": "Luca Rossi",
+  "license": "CC BY-SA 4.0",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "sentences",
+      "groups": [
+        {
+          "title": "Ufficio",
+          "collections": [
+            {
+              "file": "sentences/ufficio-chiedere-aiuto.txt",
+              "title": "Chiedere aiuto"
+            },
+            {
+              "file": "sentences/ufficio-chiedere-aiuto_easy.txt",
+              "title": "Chiedere aiuto",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/ufficio-saluti-e-pausa.txt",
+              "title": "Saluti e pausa"
+            },
+            {
+              "file": "sentences/ufficio-saluti-e-pausa_easy.txt",
+              "title": "Saluti e pausa",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/ufficio-telefono-ed-email.txt",
+              "title": "Telefono ed email"
+            },
+            {
+              "file": "sentences/ufficio-telefono-ed-email_easy.txt",
+              "title": "Telefono ed email",
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "title": "Ufficio IT",
+          "collections": [
+            {
+              "file": "sentences/it-bug-e-deploy.txt",
+              "title": "Bug e deploy"
+            },
+            {
+              "file": "sentences/it-bug-e-deploy_easy.txt",
+              "title": "Bug e deploy",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/it-code-review-e-ticket.txt",
+              "title": "Code review e ticket"
+            },
+            {
+              "file": "sentences/it-code-review-e-ticket_easy.txt",
+              "title": "Code review e ticket",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/it-riunioni-e-standup.txt",
+              "title": "Riunioni e standup"
+            },
+            {
+              "file": "sentences/it-riunioni-e-standup_easy.txt",
+              "title": "Riunioni e standup",
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "title": "Colloquio IT",
+          "collections": [
+            {
+              "file": "sentences/colloquio-domande-al-selezionatore.txt",
+              "title": "Domande al selezionatore"
+            },
+            {
+              "file": "sentences/colloquio-domande-al-selezionatore_easy.txt",
+              "title": "Domande al selezionatore",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/colloquio-esperienze-e-competenze.txt",
+              "title": "Esperienze e competenze"
+            },
+            {
+              "file": "sentences/colloquio-esperienze-e-competenze_easy.txt",
+              "title": "Esperienze e competenze",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/colloquio-presentazione.txt",
+              "title": "Presentazione"
+            },
+            {
+              "file": "sentences/colloquio-presentazione_easy.txt",
+              "title": "Presentazione",
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "title": "Small talk",
+          "collections": [
+            {
+              "file": "sentences/smalltalk-al-bar.txt",
+              "title": "Al bar"
+            },
+            {
+              "file": "sentences/smalltalk-al-bar_easy.txt",
+              "title": "Al bar",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/smalltalk-hockey-svizzero.txt",
+              "title": "Hockey svizzero"
+            },
+            {
+              "file": "sentences/smalltalk-hockey-svizzero_easy.txt",
+              "title": "Hockey svizzero",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/smalltalk-vacanze-e-tempo-libero.txt",
+              "title": "Vacanze e tempo libero"
+            },
+            {
+              "file": "sentences/smalltalk-vacanze-e-tempo-libero_easy.txt",
+              "title": "Vacanze e tempo libero",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/smalltalk-weekend-e-meteo.txt",
+              "title": "Weekend e meteo"
+            },
+            {
+              "file": "sentences/smalltalk-weekend-e-meteo_easy.txt",
+              "title": "Weekend e meteo",
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "title": "Imparare il tedesco",
+          "collections": [
+            {
+              "file": "sentences/imparare-errori-e-difficolta.txt",
+              "title": "Errori e difficolta"
+            },
+            {
+              "file": "sentences/imparare-errori-e-difficolta_easy.txt",
+              "title": "Errori e difficolta",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/imparare-non-capisco.txt",
+              "title": "Non capisco"
+            },
+            {
+              "file": "sentences/imparare-non-capisco_easy.txt",
+              "title": "Non capisco",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/imparare-primi-passi.txt",
+              "title": "Primi passi"
+            },
+            {
+              "file": "sentences/imparare-primi-passi_easy.txt",
+              "title": "Primi passi",
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "title": "Verbi",
+          "collections": [
+            {
+              "file": "sentences/verbi-avere.txt",
+              "title": "Avere"
+            },
+            {
+              "file": "sentences/verbi-avere_easy.txt",
+              "title": "Avere",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/verbi-essere.txt",
+              "title": "Essere"
+            },
+            {
+              "file": "sentences/verbi-essere_easy.txt",
+              "title": "Essere",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/verbi-essere-e-avere.txt",
+              "title": "Essere e avere"
+            },
+            {
+              "file": "sentences/verbi-essere-e-avere_easy.txt",
+              "title": "Essere e avere",
+              "difficulty": "easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "groups": [
+        {
+          "title": "Articoli",
+          "collections": [
+            {
+              "file": "cases/articoli-dativo.txt",
+              "title": "Dativo"
+            },
+            {
+              "file": "cases/articoli-misti.txt",
+              "title": "Misti"
+            },
+            {
+              "file": "cases/articoli-nominativo-accusativo.txt",
+              "title": "Nominativo accusativo"
+            }
+          ]
+        },
+        {
+          "title": "Pronomi",
+          "collections": [
+            {
+              "file": "cases/pronomi-accusativo.txt",
+              "title": "Accusativo"
+            },
+            {
+              "file": "cases/pronomi-dativo.txt",
+              "title": "Dativo"
+            },
+            {
+              "file": "cases/pronomi-misti.txt",
+              "title": "Misti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reference",
+      "groups": [
+        {
+          "title": "Verbi",
+          "collections": [
+            {
+              "file": "reference/verbi-haben.md"
+            },
+            {
+              "file": "reference/verbi-modali.md"
+            },
+            {
+              "file": "reference/verbi-regolari.md"
+            },
+            {
+              "file": "reference/verbi-sein.md"
+            },
+            {
+              "file": "reference/verbi-separabili.md"
+            },
+            {
+              "file": "reference/verbi-werden.md"
+            }
+          ]
+        },
+        {
+          "title": "Casi",
+          "collections": [
+            {
+              "file": "reference/casi-articoli.md"
+            },
+            {
+              "file": "reference/casi-esempi.md"
+            },
+            {
+              "file": "reference/casi-preposizioni.md"
+            },
+            {
+              "file": "reference/casi-pronomi.md"
+            }
+          ]
+        },
+        {
+          "title": "Frase",
+          "collections": [
+            {
+              "file": "reference/frase-ordine-delle-parole.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

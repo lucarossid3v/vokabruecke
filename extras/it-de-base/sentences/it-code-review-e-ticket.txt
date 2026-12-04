@@ -1,0 +1,20 @@
+Puoi controllare il mio codice?;Kannst du meinen Code prüfen?;Code
+Ho caricato le mie modifiche.;Ich habe meine Änderungen hochgeladen.;hochgeladen
+Il codice è chiaro.;Der Code ist klar.;klar
+Questa funzione è troppo lunga.;Diese Funktion ist zu lang.;lang
+Puoi rinominare la variabile?;Kannst du die Variable umbenennen?;umbenennen
+Manca un test.;Es fehlt ein Test.;fehlt
+Ho aggiunto un commento.;Ich habe einen Kommentar hinzugefügt.;hinzugefügt
+Per me va bene.;Das ist in Ordnung für mich.;Ordnung
+Ottimo lavoro!;Gute Arbeit!;Arbeit
+Ho aperto un ticket.;Ich habe ein Ticket erstellt.;erstellt
+Il ticket è assegnato a te.;Das Ticket ist dir zugewiesen.;zugewiesen
+Qual è lo stato del ticket?;Wie ist der Status des Tickets?;Status
+Chiudo il ticket.;Ich schließe das Ticket.;schließe
+Manca la documentazione.;Die Dokumentation fehlt.;Dokumentation
+Scrivo i requisiti.;Ich schreibe die Anforderungen.;Anforderungen
+La modifica è piccola.;Die Änderung ist klein.;klein
+Puoi spiegare questa parte?;Kannst du diesen Teil erklären?;erklären
+Non capisco questa riga.;Ich verstehe diese Zeile nicht.;Zeile
+Uso Git ogni giorno.;Ich benutze jeden Tag Git.;benutze
+Testo il codice in locale.;Ich teste den Code lokal.;teste

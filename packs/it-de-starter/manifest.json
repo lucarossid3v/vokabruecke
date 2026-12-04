@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "it-de-starter",
+  "title": "Italiano → Tedesco: per iniziare",
+  "sourceLang": "it",
+  "targetLang": "de",
+  "level": "A1",
+  "author": "Luca Rossi",
+  "license": "CC BY-SA 4.0",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "words",
+      "groups": [
+        {
+          "title": "Parole",
+          "collections": [
+            {
+              "file": "words/casa.txt",
+              "title": "Casa e oggetti"
+            },
+            {
+              "file": "words/cibo.txt",
+              "title": "Cibo e bevande"
+            },
+            {
+              "file": "words/citta.txt",
+              "title": "Città e trasporti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "groups": [
+        {
+          "title": "Primi passi",
+          "collections": [
+            {
+              "file": "sentences/presentarsi.txt",
+              "title": "Presentarsi"
+            },
+            {
+              "file": "sentences/presentarsi_easy.txt",
+              "title": "Presentarsi",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/al-bar.txt",
+              "title": "Al bar e al ristorante"
+            },
+            {
+              "file": "sentences/al-bar_easy.txt",
+              "title": "Al bar e al ristorante",
+              "difficulty": "easy"
+            },
+            {
+              "file": "sentences/in-citta.txt",
+              "title": "In città"
+            },
+            {
+              "file": "sentences/in-citta_easy.txt",
+              "title": "In città",
+              "difficulty": "easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "groups": [
+        {
+          "title": "Articoli",
+          "collections": [
+            {
+              "file": "cases/articoli.txt",
+              "title": "Nominativo, accusativo, dativo"
+            }
+          ]
+        },
+        {
+          "title": "Pronomi",
+          "collections": [
+            {
+              "file": "cases/pronomi.txt",
+              "title": "Pronomi personali"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passive",
+      "groups": [
+        {
+          "title": "Ascolto",
+          "collections": [
+            {
+              "file": "passive_listen/primo-giorno.csv",
+              "title": "Il primo giorno in città"
+            },
+            {
+              "file": "passive_listen/al-ristorante.csv",
+              "title": "Al ristorante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "reference",
+      "groups": [
+        {
+          "title": "Grammatica",
+          "collections": [
+            {
+              "file": "reference/articoli-e-generi.md",
+              "title": "Articoli e generi"
+            },
+            {
+              "file": "reference/casi.md",
+              "title": "I casi"
+            },
+            {
+              "file": "reference/sein-e-haben.md",
+              "title": "sein e haben"
+            },
+            {
+              "file": "reference/verbi-regolari.md",
+              "title": "Verbi regolari"
+            },
+            {
+              "file": "reference/ordine-delle-parole.md",
+              "title": "Ordine delle parole"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

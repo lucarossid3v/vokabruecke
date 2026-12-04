@@ -1,0 +1,20 @@
+Buongiorno, come stai?;Guten Morgen, wie geht es dir?;geht
+Vuoi un caffè?;Möchtest du einen Kaffee?;Kaffee
+Sì, volentieri, con latte.;Ja, gern, mit Milch.;Milch
+Facciamo una pausa?;Machen wir eine Pause?;Pause
+Ci vediamo in cucina.;Wir sehen uns in der Küche.;Küche
+Buon appetito!;Guten Appetit!;Appetit
+Hai fame?;Hast du Hunger?;Hunger
+Pranziamo insieme oggi?;Essen wir heute zusammen zu Mittag?;Mittag
+Oggi fa molto caldo in ufficio.;Heute ist es im Büro sehr warm.;warm
+Posso aprire la finestra?;Kann ich das Fenster öffnen?;Fenster
+Come è stato il tuo weekend?;Wie war dein Wochenende?;Wochenende
+È stato bellissimo, grazie.;Es war sehr schön, danke.;schön
+Buona giornata!;Einen schönen Tag noch!;Tag
+A domani!;Bis morgen!;morgen
+Buon fine settimana!;Schönes Wochenende!;Wochenende
+Scusa, sono in ritardo.;Entschuldigung, ich bin zu spät.;spät
+Non c'è problema.;Kein Problem.;Problem
+Chi ha preparato il caffè?;Wer hat den Kaffee gekocht?;gekocht
+Prendo un tè, per favore.;Ich nehme einen Tee, bitte.;Tee
+Dov'è il bagno?;Wo ist die Toilette?;Toilette

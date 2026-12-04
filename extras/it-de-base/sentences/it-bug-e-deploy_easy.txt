@@ -1,0 +1,20 @@
+C'è un errore.;Da ist ein Fehler.;Fehler;Da ist=c'è|Fehler=errore
+Ho un bug.;Ich habe einen Bug.;Bug;habe=ho (haben)|Bug=bug
+Il server non funziona.;Der Server funktioniert nicht.;Server;Server=server|funktioniert nicht=non funziona (funktionieren)
+Il sito è lento.;Die Seite ist langsam.;langsam;Seite=sito|langsam=lento
+Riavvio il server.;Ich starte den Server neu.;starte;starte … neu=riavvio (neu starten)|Server=server
+Il problema è risolto.;Das Problem ist gelöst.;Problem;Problem=problema|gelöst=risolto (lösen)
+Il deployment è oggi.;Das Deployment ist heute.;Deployment;Deployment=deployment|heute=oggi
+Il deployment è andato bene.;Das Deployment ist gut.;gut;Deployment=deployment|gut=bene
+Il database è offline.;Die Datenbank ist offline.;offline;Datenbank=database|offline=offline
+Il file è qui.;Die Datei ist hier.;Datei;Datei=file|hier=qui
+Salvo il file.;Ich speichere die Datei.;speichere;speichere=salvo (speichern)|Datei=file
+Il test è verde.;Der Test ist grün.;grün;Test=test|grün=verde
+Il test è rosso.;Der Test ist rot.;rot;Test=test|rot=rosso
+Il backup è pronto.;Das Backup ist fertig.;fertig;Backup=backup|fertig=pronto
+La password è sbagliata.;Das Passwort ist falsch.;falsch;Passwort=password|falsch=sbagliato
+Non ho accesso.;Ich habe keinen Zugriff.;Zugriff;habe=ho (haben)|keinen Zugriff=nessun accesso
+Controllo i log.;Ich prüfe die Logs.;prüfe;prüfe=controllo (prüfen)|Logs=log
+Aggiorno il software.;Ich aktualisiere die Software.;Software;aktualisiere=aggiorno (aktualisieren)|Software=software
+Cancello il file.;Ich lösche die Datei.;lösche;lösche=cancello (löschen)|Datei=file
+Il codice è nuovo.;Der Code ist neu.;neu;Code=codice|neu=nuovo

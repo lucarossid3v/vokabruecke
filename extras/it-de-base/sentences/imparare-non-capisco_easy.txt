@@ -1,0 +1,20 @@
+Non capisco.;Ich verstehe nicht.;verstehe;verstehe=capisco (verstehen)|nicht=non
+Ancora una volta, per favore.;Noch einmal, bitte.;einmal;Noch einmal=ancora una volta|bitte=per favore
+Più lento, per favore.;Langsamer, bitte.;Langsamer;Langsamer=più lento|bitte=per favore
+Parli troppo veloce.;Du sprichst zu schnell.;schnell;sprichst=parli (sprechen)|zu=troppo|schnell=veloce
+Che cosa significa?;Was bedeutet das?;bedeutet;Was=che cosa|bedeutet=significa (bedeuten)
+Come si dice?;Wie sagt man das?;sagt;Wie=come|sagt=dice (sagen)|man=si
+Puoi scriverlo?;Kannst du es schreiben?;schreiben;Kannst=puoi (können)|schreiben=scrivere
+Che parola è?;Welches Wort ist das?;Wort;Welches=quale|Wort=parola
+Capisco la metà.;Ich verstehe die Hälfte.;Hälfte;verstehe=capisco (verstehen)|Hälfte=metà
+È svizzero tedesco?;Ist das Schweizerdeutsch?;Schweizerdeutsch;Ist=è (sein)|Schweizerdeutsch=svizzero tedesco
+Parli tedesco standard?;Sprichst du Hochdeutsch?;Hochdeutsch;Sprichst=parli (sprechen)|Hochdeutsch=tedesco standard
+Un momento, per favore.;Einen Moment, bitte.;Moment;Moment=momento|bitte=per favore
+Posso dirlo in inglese?;Kann ich es auf Englisch sagen?;Englisch;Kann=posso (können)|auf Englisch=in inglese|sagen=dire
+Parli inglese?;Sprichst du Englisch?;Englisch;Sprichst=parli (sprechen)|Englisch=inglese
+Ah, ora capisco.;Ah, jetzt verstehe ich.;jetzt;jetzt=ora|verstehe=capisco (verstehen)
+Non l'ho capito.;Ich habe es nicht verstanden.;verstanden;habe … verstanden=ho capito (verstehen)|nicht=non
+Scrivi una mail, per favore.;Schreib eine E-Mail, bitte.;E-Mail;Schreib=scrivi (schreiben)|E-Mail=mail|bitte=per favore
+Devo riflettere.;Ich muss überlegen.;überlegen;muss=devo (müssen)|überlegen=riflettere
+Grazie, sei paziente.;Danke, du bist geduldig.;geduldig;Danke=grazie|bist=sei (sein)|geduldig=paziente
+Va bene, grazie.;Okay, danke.;danke;Okay=va bene|danke=grazie

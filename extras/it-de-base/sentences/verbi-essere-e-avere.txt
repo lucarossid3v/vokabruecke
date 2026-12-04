@@ -1,0 +1,20 @@
+Sono stanco e ho fame.;Ich bin müde und habe Hunger.;habe
+Quanti anni hai?;Wie alt bist du?;bist
+Ho trent'anni.;Ich bin dreißig Jahre alt.;bin
+Hai ragione.;Du hast recht.;hast
+Ho paura del colloquio.;Ich habe Angst vor dem Vorstellungsgespräch.;habe
+Oggi sei di buon umore.;Du bist heute gut gelaunt.;bist
+Lui ha un cane ed è felice.;Er hat einen Hund und ist glücklich.;hat
+Lei è medico e ha molto lavoro.;Sie ist Ärztin und hat viel Arbeit.;hat
+Siamo in ufficio, ma abbiamo pausa.;Wir sind im Büro, aber wir haben Pause.;haben
+Abbiamo un problema: il server è giù.;Wir haben ein Problem: Der Server ist down.;ist
+Siete liberi domani?;Seid ihr morgen frei?;Seid
+Voi avete fortuna.;Ihr habt Glück.;habt
+Sono sempre molto occupati.;Sie sind immer sehr beschäftigt.;sind
+Hanno due figli.;Sie haben zwei Kinder.;haben
+Ha già mangiato, signor Keller?;Haben Sie schon gegessen, Herr Keller?;Haben
+È già stato a Berna, signor Keller?;Waren Sie schon einmal in Bern, Herr Keller?;Waren
+Ieri ero stanco e avevo mal di testa.;Gestern war ich müde und hatte Kopfschmerzen.;hatte
+Sono andato in ufficio in treno.;Ich bin mit dem Zug ins Büro gefahren.;bin
+Ho mangiato una pizza.;Ich habe eine Pizza gegessen.;habe
+Siamo arrivati tardi.;Wir sind spät angekommen.;sind

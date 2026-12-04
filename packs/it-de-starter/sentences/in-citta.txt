@@ -1,0 +1,15 @@
+Scusi, dov'è la stazione?;Entschuldigung, wo ist der Bahnhof?;Bahnhof
+Come arrivo in centro?;Wie komme ich ins Zentrum?;komme
+Vada sempre dritto.;Gehen Sie immer geradeaus.;geradeaus
+Al semaforo giri a sinistra.;Biegen Sie an der Ampel links ab.;Ampel
+La farmacia è a destra.;Die Apotheke ist auf der rechten Seite.;Apotheke
+È lontano da qui?;Ist es weit von hier?;weit
+Quale autobus va all'aeroporto?;Welcher Bus fährt zum Flughafen?;fährt
+Dov'è la fermata del tram?;Wo ist die Haltestelle der Straßenbahn?;Haltestelle
+Un biglietto per Amburgo, per favore.;Eine Fahrkarte nach Hamburg, bitte.;Fahrkarte
+A che ora parte il treno?;Wann fährt der Zug ab?;Zug
+Devo cambiare a Colonia?;Muss ich in Köln umsteigen?;umsteigen
+Scendo alla prossima fermata.;Ich steige an der nächsten Station aus.;nächsten
+Il treno ha dieci minuti di ritardo.;Der Zug hat zehn Minuten Verspätung.;Verspätung
+Da quale binario parte?;Von welchem Gleis fährt er ab?;Gleis
+Può mostrarmelo sulla cartina?;Können Sie es mir auf der Karte zeigen?;zeigen

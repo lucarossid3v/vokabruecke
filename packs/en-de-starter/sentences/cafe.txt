@@ -1,0 +1,15 @@
+I would like a coffee, please.;Ich möchte einen Kaffee, bitte.;Kaffee
+Do you have a table for two?;Haben Sie einen Tisch für zwei Personen?;Tisch
+Can we see the menu, please?;Können wir bitte die Speisekarte sehen?;Speisekarte
+What would you like to drink?;Was möchten Sie trinken?;trinken
+I will take the tomato soup.;Ich nehme die Tomatensuppe.;nehme
+A glass of water, please.;Ein Glas Wasser, bitte.;Wasser
+Do you take milk in your tea?;Nehmen Sie Milch in den Tee?;Milch
+The cake tastes very good.;Der Kuchen schmeckt sehr gut.;schmeckt
+I do not eat meat.;Ich esse kein Fleisch.;esse
+Is the seat here still free?;Ist der Platz hier noch frei?;frei
+The bill, please.;Die Rechnung, bitte.;Rechnung
+Can I pay by card?;Kann ich mit Karte bezahlen?;bezahlen
+We are paying separately.;Wir zahlen getrennt.;getrennt
+My soup is cold.;Meine Suppe ist kalt.;kalt
+Would you like anything else?;Möchten Sie noch etwas?;Möchten

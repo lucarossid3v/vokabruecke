@@ -1,0 +1,20 @@
+Buongiorno, mi chiamo Marco Bianchi.;Guten Tag, mein Name ist Marco Bianchi.;Name
+Sono sviluppatore web.;Ich bin Webentwickler.;Webentwickler
+Vengo dall'Italia.;Ich komme aus Italien.;komme
+Parlo italiano e inglese.;Ich spreche Italienisch und Englisch.;spreche
+Imparo il tedesco.;Ich lerne Deutsch.;lerne
+Il mio tedesco non è ancora buono.;Mein Deutsch ist noch nicht gut.;gut
+Sono molto motivato.;Ich bin sehr motiviert.;motiviert
+Lavoro con PHP e Laravel.;Ich arbeite mit PHP und Laravel.;arbeite
+Ho esperienza nello sviluppo web.;Ich habe Erfahrung in der Webentwicklung.;Erfahrung
+Lavoro in questo settore da molti anni.;Ich arbeite seit vielen Jahren in dieser Branche.;Jahren
+Mi piace lavorare in squadra.;Ich arbeite gern im Team.;Team
+Sono puntuale e affidabile.;Ich bin pünktlich und zuverlässig.;zuverlässig
+Cerco un nuovo lavoro.;Ich suche eine neue Stelle.;Stelle
+Questa posizione mi interessa.;Diese Stelle interessiert mich.;interessiert
+Grazie per l'invito.;Vielen Dank für die Einladung.;Einladung
+Piacere di conoscerla.;Es freut mich, Sie kennenzulernen.;freut
+Ho studiato informatica.;Ich habe Informatik studiert.;studiert
+Sono disponibile subito.;Ich bin sofort verfügbar.;verfügbar
+Posso presentarmi?;Darf ich mich vorstellen?;vorstellen
+Questo è il mio curriculum.;Das ist mein Lebenslauf.;Lebenslauf

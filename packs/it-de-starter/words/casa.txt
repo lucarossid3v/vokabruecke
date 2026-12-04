@@ -1,0 +1,58 @@
+la casa;das Haus
+la casa (plurale);die Häuser
+l'appartamento;die Wohnung
+l'appartamento (plurale);die Wohnungen
+la stanza;das Zimmer
+la stanza (plurale);die Zimmer
+la cucina;die Küche
+la cucina (plurale);die Küchen
+il bagno;das Bad
+il bagno (plurale);die Bäder
+la camera da letto;das Schlafzimmer
+la camera da letto (plurale);die Schlafzimmer
+il soggiorno;das Wohnzimmer
+il soggiorno (plurale);die Wohnzimmer
+il balcone;der Balkon
+il balcone (plurale);die Balkone
+il giardino;der Garten
+il giardino (plurale);die Gärten
+la porta;die Tür
+la porta (plurale);die Türen
+la finestra;das Fenster
+la finestra (plurale);die Fenster
+il tavolo;der Tisch
+il tavolo (plurale);die Tische
+la sedia;der Stuhl
+la sedia (plurale);die Stühle
+il letto;das Bett
+il letto (plurale);die Betten
+l'armadio;der Schrank
+l'armadio (plurale);die Schränke
+il divano;das Sofa
+il divano (plurale);die Sofas
+la lampada;die Lampe
+la lampada (plurale);die Lampen
+lo scaffale;das Regal
+lo scaffale (plurale);die Regale
+il tappeto;der Teppich
+il tappeto (plurale);die Teppiche
+lo specchio;der Spiegel
+lo specchio (plurale);die Spiegel
+il quadro;das Bild
+il quadro (plurale);die Bilder
+il frigorifero;der Kühlschrank
+il frigorifero (plurale);die Kühlschränke
+la lavatrice;die Waschmaschine
+la lavatrice (plurale);die Waschmaschinen
+la chiave;der Schlüssel
+la chiave (plurale);die Schlüssel
+l'orologio;die Uhr
+l'orologio (plurale);die Uhren
+il televisore;der Fernseher
+il televisore (plurale);die Fernseher
+il cuscino;das Kissen
+il cuscino (plurale);die Kissen
+l'asciugamano;das Handtuch
+l'asciugamano (plurale);die Handtücher
+le scale;die Treppe
+abitare;wohnen

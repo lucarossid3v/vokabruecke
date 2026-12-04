@@ -1,0 +1,100 @@
+computer;der Computer
+tastiera;die Tastatur
+schermo;der Bildschirm
+mouse;die Maus
+stampante;der Drucker
+file;die Datei
+cartella;der Ordner
+programma;das Programm
+software;die Software
+hardware;die Hardware
+rete;das Netzwerk
+internet;das Internet
+password;das Passwort
+account;das Konto
+utente;der Benutzer
+server;der Server
+database;die Datenbank
+codice;der Code
+errore;der Fehler
+salvare;speichern
+scaricare;herunterladen
+caricare;hochladen
+installare;installieren
+disinstallare;deinstallieren
+aggiornamento;die Aktualisierung
+sistema;das System
+applicazione;die Anwendung
+browser;der Browser
+sito web;die Webseite
+link;der Link
+email;die E-Mail
+allegato;der Anhang
+memoria;der Speicher
+disco rigido;die Festplatte
+processore;der Prozessor
+scheda madre;die Hauptplatine
+router;der Router
+wifi;das WLAN
+cavo;das Kabel
+monitor;der Monitor
+altoparlante;der Lautsprecher
+microfono;das Mikrofon
+webcam;die Webcam
+backup;die Sicherung
+crittografia;die Verschlüsselung
+virus;das Virus
+antivirus;das Antivirenprogramm
+firewall;die Firewall
+cloud;die Cloud
+server web;der Webserver
+dominio;die Domain
+indirizzo IP;die IP-Adresse
+protocollo;das Protokoll
+algoritmo;der Algorithmus
+variabile;die Variable
+funzione;die Funktion
+classe;die Klasse
+oggetto;das Objekt
+libreria;die Bibliothek
+framework;das Framework
+compilatore;der Compiler
+debug;die Fehlersuche
+test;der Test
+sviluppatore;der Entwickler
+programmatore;der Programmierer
+linguaggio di programmazione;die Programmiersprache
+sintassi;die Syntax
+script;das Skript
+terminale;das Terminal
+riga di comando;die Kommandozeile
+sistema operativo;das Betriebssystem
+icona;das Symbol
+menu;das Menü
+pulsante;die Schaltfläche
+tastierino numerico;der Ziffernblock
+touchpad;das Touchpad
+batteria;der Akku
+caricabatterie;das Ladegerät
+aggiornare;aktualisieren
+formattare;formatieren
+copiare;kopieren
+incollare;einfügen
+tagliare;ausschneiden
+eliminare;löschen
+rinominare;umbenennen
+comprimere;komprimieren
+estrarre;extrahieren
+crittografare;verschlüsseln
+autenticazione;die Authentifizierung
+autorizzazione;die Autorisierung
+sessione;die Sitzung
+cache;der Zwischenspeicher
+cookie;der Cookie
+server proxy;der Proxyserver
+larghezza di banda;die Bandbreite
+velocità;die Geschwindigkeit
+connessione;die Verbindung
+scheda video;die Grafikkarte
+tablet;das Tablet
+smartphone;das Smartphone

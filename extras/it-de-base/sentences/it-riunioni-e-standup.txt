@@ -1,0 +1,20 @@
+Iniziamo la riunione.;Wir beginnen das Meeting.;beginnen
+Cosa hai fatto ieri?;Was hast du gestern gemacht?;gemacht
+Ieri ho lavorato sul login.;Gestern habe ich am Login gearbeitet.;gearbeitet
+Oggi lavoro su un bug.;Heute arbeite ich an einem Bug.;Bug
+Sono bloccato.;Ich komme nicht weiter.;weiter
+Chi può aiutarmi con il database?;Wer kann mir mit der Datenbank helfen?;Datenbank
+Il progetto è in ritardo.;Das Projekt liegt hinter dem Zeitplan.;Zeitplan
+La scadenza è venerdì.;Die Frist ist am Freitag.;Frist
+Quando è la prossima riunione?;Wann ist das nächste Meeting?;nächste
+Abbiamo un nuovo cliente.;Wir haben einen neuen Kunden.;Kunden
+Il cliente vuole una modifica.;Der Kunde möchte eine Änderung.;Änderung
+Qual è la priorità?;Was ist die Priorität?;Priorität
+Questa funzione è pronta.;Diese Funktion ist fertig.;fertig
+Il test è fallito.;Der Test ist fehlgeschlagen.;fehlgeschlagen
+Possiamo risolverlo oggi.;Wir können das heute lösen.;lösen
+Chi lo fa?;Wer macht das?;macht
+Lo faccio io.;Das mache ich.;mache
+Facciamo una demo.;Wir machen eine Demo.;Demo
+Ci sono domande?;Gibt es Fragen?;Fragen
+La riunione è finita.;Das Meeting ist zu Ende.;Ende

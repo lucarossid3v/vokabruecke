@@ -1,0 +1,20 @@
+Iniziamo.;Wir beginnen.;beginnen;beginnen=iniziamo (beginnen)
+Iniziamo il meeting.;Wir starten das Meeting.;Meeting;starten=iniziamo (starten)|Meeting=meeting
+Oggi lavoro al login.;Heute arbeite ich am Login.;Login;Heute=oggi|arbeite=lavoro (arbeiten)|Login=login
+Oggi lavoro al bug.;Heute arbeite ich am Bug.;Bug;Heute=oggi|arbeite=lavoro (arbeiten)|Bug=bug
+Domani lavoro al test.;Morgen arbeite ich am Test.;Test;Morgen=domani|arbeite=lavoro (arbeiten)|Test=test
+Sono bloccato.;Ich bin blockiert.;blockiert;blockiert=bloccato
+Ho un problema.;Ich habe ein Problem.;Problem;habe=ho (haben)|Problem=problema
+Chi mi aiuta?;Wer hilft mir?;hilft;Wer=chi|hilft=aiuta (helfen)|mir=a me
+Siamo in ritardo.;Wir sind zu spät.;spät;sind=siamo (sein)|zu spät=in ritardo
+La scadenza è venerdì.;Die Frist ist am Freitag.;Freitag;Frist=scadenza|Freitag=venerdì
+Quando è il prossimo meeting?;Wann ist das nächste Meeting?;nächste;Wann=quando|nächste=prossimo|Meeting=meeting
+Il meeting è alle dieci.;Das Meeting ist um zehn.;zehn;Meeting=meeting|um=alle|zehn=dieci
+La funzione è pronta.;Die Funktion ist fertig.;Funktion;Funktion=funzione|fertig=pronta
+Il test non funziona.;Der Test funktioniert nicht.;funktioniert;Test=test|funktioniert nicht=non funziona (funktionieren)
+Chi lo fa?;Wer macht das?;macht;Wer=chi|macht=fa (machen)
+Lo faccio io.;Das mache ich.;mache;mache=faccio (machen)
+Ci sono domande?;Gibt es Fragen?;Fragen;Gibt es=ci sono (geben)|Fragen=domande
+Il meeting è finito.;Das Meeting ist zu Ende.;Ende;Meeting=meeting|zu Ende=finito
+Facciamo una demo.;Wir machen eine Demo.;Demo;machen=facciamo (machen)|Demo=demo
+Il team è qui.;Das Team ist da.;Team;Team=squadra|da=qui

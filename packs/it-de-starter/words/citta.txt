@@ -1,0 +1,56 @@
+la città;die Stadt
+la città (plurale);die Städte
+il centro città;die Innenstadt
+la strada;die Straße
+la strada (plurale);die Straßen
+la piazza;der Platz
+la piazza (plurale);die Plätze
+la stazione;der Bahnhof
+la stazione (plurale);die Bahnhöfe
+la fermata;die Haltestelle
+la fermata (plurale);die Haltestellen
+l'autobus;der Bus
+l'autobus (plurale);die Busse
+il tram;die Straßenbahn
+il tram (plurale);die Straßenbahnen
+il treno;der Zug
+il treno (plurale);die Züge
+la metropolitana;die U-Bahn
+la metropolitana (plurale);die U-Bahnen
+il taxi;das Taxi
+il taxi (plurale);die Taxis
+l'automobile;das Auto
+l'automobile (plurale);die Autos
+la bicicletta;das Fahrrad
+la bicicletta (plurale);die Fahrräder
+l'aeroporto;der Flughafen
+l'aeroporto (plurale);die Flughäfen
+il biglietto;die Fahrkarte
+il biglietto (plurale);die Fahrkarten
+il binario;das Gleis
+il binario (plurale);die Gleise
+il ponte;die Brücke
+il ponte (plurale);die Brücken
+il parco;der Park
+il parco (plurale);die Parks
+la chiesa;die Kirche
+la chiesa (plurale);die Kirchen
+la scuola;die Schule
+la scuola (plurale);die Schulen
+l'ospedale;das Krankenhaus
+l'ospedale (plurale);die Krankenhäuser
+la banca;die Bank
+la banca (plurale);die Banken
+il supermercato;der Supermarkt
+il supermercato (plurale);die Supermärkte
+la farmacia;die Apotheke
+la farmacia (plurale);die Apotheken
+il museo;das Museum
+il museo (plurale);die Museen
+il semaforo;die Ampel
+il semaforo (plurale);die Ampeln
+salire sul mezzo;einsteigen
+scendere dal mezzo;aussteigen
+cambiare treno;umsteigen
+l'albergo;das Hotel
+l'albergo (plurale);die Hotels

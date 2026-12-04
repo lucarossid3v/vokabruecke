@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "id": "en-es-sample",
+  "title": "English → Spanish: sample",
+  "sourceLang": "en",
+  "targetLang": "es",
+  "level": "A1",
+  "author": "Luca Rossi",
+  "license": "CC BY-SA 4.0",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "words",
+      "groups": [
+        {
+          "title": "Words",
+          "collections": [
+            { "file": "words/everyday.txt", "title": "Everyday things" },
+            { "file": "words/verbs.txt", "title": "Common verbs" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "groups": [
+        {
+          "title": "Sentences",
+          "collections": [
+            { "file": "sentences/cafe.txt", "title": "At the café" },
+            {
+              "file": "sentences/basics_easy.txt",
+              "title": "First sentences",
+              "difficulty": "easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passive",
+      "groups": [
+        {
+          "collections": [
+            { "file": "passive_listen/meeting_someone.csv", "title": "Meeting someone" }
+          ]
+        }
+      ]
+    }
+  ]
+}

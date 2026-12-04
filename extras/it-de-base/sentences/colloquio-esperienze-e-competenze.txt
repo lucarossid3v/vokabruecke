@@ -1,0 +1,20 @@
+Che esperienza ha?;Welche Erfahrung haben Sie?;Erfahrung
+Ho lavorato per tre anni in un'azienda.;Ich habe drei Jahre in einer Firma gearbeitet.;Jahre
+Ho sviluppato applicazioni web.;Ich habe Webanwendungen entwickelt.;entwickelt
+Conosco bene PHP.;Ich kenne PHP gut.;kenne
+So lavorare con i database.;Ich kann mit Datenbanken arbeiten.;Datenbanken
+Ho lavorato a un grande progetto.;Ich habe an einem großen Projekt gearbeitet.;Projekt
+Ho scritto dei test automatici.;Ich habe automatische Tests geschrieben.;geschrieben
+Ho lavorato con clienti e colleghi.;Ich habe mit Kunden und Kollegen gearbeitet.;Kollegen
+Imparo in fretta.;Ich lerne schnell.;schnell
+Sono bravo a risolvere problemi.;Ich kann gut Probleme lösen.;Probleme
+Qual è il suo punto di forza?;Was ist Ihre Stärke?;Stärke
+Il mio punto di forza è la precisione.;Meine Stärke ist die Genauigkeit.;Genauigkeit
+Ho ancora molto da imparare.;Ich muss noch viel lernen.;lernen
+Cosa vuole migliorare?;Was möchten Sie verbessern?;verbessern
+Ho guidato un piccolo team.;Ich habe ein kleines Team geleitet.;geleitet
+Ho lavorato da casa.;Ich habe im Homeoffice gearbeitet.;Homeoffice
+Mi piacciono le sfide.;Ich mag Herausforderungen.;Herausforderungen
+Posso mostrarle un progetto.;Ich kann Ihnen ein Projekt zeigen.;zeigen
+Ho esperienza con le API.;Ich habe Erfahrung mit APIs.;APIs
+Lavoro in modo ordinato.;Ich arbeite ordentlich.;ordentlich

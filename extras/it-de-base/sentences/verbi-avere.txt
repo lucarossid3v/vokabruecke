@@ -1,0 +1,20 @@
+Hai tempo?;Hast du Zeit?;Hast
+Ho un'idea.;Ich habe eine Idee.;habe
+Ho fame.;Ich habe Hunger.;habe
+Ho una domanda.;Ich habe eine Frage.;habe
+Hai già un biglietto?;Hast du schon ein Ticket?;Hast
+Hai ragione.;Du hast recht.;hast
+Lui ha una riunione alle tre.;Er hat um drei Uhr eine Besprechung.;hat
+Lei ha due fratelli.;Sie hat zwei Brüder.;hat
+Il progetto ha un problema.;Das Projekt hat ein Problem.;hat
+Abbiamo dieci minuti di pausa.;Wir haben zehn Minuten Pause.;haben
+Abbiamo ancora molto da fare.;Wir haben noch viel zu tun.;haben
+Avete una stampante?;Habt ihr einen Drucker?;Habt
+Voi avete sempre fame.;Ihr habt immer Hunger.;habt
+Hanno già un appuntamento.;Sie haben schon einen Termin.;haben
+Ha una domanda, signora Keller?;Haben Sie eine Frage, Frau Keller?;Haben
+Ha il mio numero di telefono?;Haben Sie meine Telefonnummer?;Haben
+Ieri avevo mal di testa.;Gestern hatte ich Kopfschmerzen.;hatte
+Avevamo poco tempo.;Wir hatten wenig Zeit.;hatten
+Ho comprato i biglietti.;Ich habe die Tickets gekauft.;habe
+Abbiamo vinto!;Wir haben gewonnen!;haben

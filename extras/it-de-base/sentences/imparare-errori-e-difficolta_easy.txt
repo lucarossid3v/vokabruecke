@@ -1,0 +1,20 @@
+Confondo gli articoli.;Ich verwechsle die Artikel.;Artikel;verwechsle=confondo (verwechseln)|Artikel=articoli (Artikel)
+Der, die o das?;Der, die oder das?;oder;Der=il (maschile)|die=la (femminile)|das=il (neutro)|oder=o
+Il verbo è alla fine.;Das Verb ist am Ende.;Ende;Verb=verbo|am Ende=alla fine|ist=è (sein)
+Le parole sono lunghe.;Die Wörter sind lang.;lang;Wörter=parole (Wort)|sind=sono (sein)|lang=lunghe
+La pronuncia è difficile.;Die Aussprache ist schwer.;Aussprache;Aussprache=pronuncia|schwer=difficile
+Mi correggi?;Korrigierst du mich?;Korrigierst;Korrigierst=correggi (korrigieren)|mich=mi
+Correggimi, per favore.;Korrigiere mich, bitte.;Korrigiere;Korrigiere=correggi (korrigieren)|bitte=per favore
+Ho fatto un errore.;Ich habe einen Fehler gemacht.;Fehler;Fehler=errore|habe … gemacht=ho fatto (machen)
+È un po' imbarazzante.;Es ist ein bisschen peinlich.;peinlich;peinlich=imbarazzante|ein bisschen=un po'
+La mia testa è stanca.;Mein Kopf ist müde.;müde;Kopf=testa|müde=stanca|ist=è (sein)
+Mescolo le lingue.;Ich mische die Sprachen.;mische;mische=mescolo (mischen)|Sprachen=lingue (Sprache)
+Ho dimenticato la parola.;Ich habe das Wort vergessen.;vergessen;Wort=parola|habe … vergessen=ho dimenticato (vergessen)
+Il dativo è difficile.;Der Dativ ist schwer.;Dativ;Dativ=dativo|schwer=difficile
+Il passato prossimo è difficile.;Das Perfekt ist schwer.;Perfekt;Perfekt=passato prossimo|schwer=difficile
+Faccio molti errori.;Ich mache viele Fehler.;viele;mache=faccio (machen)|viele=molti|Fehler=errori (Fehler)
+Ogni giorno un po' meglio.;Jeden Tag ein bisschen besser.;besser;Jeden Tag=ogni giorno|ein bisschen=un po'|besser=meglio
+Ripeto la parola.;Ich wiederhole das Wort.;wiederhole;wiederhole=ripeto (wiederholen)|Wort=parola
+Provo di nuovo.;Ich versuche es noch einmal.;versuche;versuche=provo (versuchen)|noch einmal=di nuovo
+Non è grave.;Das ist nicht schlimm.;schlimm;nicht=non|schlimm=grave
+Vado avanti passo dopo passo.;Ich komme Schritt für Schritt weiter.;Schritt;komme … weiter=vado avanti (weiterkommen)|Schritt für Schritt=passo dopo passo

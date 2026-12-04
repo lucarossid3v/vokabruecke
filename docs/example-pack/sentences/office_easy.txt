@@ -1,0 +1,2 @@
+I restart the computer.;Ich starte den Computer neu.;Computer;starte … neu=restart (neu starten)|Computer=computer
+The meeting starts now.;Das Meeting beginnt jetzt.;beginnt;beginnt=starts (beginnen)|jetzt=now

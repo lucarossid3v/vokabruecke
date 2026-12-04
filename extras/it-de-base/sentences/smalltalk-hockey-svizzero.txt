@@ -1,0 +1,20 @@
+Hai visto la partita di ieri?;Hast du das Spiel gestern gesehen?;gesehen
+Sì, è stata una partita fantastica!;Ja, das war ein fantastisches Spiel!;fantastisches
+Per quale squadra fai il tifo?;Für welche Mannschaft bist du?;Mannschaft
+Io tifo per l'Ambrì-Piotta.;Ich bin für Ambrì-Piotta.;für
+Mio fratello tifa per il Berna.;Mein Bruder ist Fan vom SC Bern.;Fan
+Lo Zurigo ha giocato benissimo.;Die ZSC Lions haben super gespielt.;gespielt
+Siamo andati allo stadio sabato.;Wir waren am Samstag im Stadion.;Stadion
+L'atmosfera era incredibile.;Die Stimmung war unglaublich.;Stimmung
+Chi ha segnato il gol?;Wer hat das Tor geschossen?;Tor
+Abbiamo perso ai supplementari.;Wir haben in der Verlängerung verloren.;verloren
+Il portiere era davvero bravo.;Der Torhüter war wirklich stark.;Torhüter
+L'arbitro ha dato troppe penalità.;Der Schiedsrichter gab zu viele Strafen.;Strafen
+Quando iniziano i playoff?;Wann beginnen die Playoffs?;beginnen
+Il Davos ospita la Spengler Cup a Natale.;Davos veranstaltet an Weihnachten den Spengler Cup.;Weihnachten
+Hai già comprato i biglietti?;Hast du schon die Tickets gekauft?;Tickets
+Il derby è sempre emozionante.;Das Derby ist immer spannend.;spannend
+Quest'anno la squadra è in forma.;Dieses Jahr ist das Team in Form.;Form
+Speriamo nella finale!;Hoffentlich kommen wir ins Finale!;Finale
+La nazionale gioca domani sera.;Die Nati spielt morgen Abend.;spielt
+Guardiamo insieme la prossima partita?;Schauen wir das nächste Spiel zusammen?;zusammen

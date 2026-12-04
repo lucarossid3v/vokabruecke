@@ -1,0 +1,24 @@
+Il capo mi aiuta.;Der Chef hilft mir.;mir;D;helfen + Dativ
+Ti aiuto volentieri.;Ich helfe dir gern.;dir;D;helfen + Dativ
+Gli do il libro.;Ich gebe ihm das Buch.;ihm;D;geben: a chi → Dativ
+Le do il libro.;Ich gebe ihr das Buch.;ihr;D;geben: a chi → Dativ
+Ci scrive un'e-mail.;Er schreibt uns eine E-Mail.;uns;D;schreiben: a chi → Dativ
+Vi mostro il file.;Ich zeige euch die Datei.;euch;D;zeigen: a chi → Dativ
+Mostro a Lei il file.;Ich zeige Ihnen die Datei.;Ihnen;D;zeigen: a chi → Dativ
+Il regalo piace a me.;Das Geschenk gefällt mir.;mir;D;gefallen + Dativ
+Il progetto piace a lui.;Das Projekt gefällt ihm.;ihm;D;gefallen + Dativ
+Il progetto piace a lei.;Das Projekt gefällt ihr.;ihr;D;gefallen + Dativ
+Ringrazio te.;Ich danke dir.;dir;D;danken + Dativ
+Ringrazio voi.;Ich danke euch.;euch;D;danken + Dativ
+Vieni con me?;Kommst du mit mir?;mir;D;mit + Dativ
+Lavoro con te.;Ich arbeite mit dir.;dir;D;mit + Dativ
+Parlo con lui.;Ich spreche mit ihm.;ihm;D;mit + Dativ
+Parlo con lei.;Ich spreche mit ihr.;ihr;D;mit + Dativ
+Parlo con Lei.;Ich spreche mit Ihnen.;Ihnen;D;mit + Dativ
+Veniamo con voi.;Wir kommen mit euch.;euch;D;mit + Dativ
+Il capo risponde a noi.;Der Chef antwortet uns.;uns;D;antworten + Dativ
+Ti rispondo domani.;Ich antworte dir morgen.;dir;D;antworten + Dativ
+Mi manchi.;Du fehlst mir.;mir;D;fehlen + Dativ
+Come stai?;Wie geht es dir?;dir;D;gehen + Dativ
+Come va a lei?;Wie geht es ihr?;ihr;D;gehen + Dativ
+Sono da lui.;Ich bin bei ihm.;ihm;D;bei + Dativ

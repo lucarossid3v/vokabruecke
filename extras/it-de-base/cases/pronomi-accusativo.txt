@@ -1,0 +1,24 @@
+Il capo mi chiama.;Der Chef ruft mich an.;mich;A;oggetto di anrufen
+Ti vedo.;Ich sehe dich.;dich;A;oggetto di sehen
+Lo conosci?;Kennst du ihn?;ihn;A;oggetto di kennen
+La conosco bene.;Ich kenne sie gut.;sie;A;oggetto di kennen
+Lo leggo adesso.;Ich lese es jetzt.;es;A;oggetto di lesen
+Ci aspetta.;Er wartet auf uns.;uns;A;auf + Akkusativ
+Vi chiamo domani.;Ich rufe euch morgen an.;euch;A;oggetto di anrufen
+Chiamo Lei domani.;Ich rufe Sie morgen an.;Sie;A;oggetto di anrufen
+Il capo ti cerca.;Der Chef sucht dich.;dich;A;oggetto di suchen
+Il cliente mi aspetta.;Der Kunde erwartet mich.;mich;A;oggetto di erwarten
+Il file? Lo apro subito.;Die Datei? Ich öffne sie sofort.;sie;A;oggetto di öffnen
+Il server? Lo riavvio.;Der Server? Ich starte ihn neu.;ihn;A;oggetto di neu starten
+Il ticket? Lo chiudo.;Das Ticket? Ich schließe es.;es;A;oggetto di schließen
+Questo regalo è per te.;Das Geschenk ist für dich.;dich;A;für + Akkusativ
+Questo regalo è per me.;Das Geschenk ist für mich.;mich;A;für + Akkusativ
+Questa e-mail è per voi.;Diese E-Mail ist für euch.;euch;A;für + Akkusativ
+Questo è per noi.;Das ist für uns.;uns;A;für + Akkusativ
+Senza di lui non funziona.;Ohne ihn funktioniert es nicht.;ihn;A;ohne + Akkusativ
+Senza di te non funziona.;Ohne dich funktioniert es nicht.;dich;A;ohne + Akkusativ
+Ti invito.;Ich lade dich ein.;dich;A;oggetto di einladen
+Ci invita alla riunione.;Er lädt uns zur Besprechung ein.;uns;A;oggetto di einladen
+Lo aspetto qui.;Ich warte hier auf ihn.;ihn;A;auf + Akkusativ
+Mi senti?;Hörst du mich?;mich;A;oggetto di hören
+Vi sento bene.;Ich höre euch gut.;euch;A;oggetto di hören

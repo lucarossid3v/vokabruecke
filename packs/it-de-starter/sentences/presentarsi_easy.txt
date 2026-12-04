@@ -1,0 +1,15 @@
+Mi chiamo Laura.;Ich heiße Laura.;heiße;heiße=mi chiamo (heißen)|Ich=io
+Come ti chiami?;Wie heißt du?;heißt;Wie=come|heißt=ti chiami (heißen)
+Vengo da Roma.;Ich komme aus Rom.;komme;komme=vengo (kommen)|aus=da|Rom=Roma
+Di dove sei?;Woher kommst du?;Woher;Woher=da dove|kommst=vieni (kommen)
+Abito a Berlino.;Ich wohne in Berlin.;wohne;wohne=abito (wohnen)|Berlin=Berlino
+Sono italiana.;Ich bin Italienerin.;Italienerin;bin=sono (sein)|Italienerin=italiana
+Questo è il mio amico.;Das ist mein Freund.;Freund;Das=questo|mein=il mio|Freund=amico
+Lei è mia sorella.;Sie ist meine Schwester.;Schwester;Sie=lei|meine=mia|Schwester=sorella
+Il mio nome è Paolo.;Mein Name ist Paolo.;Name;Mein=il mio|Name=nome
+Sono uno studente.;Ich bin Student.;Student;bin=sono (sein)|Student=studente
+Parli italiano?;Sprichst du Italienisch?;Italienisch;Sprichst=parli (sprechen)|Italienisch=italiano (lingua)
+Imparo il tedesco.;Ich lerne Deutsch.;lerne;lerne=imparo (lernen)|Deutsch=tedesco
+Molto piacere, signora Weber.;Sehr erfreut, Frau Weber.;Frau;Sehr erfreut=molto piacere|Frau=signora
+Sto molto bene.;Mir geht es gut.;gut;Mir=a me|geht=va (gehen)|gut=bene
+Ciao, a domani!;Tschüss, bis morgen!;morgen;Tschüss=ciao|bis=a, fino a|morgen=domani

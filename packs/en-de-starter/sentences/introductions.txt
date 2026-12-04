@@ -1,0 +1,15 @@
+Hello, my name is Anna.;Hallo, ich heiße Anna.;heiße
+What is your name?;Wie ist dein Name?;Name
+I come from England.;Ich komme aus England.;komme
+Where do you live?;Wo wohnst du?;wohnst
+I live in a small town.;Ich wohne in einer kleinen Stadt.;Stadt
+Nice to meet you.;Freut mich, dich kennenzulernen.;Freut
+I am twenty-five years old.;Ich bin fünfundzwanzig Jahre alt.;Jahre
+This is my friend Paul.;Das ist mein Freund Paul.;Freund
+I speak a little German.;Ich spreche ein bisschen Deutsch.;spreche
+What do you do for work?;Was machst du beruflich?;beruflich
+I am a student at the university.;Ich bin Student an der Universität.;Universität
+My family is very big.;Meine Familie ist sehr groß.;groß
+Do you have any siblings?;Hast du Geschwister?;Geschwister
+How are you today?;Wie geht es dir heute?;geht
+See you soon, it was nice.;Bis bald, es war schön.;schön

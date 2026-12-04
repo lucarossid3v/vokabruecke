@@ -1,0 +1,3 @@
+I need the report today.;Ich brauche den Bericht heute.;Bericht
+We start at nine.;Wir fangen um neun an.;fangen
+Can you help me?;Kannst du mir helfen?;helfen

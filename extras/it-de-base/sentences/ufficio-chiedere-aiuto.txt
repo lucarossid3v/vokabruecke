@@ -1,0 +1,20 @@
+Scusa, hai un minuto?;Entschuldigung, hast du eine Minute?;Minute
+Puoi aiutarmi, per favore?;Kannst du mir bitte helfen?;helfen
+Non capisco questa email.;Ich verstehe diese E-Mail nicht.;verstehe
+Puoi ripetere, per favore?;Kannst du das bitte wiederholen?;wiederholen
+Puoi parlare più lentamente?;Kannst du langsamer sprechen?;langsamer
+Come si dice in tedesco?;Wie sagt man das auf Deutsch?;sagt
+Dov'è la stampante?;Wo ist der Drucker?;Drucker
+La stampante non funziona.;Der Drucker funktioniert nicht.;funktioniert
+Ho bisogno di una password.;Ich brauche ein Passwort.;Passwort
+Chi è il mio responsabile?;Wer ist mein Chef?;Chef
+Chi può aiutarmi con il computer?;Wer kann mir mit dem Computer helfen?;Computer
+Grazie mille per l'aiuto!;Vielen Dank für die Hilfe!;Hilfe
+Non ho capito la domanda.;Ich habe die Frage nicht verstanden.;verstanden
+Mi puoi mandare il documento?;Kannst du mir das Dokument schicken?;Dokument
+Dove posso trovare la cartella?;Wo kann ich den Ordner finden?;Ordner
+Ho una domanda.;Ich habe eine Frage.;Frage
+Un momento, arrivo subito.;Einen Moment, ich komme sofort.;sofort
+Mi dispiace, non lo so.;Es tut mir leid, ich weiß es nicht.;weiß
+Posso sedermi qui?;Kann ich mich hier hinsetzen?;hinsetzen
+Hai la chiave dell'ufficio?;Hast du den Schlüssel für das Büro?;Schlüssel

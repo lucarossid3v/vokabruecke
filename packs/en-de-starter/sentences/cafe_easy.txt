@@ -1,0 +1,15 @@
+I drink tea.;Ich trinke Tee.;trinke;trinke=drink (trinken)|Tee=tea
+The coffee is hot.;Der Kaffee ist heiß.;heiß;Kaffee=coffee|heiß=hot
+I am hungry.;Ich habe Hunger.;Hunger;habe=have (haben)|Hunger=hunger
+Are you thirsty?;Hast du Durst?;Durst;Hast=have (haben)|Durst=thirst
+We need a table.;Wir brauchen einen Tisch.;brauchen;brauchen=need (brauchen)|Tisch=table
+An apple juice, please.;Einen Apfelsaft, bitte.;Apfelsaft;Apfelsaft=apple juice|bitte=please
+I eat a sandwich.;Ich esse ein Brötchen.;Brötchen;esse=eat (essen)|Brötchen=bread roll
+The pizza is very good.;Die Pizza ist sehr gut.;gut;sehr=very|gut=good
+I would like some cake.;Ich möchte gern Kuchen.;möchte;möchte=would like (mögen)|Kuchen=cake
+Where is the toilet?;Wo ist die Toilette?;Toilette;Wo=where|Toilette=toilet
+What does that cost?;Was kostet das?;kostet;Was=what|kostet=costs (kosten)
+That makes five euros.;Das macht fünf Euro.;fünf;macht=makes (machen)|fünf=five
+I would like to pay.;Ich möchte bitte zahlen.;zahlen;möchte=would like (mögen)|zahlen=pay (zahlen)
+Here is your salad.;Hier ist Ihr Salat.;Salat;Hier=here|Ihr=your|Salat=salad
+Enjoy your meal, all of you!;Guten Appetit euch allen!;Appetit;Guten Appetit=enjoy your meal|allen=all

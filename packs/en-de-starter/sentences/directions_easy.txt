@@ -1,0 +1,15 @@
+Where is the hotel?;Wo ist das Hotel?;Hotel;Wo=where|Hotel=hotel
+The station is over there.;Der Bahnhof ist dort.;Bahnhof;Bahnhof=station|dort=there
+Go to the left.;Gehen Sie nach links.;links;Gehen=go (gehen)|links=left
+Then you go right.;Dann gehen Sie rechts.;rechts;Dann=then|gehen=go (gehen)|rechts=right
+The park is very near.;Der Park ist ganz nah.;nah;ganz=very|nah=near
+The school is not far.;Die Schule ist nicht weit.;weit;Schule=school|nicht=not|weit=far
+I am looking for the pharmacy.;Ich suche die Apotheke.;Apotheke;suche=am looking for (suchen)|Apotheke=pharmacy
+I take the bus.;Ich nehme den Bus.;nehme;nehme=take (nehmen)|Bus=bus
+The train is coming now.;Der Zug kommt jetzt.;kommt;Zug=train|kommt=comes (kommen)|jetzt=now
+Where do I buy tickets?;Wo kaufe ich Tickets?;kaufe;kaufe=buy (kaufen)|Tickets=tickets
+The bus stops here.;Der Bus hält hier.;hält;hält=stops (halten)|hier=here
+We get off here.;Wir steigen hier aus.;steigen;steigen … aus=get off (aussteigen)|hier=here
+Please get in now.;Bitte steigen Sie jetzt ein.;Bitte;steigen … ein=get in (einsteigen)|jetzt=now
+This is the main street.;Das ist die Hauptstraße.;Hauptstraße;Das=this|Hauptstraße=main street
+I go on foot.;Ich gehe zu Fuß.;Fuß;gehe=go (gehen)|zu Fuß=on foot

@@ -1,0 +1,20 @@
+Pronto, qui parla Marco Bianchi.;Hallo, hier spricht Marco Bianchi.;spricht
+Buongiorno, come posso aiutarla?;Guten Tag, wie kann ich Ihnen helfen?;helfen
+Vorrei parlare con la signora Keller.;Ich möchte mit Frau Keller sprechen.;sprechen
+Un momento, la passo subito.;Einen Moment, ich verbinde Sie sofort.;verbinde
+Mi dispiace, la linea è occupata.;Es tut mir leid, die Leitung ist besetzt.;besetzt
+Può richiamare più tardi?;Können Sie später zurückrufen?;zurückrufen
+Posso lasciare un messaggio?;Kann ich eine Nachricht hinterlassen?;Nachricht
+Come si scrive il suo nome?;Wie schreibt man Ihren Namen?;Namen
+Può ripetere il numero di telefono?;Können Sie die Telefonnummer wiederholen?;Telefonnummer
+Le scrivo una e-mail.;Ich schreibe Ihnen eine E-Mail.;schreibe
+Gentile signor Weber,;Sehr geehrter Herr Weber,;geehrter
+Cordiali saluti;Freundliche Grüße;Grüße
+In allegato trova il documento.;Im Anhang finden Sie das Dokument.;Anhang
+Grazie per la sua risposta.;Vielen Dank für Ihre Antwort.;Antwort
+Attendo con piacere la sua risposta.;Ich freue mich auf Ihre Antwort.;freue
+Mi scuso per il ritardo.;Entschuldigen Sie die Verspätung.;Verspätung
+Ho ricevuto la sua e-mail.;Ich habe Ihre E-Mail bekommen.;bekommen
+La riunione è alle dieci.;Das Meeting ist um zehn Uhr.;Uhr
+Può inviarmi la fattura?;Können Sie mir die Rechnung schicken?;Rechnung
+Buona giornata!;Ihnen noch einen schönen Tag!;Tag

@@ -1,0 +1,57 @@
+city;die Stadt
+city (plural);die Städte
+street;die Straße
+street (plural);die Straßen
+square;der Platz
+square (plural);die Plätze
+city center;das Stadtzentrum
+city center (plural);die Stadtzentren
+train station;der Bahnhof
+train station (plural);die Bahnhöfe
+airport;der Flughafen
+airport (plural);die Flughäfen
+bus stop;die Bushaltestelle
+bus stop (plural);die Bushaltestellen
+bus;der Bus
+bus (plural);die Busse
+train;der Zug
+train (plural);die Züge
+tram;die Straßenbahn
+tram (plural);die Straßenbahnen
+subway;die U-Bahn
+subway (plural);die U-Bahnen
+taxi;das Taxi
+taxi (plural);die Taxis
+car;das Auto
+car (plural);die Autos
+bicycle;das Fahrrad
+bicycle (plural);die Fahrräder
+ticket;die Fahrkarte
+ticket (plural);die Fahrkarten
+timetable;der Fahrplan
+timetable (plural);die Fahrpläne
+platform;das Gleis
+platform (plural);die Gleise
+bridge;die Brücke
+bridge (plural);die Brücken
+park;der Park
+park (plural);die Parks
+supermarket;der Supermarkt
+supermarket (plural);die Supermärkte
+bank;die Bank
+bank (plural);die Banken
+post office;die Post
+pharmacy;die Apotheke
+pharmacy (plural);die Apotheken
+hospital;das Krankenhaus
+hospital (plural);die Krankenhäuser
+school;die Schule
+school (plural);die Schulen
+church;die Kirche
+church (plural);die Kirchen
+museum;das Museum
+museum (plural);die Museen
+traffic light;die Ampel
+traffic light (plural);die Ampeln
+to get on;einsteigen
+to get off;aussteigen

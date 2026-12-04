@@ -1,0 +1,20 @@
+Il treno è puntuale.;Der Zug ist pünktlich.;Der;N;soggetto
+La lampada è nuova.;Die Lampe ist neu.;Die;N;soggetto
+Il bambino gioca fuori.;Das Kind spielt draußen.;Das;N;soggetto
+Qui abita una donna.;Hier wohnt eine Frau.;eine;N;soggetto
+Là c'è un cane.;Da steht ein Hund.;ein;N;soggetto
+Compro il giornale.;Ich kaufe die Zeitung.;die;A;complemento oggetto di kaufen
+Vedi l'uomo?;Siehst du den Mann?;den;A;complemento oggetto di sehen
+Leggiamo il libro.;Wir lesen das Buch.;das;A;complemento oggetto di lesen
+Ho un fratello.;Ich habe einen Bruder.;einen;A;complemento oggetto di haben
+Lei mangia una mela.;Sie isst einen Apfel.;einen;A;complemento oggetto di essen
+Lui cerca una borsa.;Er sucht eine Tasche.;eine;A;complemento oggetto di suchen
+Ci serve una macchina.;Wir brauchen ein Auto.;ein;A;complemento oggetto di brauchen
+Il regalo è per il padre.;Das Geschenk ist für den Vater.;den;A;für + Akkusativ
+Vado a casa con l'autobus.;Ich fahre mit dem Bus nach Hause.;dem;D;mit + Dativ
+Aiuto la vicina.;Ich helfe der Nachbarin.;der;D;helfen + Dativ
+L'ombrello è del medico.;Der Schirm gehört dem Arzt.;dem;D;gehören + Dativ
+Dopo la lezione bevo il caffè.;Nach dem Unterricht trinke ich Kaffee.;dem;D;nach + Dativ
+Parlo con una collega.;Ich spreche mit einer Kollegin.;einer;D;mit + Dativ
+Lui abita da un amico.;Er wohnt bei einem Freund.;einem;D;bei + Dativ
+Do l'osso al cane.;Ich gebe dem Hund einen Knochen.;dem;D;complemento di termine di geben

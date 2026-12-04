@@ -1,0 +1,20 @@
+The man is reading a book.;Der Mann liest ein Buch.;Der;N;subject
+The woman is buying a bag.;Die Frau kauft eine Tasche.;eine;A;object of kaufen
+The child is playing in the garden.;Das Kind spielt im Garten.;Das;N;subject
+I see the dog.;Ich sehe den Hund.;den;A;object of sehen
+He has a brother.;Er hat einen Bruder.;einen;A;object of haben
+We are going by train.;Wir fahren mit dem Zug.;dem;D;mit + Dativ
+She is helping the woman.;Sie hilft der Frau.;der;D;helfen + Dativ
+That is a table.;Das ist ein Tisch.;ein;N;noun after sein
+A cat is sitting there.;Dort sitzt eine Katze.;eine;N;subject
+I need a key.;Ich brauche einen Schlüssel.;einen;A;object of brauchen
+The lamp is new.;Die Lampe ist neu.;Die;N;subject
+Do you know the city?;Kennst du die Stadt?;die;A;object of kennen
+I am eating the bread.;Ich esse das Brot.;das;A;object of essen
+The teacher gives the student a pen.;Der Lehrer gibt dem Schüler einen Stift.;dem;D;indirect object of geben
+He lives with a friend.;Er wohnt bei einem Freund.;einem;D;bei + Dativ
+She is talking with a colleague (female).;Sie spricht mit einer Kollegin.;einer;D;mit + Dativ
+The car belongs to the father.;Das Auto gehört dem Vater.;dem;D;gehören + Dativ
+He is talking with the doctor.;Er spricht mit dem Arzt.;dem;D;mit + Dativ
+Today the weather is nice.;Heute ist das Wetter schön.;das;N;subject
+We are visiting the museum.;Wir besuchen das Museum.;das;A;object of besuchen

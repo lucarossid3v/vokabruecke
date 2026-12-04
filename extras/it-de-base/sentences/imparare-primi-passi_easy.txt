@@ -1,0 +1,20 @@
+Imparo il tedesco.;Ich lerne Deutsch.;lerne;Ich=io|lerne=imparo (lernen)|Deutsch=tedesco
+Sono un principiante.;Ich bin Anfänger.;Anfänger;bin=sono (sein)|Anfänger=principiante
+Parlo poco tedesco.;Ich spreche wenig Deutsch.;wenig;spreche=parlo (sprechen)|wenig=poco
+Il mio tedesco non è buono.;Mein Deutsch ist nicht gut.;gut;Mein Deutsch=il mio tedesco|nicht=non|gut=buono
+Imparo da due mesi.;Ich lerne seit zwei Monaten.;Monaten;seit=da|zwei=due|Monaten=mesi (Monat)
+Vado a un corso.;Ich gehe in einen Kurs.;Kurs;gehe=vado (gehen)|Kurs=corso
+Uso un'app.;Ich nutze eine App.;App;nutze=uso (nutzen)|App=app
+Studio ogni giorno.;Ich lerne jeden Tag.;Tag;jeden Tag=ogni giorno|lerne=studio (lernen)
+Il tedesco è difficile.;Deutsch ist schwer.;schwer;Deutsch=tedesco|schwer=difficile
+Capisco un po'.;Ich verstehe ein bisschen.;verstehe;verstehe=capisco (verstehen)|ein bisschen=un po'
+Voglio parlare con i colleghi.;Ich will mit den Kollegen sprechen.;Kollegen;will=voglio (wollen)|Kollegen=colleghi (Kollege)|sprechen=parlare
+Il mio insegnante è gentile.;Mein Lehrer ist nett.;Lehrer;Lehrer=insegnante|nett=gentile
+Ascolto un podcast.;Ich höre einen Podcast.;höre;höre=ascolto (hören)|Podcast=podcast
+Leggo un libro.;Ich lese ein Buch.;lese;lese=leggo (lesen)|Buch=libro
+Imparo le parole nuove.;Ich lerne neue Wörter.;Wörter;neue=nuove|Wörter=parole (Wort)
+Ho un quaderno.;Ich habe ein Heft.;Heft;habe=ho (haben)|Heft=quaderno
+Voglio parlare meglio.;Ich will besser sprechen.;besser;will=voglio (wollen)|besser=meglio|sprechen=parlare
+Ho poco tempo.;Ich habe wenig Zeit.;Zeit;habe=ho (haben)|wenig=poco|Zeit=tempo
+Il corso è la sera.;Der Kurs ist am Abend.;Abend;Kurs=corso|am Abend=la sera
+Studio in treno.;Ich lerne im Zug.;Zug;lerne=studio (lernen)|im Zug=in treno

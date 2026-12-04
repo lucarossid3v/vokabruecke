@@ -1,0 +1,20 @@
+Ami l'hockey?;Magst du Eishockey?;Eishockey;Magst=ami (mögen)|Eishockey=hockey su ghiaccio
+Guardi la partita?;Siehst du das Spiel?;Spiel;Siehst=guardi (sehen)|Spiel=partita
+Sì, è bellissima!;Ja, es ist super!;super;Ja=sì|super=bellissimo
+Per chi tifi?;Für wen bist du?;wen;Für wen=per chi|bist=sei (sein)
+Io tifo per l'Ambrì-Piotta.;Ich bin für Ambrì-Piotta.;für;bin=sono (sein)|für=per
+Il Berna è forte.;Der SC Bern ist stark.;stark;stark=forte|ist=è (sein)
+Il Davos gioca bene.;Davos spielt gut.;spielt;spielt=gioca (spielen)|gut=bene
+Vado allo stadio.;Ich gehe ins Stadion.;Stadion;gehe=vado (gehen)|Stadion=stadio
+La squadra vince.;Die Mannschaft gewinnt.;gewinnt;Mannschaft=squadra|gewinnt=vince (gewinnen)
+Il Lugano perde.;Lugano verliert.;verliert;verliert=perde (verlieren)
+Un gol!;Ein Tor!;Tor;Tor=gol
+Il portiere è bravo.;Der Torhüter ist gut.;Torhüter;Torhüter=portiere|gut=bravo
+Chi segna?;Wer schießt das Tor?;Tor;Wer=chi|schießt=segna (schießen)
+Il tifo è forte.;Die Stimmung ist toll.;Stimmung;Stimmung=atmosfera|toll=bello
+Hai un biglietto?;Hast du ein Ticket?;Ticket;Hast=hai (haben)|Ticket=biglietto
+Oggi c'è il derby.;Heute ist Derby.;Derby;Heute=oggi|ist=è (sein)
+Quando è la partita?;Wann ist das Spiel?;Wann;Wann=quando|Spiel=partita
+Iniziano i playoff.;Die Playoffs beginnen.;Playoffs;Playoffs=playoff|beginnen=iniziano (beginnen)
+La squadra va in finale.;Das Team kommt ins Finale.;Finale;Team=squadra|Finale=finale
+Guardiamo insieme?;Schauen wir zusammen?;zusammen;Schauen=guardiamo (schauen)|zusammen=insieme

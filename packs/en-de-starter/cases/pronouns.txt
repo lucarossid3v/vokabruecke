@@ -1,0 +1,20 @@
+I come from England.;Ich komme aus England.;Ich;N;subject
+Where do you live?;Wo wohnst du?;du;N;subject
+Today he is working at home.;Heute arbeitet er zu Hause.;er;N;subject
+We are learning German.;Wir lernen Deutsch.;Wir;N;subject
+Are you (plural) coming today?;Kommt ihr heute?;ihr;N;subject
+The book is good, it is interesting.;Das Buch ist gut, es ist interessant.;es;N;subject
+Can you hear me?;Kannst du mich hören?;mich;A;object of hören
+I love you.;Ich liebe dich.;dich;A;object of lieben
+Paul is there. Do you see him?;Paul ist da. Siehst du ihn?;ihn;A;object of sehen
+The soup is good. I like eating it.;Die Suppe ist gut. Ich esse sie gern.;sie;A;object of essen
+Our friends are visiting us.;Unsere Freunde besuchen uns.;uns;A;object of besuchen
+The present is for you (plural).;Das Geschenk ist für euch.;euch;A;für + Akkusativ
+Can you help me?;Kannst du mir helfen?;mir;D;helfen + Dativ
+I will give you the key.;Ich gebe dir den Schlüssel.;dir;D;indirect object of geben
+Tom is nice. I am playing with him.;Tom ist nett. Ich spiele mit ihm.;ihm;D;mit + Dativ
+Anna has a birthday. I am giving her flowers.;Anna hat Geburtstag. Ich schenke ihr Blumen.;ihr;D;indirect object of schenken
+The house belongs to us.;Das Haus gehört uns.;uns;D;gehören + Dativ
+How are you (plural)?;Wie geht es euch?;euch;D;wie geht es + Dativ
+The children are hungry. I am cooking something for them.;Die Kinder haben Hunger. Ich koche ihnen etwas.;ihnen;D;indirect object (for whom)
+The jacket suits me well.;Die Jacke passt mir gut.;mir;D;passen + Dativ

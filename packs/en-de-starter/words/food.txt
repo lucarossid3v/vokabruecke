@@ -1,0 +1,42 @@
+bread;das Brot
+bread (plural);die Brote
+bread roll;das Brötchen
+bread roll (plural);die Brötchen
+butter;die Butter
+cheese;der Käse
+egg;das Ei
+egg (plural);die Eier
+milk;die Milch
+water;das Wasser
+coffee;der Kaffee
+tea;der Tee
+juice;der Saft
+juice (plural);die Säfte
+beer;das Bier
+wine;der Wein
+meat;das Fleisch
+sausage;die Wurst
+sausage (plural);die Würste
+chicken;das Hähnchen
+fish;der Fisch
+rice;der Reis
+pasta;die Pasta
+potato;die Kartoffel
+potato (plural);die Kartoffeln
+tomato;die Tomate
+tomato (plural);die Tomaten
+vegetables;das Gemüse
+fruit;das Obst
+apple;der Apfel
+apple (plural);die Äpfel
+banana;die Banane
+banana (plural);die Bananen
+soup;die Suppe
+soup (plural);die Suppen
+salad;der Salat
+salad (plural);die Salate
+cake;der Kuchen
+cake (plural);die Kuchen
+sugar;der Zucker
+salt;das Salz
+to drink;trinken

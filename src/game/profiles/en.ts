@@ -1,0 +1,50 @@
+import { commonChat } from "./chat-common";
+import type { LanguageProfile } from "./types";
+
+export const en: LanguageProfile = {
+  code: "en",
+  newWordsTitle: "New words",
+  speechLang: "en-US",
+  foldings: {},
+  stripMarks: true,
+  articles: ["the", "a", "an"],
+  specialChars: [],
+  numbers: [
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "eleven",
+    "twelve",
+    "thirteen",
+    "fourteen",
+    "fifteen",
+    "sixteen",
+    "seventeen",
+    "eighteen",
+    "nineteen",
+    "twenty",
+  ],
+  pluralMarker: "plural",
+  nounExample: "the dog",
+  chat: commonChat({
+    language: "English",
+    name: "Emma",
+    city: "London",
+    examples: {
+      A0: ["I like pizza.", "Me too! Do you like pasta?"],
+      A1: ["I like playing football.", "Great! I prefer tennis. Do you play in a team?"],
+      A2: [
+        "At the weekend I went hiking because the weather was nice.",
+        "Hiking is great! I was outside yesterday too, because I needed some fresh air. Where did you go?",
+      ],
+    },
+  }),
+};

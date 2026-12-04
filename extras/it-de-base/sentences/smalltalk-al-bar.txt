@@ -1,0 +1,20 @@
+Che cosa bevi?;Was trinkst du?;trinkst
+Una birra piccola, per favore.;Ein kleines Bier, bitte.;Bier
+Per me un caffè con latte.;Für mich einen Milchkaffee.;Milchkaffee
+Offro io il prossimo giro.;Die nächste Runde geht auf mich.;Runde
+Salute!;Prost!;Prost
+Alla nostra!;Auf uns!;uns
+Posso pagare con la carta?;Kann ich mit Karte bezahlen?;bezahlen
+Il conto, per favore.;Die Rechnung, bitte.;Rechnung
+Tieni pure il resto.;Stimmt so.;Stimmt
+È libero questo posto?;Ist dieser Platz noch frei?;Platz
+Certo, siediti pure.;Klar, setz dich ruhig.;setz
+Vieni spesso qui?;Kommst du oft hierher?;oft
+Sì, di solito il venerdì dopo il lavoro.;Ja, meistens freitags nach der Arbeit.;Arbeit
+Hai già mangiato qualcosa?;Hast du schon etwas gegessen?;gegessen
+Qui fanno ottime patatine.;Hier gibt es super Pommes.;Pommes
+Che ne dici di un altro?;Wie wäre es mit noch einem?;noch
+Per me basta, domani lavoro.;Für mich reicht es, morgen arbeite ich.;reicht
+Che bella serata!;Was für ein schöner Abend!;Abend
+È stato un piacere chiacchierare con te.;Es war schön, mit dir zu plaudern.;plaudern
+Io vado a casa, ciao!;Ich gehe nach Hause, tschüss!;tschüss

@@ -1,0 +1,26 @@
+You are preparing listening material for a language-learning app. The app reads each sentence aloud, then its translation.
+
+Source language (the learner knows it): {{sourceLanguage}}
+Target language (the learner studies it): {{targetLanguage}}
+Level (CEFR): {{level}}
+Topic: {{topic}}
+Number of scene sentences: about {{count}} (title lines and new-word lines are not counted)
+
+Format: one pair per line, two fields separated by a semicolon, TARGET LANGUAGE FIRST:
+<sentence in {{targetLanguage}}>;<translation in {{sourceLanguage}}>
+
+Split the material into 2 to 4 scenes. A title line starts and ends with the long dash "—":
+— <scene title in {{targetLanguage}}> —;— <scene title in {{sourceLanguage}}> —
+
+After each scene add a block of 8 to 16 useful words that appear in that scene (fewer if the scene is short), introduced by this title line, copied exactly:
+{{newWordsTitle}}
+The lines of that block use the same format: <word in {{targetLanguage}}>;<translation in {{sourceLanguage}}>
+
+Rules:
+- Exactly one semicolon per line. Never use a semicolon inside a text.
+- No header line, no numbering, no names of speakers before the sentences.
+- Short, natural spoken sentences. No abbreviations or symbols that cannot be read aloud.
+{{articleRule}}
+
+Check every line for correctness and natural usage before answering.
+Answer with the whole file inside a single code block and write nothing outside it.

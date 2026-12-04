@@ -1,0 +1,28 @@
+You are preparing fill-in-the-blank sentences for a language-learning app.
+
+Source language (the learner knows it): {{sourceLanguage}}
+Target language (the learner studies it): {{targetLanguage}}
+Level (CEFR): {{level}}
+Topic: {{topic}}
+Number of sentences: {{count}}
+
+Format: one sentence per line, three fields separated by semicolons:
+<sentence in {{sourceLanguage}}>;<same sentence in {{targetLanguage}}>;<word to fill in>
+
+Rules:
+- Exactly two semicolons per line. Never use a semicolon inside a sentence.
+- No header line, no numbering, no empty fields.
+- The first field is a translation in {{sourceLanguage}}, the second is in {{targetLanguage}}: never the same text twice.
+- The third field is ONE word copied character by character from the {{targetLanguage}} sentence (the same inflected form, not the dictionary form).
+- That word must stand on its own in the sentence (not as part of a longer word) and should appear only once.
+- Blank a meaningful word (verb form, noun, adjective), and vary which kind of word you choose.
+- Short, natural sentences that somebody would really say. No {{targetLanguage}} sentence appears twice.
+
+Example of the format (English → German):
+I need the report today.;Ich brauche den Bericht heute.;Bericht
+We start at nine.;Wir fangen um neun an.;fangen
+Can you help me?;Kannst du mir helfen?;helfen
+The example above is for another learner and only shows the format. Your lines must use {{sourceLanguage}} first and {{targetLanguage}} second.
+
+Before answering, check on every line that the third field really occurs in the second one.
+Answer with the whole file inside a single code block and write nothing outside it.

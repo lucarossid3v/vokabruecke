@@ -1,0 +1,20 @@
+Scusa, non ho capito.;Entschuldigung, ich habe das nicht verstanden.;verstanden
+Puoi ripetere, per favore?;Kannst du das bitte wiederholen?;wiederholen
+Puoi parlare più lentamente?;Kannst du bitte langsamer sprechen?;langsamer
+Parli troppo veloce per me.;Du sprichst zu schnell für mich.;schnell
+Che cosa significa questa parola?;Was bedeutet dieses Wort?;bedeutet
+Come si dice questo in tedesco?;Wie sagt man das auf Deutsch?;sagt
+Puoi scriverlo, per favore?;Kannst du es bitte aufschreiben?;aufschreiben
+Puoi spiegarlo con altre parole?;Kannst du es mit anderen Worten erklären?;erklären
+Scritto lo capisco meglio che parlato.;Ich verstehe Geschriebenes besser als Gesprochenes.;Geschriebenes
+Capisco solo una parola su tre.;Ich verstehe nur jedes dritte Wort.;dritte
+Lo svizzero tedesco è difficile per me.;Schweizerdeutsch ist schwierig für mich.;Schweizerdeutsch
+Puoi parlare tedesco standard?;Kannst du Hochdeutsch sprechen?;Hochdeutsch
+Scusa, ho perso il filo.;Entschuldigung, ich habe den Faden verloren.;Faden
+Hai detto martedì o giovedì?;Hast du Dienstag oder Donnerstag gesagt?;gesagt
+Posso rispondere in inglese?;Kann ich auf Englisch antworten?;antworten
+Parliamo un attimo in inglese?;Sprechen wir kurz auf Englisch?;kurz
+Ho capito il senso, ma non i dettagli.;Ich habe den Sinn verstanden, aber nicht die Details.;Sinn
+Puoi mandarmi invece una mail?;Kannst du mir stattdessen eine E-Mail schicken?;stattdessen
+Un attimo, devo riflettere.;Einen Moment, ich muss überlegen.;überlegen
+Grazie per la tua pazienza.;Danke für deine Geduld.;Geduld
