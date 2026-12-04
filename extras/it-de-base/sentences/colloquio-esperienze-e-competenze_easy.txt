@@ -1,8 +1,8 @@
 Ha esperienza?;Haben Sie Erfahrung?;Erfahrung;Haben=avere|Erfahrung=esperienza
-Ho tre anni di esperienza.;Ich habe drei Jahre Erfahrung.;Jahre;habe=ho (haben)|drei=tre|Jahre=anni|Erfahrung=esperienza
-Lavoro con PHP.;Ich arbeite mit PHP.;PHP;arbeite=lavoro (arbeiten)|mit=con
-Conosco bene PHP.;Ich kenne PHP gut.;kenne;kenne=conosco (kennen)|gut=bene
-Conosco Laravel.;Ich kenne Laravel.;Laravel;kenne=conosco (kennen)
+Ho cinque anni di esperienza.;Ich habe fünf Jahre Erfahrung.;Jahre;habe=ho (haben)|fünf=cinque|Jahre=anni|Erfahrung=esperienza
+Lavoro con Python.;Ich arbeite mit Python.;Python;arbeite=lavoro (arbeiten)|mit=con
+Conosco bene Python.;Ich kenne Python gut.;kenne;kenne=conosco (kennen)|gut=bene
+Conosco Django.;Ich kenne Django.;Django;kenne=conosco (kennen)
 So usare Git.;Ich kann Git benutzen.;Git;kann=so (können)|benutzen=usare
 Conosco SQL.;Ich kenne SQL.;SQL;kenne=conosco (kennen)
 Scrivo codice.;Ich schreibe Code.;schreibe;schreibe=scrivo (schreiben)|Code=codice

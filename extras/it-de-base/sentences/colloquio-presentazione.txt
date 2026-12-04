@@ -5,7 +5,7 @@ Parlo italiano e inglese.;Ich spreche Italienisch und Englisch.;spreche
 Imparo il tedesco.;Ich lerne Deutsch.;lerne
 Il mio tedesco non è ancora buono.;Mein Deutsch ist noch nicht gut.;gut
 Sono molto motivato.;Ich bin sehr motiviert.;motiviert
-Lavoro con PHP e Laravel.;Ich arbeite mit PHP und Laravel.;arbeite
+Lavoro con Python e Django.;Ich arbeite mit Python und Django.;arbeite
 Ho esperienza nello sviluppo web.;Ich habe Erfahrung in der Webentwicklung.;Erfahrung
 Lavoro in questo settore da molti anni.;Ich arbeite seit vielen Jahren in dieser Branche.;Jahren
 Mi piace lavorare in squadra.;Ich arbeite gern im Team.;Team

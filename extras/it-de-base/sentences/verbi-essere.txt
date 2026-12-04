@@ -1,4 +1,4 @@
-Io sono di Lugano.;Ich bin aus Lugano.;bin
+Io sono di Bologna.;Ich bin aus Bologna.;bin
 Dopo il lavoro sono stanco morto.;Nach der Arbeit bin ich todmüde.;bin
 Tu sei molto gentile.;Du bist sehr freundlich.;bist
 Dove sei adesso?;Wo bist du gerade?;bist
