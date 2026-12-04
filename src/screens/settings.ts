@@ -23,6 +23,7 @@ const AUTHOR = {
 };
 
 const SOURCE_URL = "https://github.com/lucarossid3v/vokabruecke";
+const OLLAMA_GUIDE_URL = `${SOURCE_URL}#optional-local-voice-and-chat-with-ollama`;
 
 function el<K extends keyof HTMLElementTagNameMap>(
   tag: K,
@@ -116,6 +117,15 @@ function progressSection(): HTMLElement {
   return section(t("settings.progress"), list, input, status);
 }
 
+// Chat e voce Phonon ci sono solo in una copia installata in locale, con Ollama.
+function localFeaturesSection(): HTMLElement {
+  const note = el("div", "pack-note");
+  note.append(el("p", undefined, t("settings.localFeaturesText")));
+  const list = el("ul", "list-group");
+  list.append(infoRow(t("settings.localFeaturesGuide"), "GitHub", OLLAMA_GUIDE_URL));
+  return section(t("settings.localFeatures"), note, list);
+}
+
 export function renderSettings(root: HTMLElement, onBack: () => void): void {
   const page = el("div", "menu");
 
@@ -169,6 +179,7 @@ export function renderSettings(root: HTMLElement, onBack: () => void): void {
     section(t("settings.theme"), theme),
     section(t("settings.language"), language),
     progressSection(),
+    localFeaturesSection(),
     section(t("settings.about"), info),
   );
   root.replaceChildren(page);

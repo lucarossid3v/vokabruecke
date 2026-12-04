@@ -331,6 +331,10 @@ const en = {
     exportProgress: "Export progress",
     importProgress: "Import progress",
     sourceCode: "Source code",
+    localFeatures: "Local features",
+    localFeaturesText:
+      "The full app, with the AI chat and the natural German voice, needs a copy installed on your computer with Ollama configured. The online version works without them.",
+    localFeaturesGuide: "Setup guide",
     progressFile: "vokabruecke-progress",
     about: "About",
     version: "Version",

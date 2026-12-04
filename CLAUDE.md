@@ -248,7 +248,8 @@ To reach Ollama from another device it must be exposed and accept the origin (`O
 
 ## Settings and theme
 
-`screens/settings.ts`: theme (system/light/dark), interface language, progress export/import, about.
+`screens/settings.ts`: theme (system/light/dark), interface language, progress export/import, a
+local features note (link to the README's Ollama section), about.
 Theme in `theme.ts` (`vokabruecke:theme`): `applyTheme()` sets `data-theme` and the `theme-color`
 metas. In `src/style.css` the light tokens are two identical blocks (media query and
 `[data-theme="light"]`): change both. The version comes from `package.json` (`__APP_VERSION__`).
