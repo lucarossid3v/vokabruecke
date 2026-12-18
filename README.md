@@ -1,6 +1,6 @@
 # Vokabrücke
 
-A free, open source vocabulary game for **any pair of languages**, made for the phone.
+A free, open source language-learning app for **any pair of languages**, made for the phone.
 No account, no server: your content and your progress stay on your device.
 
 **Demo:** https://lucarossid3v.github.io/vokabruecke/
